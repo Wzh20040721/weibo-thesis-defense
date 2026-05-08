@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="1050" viewBox="0 0 2080 1050" role="img" aria-labelledby="diagram-title diagram-subtitle">
+  <title id="diagram-title">模型解释与消融分析框架图</title>
+  <desc id="diagram-subtitle">以模型 C 为主解释对象，结合 SHAP、局部样本和特征组消融</desc>
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="var(--grid)" opacity="0.45" />
+      <circle cx="16" cy="12" r="0.8" fill="var(--grid)" opacity="0.28" />
+      <circle cx="10" cy="22" r="0.9" fill="var(--grid)" opacity="0.22" />
+    </pattern>
+    <marker id="pipe-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <style>
+    :root {
+      --bg-paper: #FCFBF7;
+      --ink: #2D2926;
+      --muted: #7A6F66;
+      --grid: #E8E1D7;
+      --sand: #FFF0CF;
+      --mint: #DFF7E8;
+      --sky: #DCEBFF;
+      --coral: #FFE0D7;
+      --amber: #FFE8B5;
+      --graphite: #EAE6E1;
+      --flow-mint: #24B36B;
+      --flow-sky: #2F7CF6;
+      --flow-coral: #F36B3C;
+      --flow-amber: #D79210;
+      --font-hand: Virgil, "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+      --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+    }
+
+    .canvas-bg {
+      fill: var(--bg-paper);
+    }
+
+    .canvas-grain {
+      fill: url(#paper-dots);
+    }
+
+    .title {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .subtitle {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .group-frame {
+      fill: none;
+      stroke: var(--grid);
+      stroke-width: 2;
+      stroke-dasharray: 10 12;
+    }
+
+    .group-title {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .node-fill {
+      stroke: none;
+    }
+
+    .node-stroke {
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .node-stroke.ghost {
+      opacity: 0.38;
+    }
+
+    .node-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 18px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    .node-caption {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-anchor: middle;
+      text-transform: uppercase;
+    }
+
+    .pipe-flow {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      marker-end: url(#pipe-arrow);
+      animation: flow linear infinite;
+    }
+
+    .edge-label-bg {
+      fill: rgba(252, 251, 247, 0.96);
+      stroke: rgba(45, 41, 38, 0.12);
+      stroke-width: 1;
+    }
+
+    .edge-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    @keyframes flow {
+      from {
+        stroke-dashoffset: 0;
+      }
+      to {
+        stroke-dashoffset: -44;
+      }
+    }
+  </style>
+  <rect class="canvas-bg" x="0" y="0" width="2080" height="1050" />
+  <rect class="canvas-grain" x="0" y="0" width="2080" height="1050" />
+  <g class="header">
+<text class="title" x="72" y="82">模型解释与消融分析框架图</text>
+<text class="subtitle" x="72" y="112">以模型 C 为主解释对象，结合 SHAP、局部样本和特征组消融</text>
+</g>
+  <g class="edges">
+    <g class="edge edge-0">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.94; stroke-dasharray: 6 7.06; animation-duration: 2.2s;" d="M 354 487.5 C 450.06 487.5, 433.39 252.5, 529.45 252.5" />
+<rect class="edge-label-bg" x="303.67" y="325.12" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="362.14" y="345.92">
+<tspan x="362.14" dy="0">解释全局规律</tspan>
+</text>
+</g>
+<g class="edge edge-1">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.94; stroke-dasharray: 6 7.06; animation-duration: 2.2s;" d="M 354 487.5 C 414.15 487.5, 455.1 502.5, 515.25 502.5" />
+<rect class="edge-label-bg" x="457.46" y="600.86" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="515.93" y="621.66">
+<tspan x="515.93" dy="0">解释单条样本</tspan>
+</text>
+</g>
+<g class="edge edge-2">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.94; stroke-dasharray: 6 7.06; animation-duration: 2.2s;" d="M 354 487.5 C 454.35 487.5, 417.63 782.63, 517.98 782.63" />
+<rect class="edge-label-bg" x="287.94" y="601.05" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="346.41" y="621.85">
+<tspan x="346.41" dy="0">评估特征贡献</tspan>
+</text>
+</g>
+<g class="edge edge-3">
+<path class="pipe-flow" style="stroke: var(--ink); stroke-width: 2.38; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 80 742.5 C -100 742.5, 1545.78 525, 1725.78 525" />
+<rect class="edge-label-bg" x="912.48" y="619.63" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="970.95" y="640.43">
+<tspan x="970.95" dy="0">作为预测对照</tspan>
+</text>
+</g>
+<g class="edge edge-4">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 859.45 252.5 C 943.77 252.5, 1008.38 250, 1092.7 250" />
+<rect class="edge-label-bg" x="924.51" y="263.25" width="104.12" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="976.58" y="284.05">
+<tspan x="976.58" dy="0">识别重要性</tspan>
+</text>
+</g>
+<g class="edge edge-5">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 845.25 502.5 C 941.14 502.5, 1008.26 483.34, 1104.15 483.34" />
+<rect class="edge-label-bg" x="921.36" y="518.62" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="979.84" y="539.42">
+<tspan x="979.84" dy="0">归纳判别逻辑</tspan>
+</text>
+</g>
+<g class="edge edge-6">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 847.98 782.63 C 945.75 782.63, 1009.11 750, 1106.88 750" />
+<rect class="edge-label-bg" x="927.69" y="791.44" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="986.17" y="812.24">
+<tspan x="986.17" dy="0">计算边际贡献</tspan>
+</text>
+</g>
+<g class="edge edge-7">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1452.7 250 C 1589.51 250, 1588.97 525, 1725.78 525" />
+<rect class="edge-label-bg" x="1606.03" y="332.2" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1664.51" y="353">
+<tspan x="1664.51" dy="0">汇入机制解释</tspan>
+</text>
+</g>
+<g class="edge edge-8">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1464.15 483.34 C 1564.17 483.34, 1625.76 525, 1725.78 525" />
+<rect class="edge-label-bg" x="1472.71" y="585.76" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1531.19" y="606.56">
+<tspan x="1531.19" dy="0">汇入机制解释</tspan>
+</text>
+</g>
+<g class="edge edge-9">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1466.88 750 C 1591.59 750, 1601.08 525, 1725.78 525" />
+<rect class="edge-label-bg" x="1610" y="662.53" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1668.47" y="683.33">
+<tspan x="1668.47" dy="0">汇入机制解释</tspan>
+</text>
+</g>
+  </g>
+  <g class="groups">
+    
+  </g>
+  <g class="nodes">
+    <g class="node" id="node-model_c">
+<path class="node-fill" style="fill: var(--sky);" d="M 44.41 430.37 H 334.41 A 20 20 0 0 1 354.41 450.37 V 525.37 A 20 20 0 0 1 334.41 545.37 H 44.41 A 20 20 0 0 1 24.41 525.37 V 450.37 A 20 20 0 0 1 44.41 430.37 Z" />
+<path class="node-stroke" d="M 44.41 430.37 H 334.41 A 20 20 0 0 1 354.41 450.37 V 525.37 A 20 20 0 0 1 334.41 545.37 H 44.41 A 20 20 0 0 1 24.41 525.37 V 450.37 A 20 20 0 0 1 44.41 430.37 Z" />
+<path class="node-stroke ghost" d="M 44.43 430.39 H 334.43 A 20 20 0 0 1 354.43 450.39 V 525.39 A 20 20 0 0 1 334.43 545.39 H 44.43 A 20 20 0 0 1 24.43 525.39 V 450.39 A 20 20 0 0 1 44.43 430.39 Z" />
+<text class="node-label" style="font-size: 20px;" x="189" y="478.86">
+<tspan x="189" dy="0">主解释模型：模型 C</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="189" y="519.96">XGBoost；TF-IDF / LDA / Stat / Time</text>
+</g>
+<g class="node" id="node-model_f">
+<path class="node-fill" style="fill: var(--graphite);" d="M 100.44 700.4 H 390.44 A 20 20 0 0 1 410.44 720.4 V 765.4 A 20 20 0 0 1 390.44 785.4 H 100.44 A 20 20 0 0 1 80.44 765.4 V 720.4 A 20 20 0 0 1 100.44 700.4 Z" />
+<path class="node-stroke" d="M 100.44 700.4 H 390.44 A 20 20 0 0 1 410.44 720.4 V 765.4 A 20 20 0 0 1 390.44 785.4 H 100.44 A 20 20 0 0 1 80.44 765.4 V 720.4 A 20 20 0 0 1 100.44 700.4 Z" />
+<path class="node-stroke ghost" d="M 100.46 700.42 H 390.46 A 20 20 0 0 1 410.46 720.42 V 765.42 A 20 20 0 0 1 390.46 785.42 H 100.46 A 20 20 0 0 1 80.46 765.42 V 720.42 A 20 20 0 0 1 100.46 700.42 Z" />
+<text class="node-label" style="font-size: 17px;" x="245" y="733.93">
+<tspan x="245" dy="0">对比预测模型：模型 F</tspan>
+</text>
+<text class="node-caption" style="font-size: 11.56px;" x="245" y="770.77">Two-Stage XGBoost</text>
+</g>
+<g class="node" id="node-global">
+<path class="node-fill" style="fill: var(--mint);" d="M 548.39 199.08 H 838.39 A 20 20 0 0 1 858.39 219.08 V 284.08 A 20 20 0 0 1 838.39 304.08 H 548.39 A 20 20 0 0 1 528.39 284.08 V 219.08 A 20 20 0 0 1 548.39 199.08 Z" />
+<path class="node-stroke" d="M 548.39 199.08 H 838.39 A 20 20 0 0 1 858.39 219.08 V 284.08 A 20 20 0 0 1 838.39 304.08 H 548.39 A 20 20 0 0 1 528.39 284.08 V 219.08 A 20 20 0 0 1 548.39 199.08 Z" />
+<path class="node-stroke ghost" d="M 548.4 199.1 H 838.4 A 20 20 0 0 1 858.4 219.1 V 284.1 A 20 20 0 0 1 838.4 304.1 H 548.4 A 20 20 0 0 1 528.4 284.1 V 219.1 A 20 20 0 0 1 548.4 199.1 Z" />
+<text class="node-label" style="font-size: 20px;" x="694.45" y="243.86">
+<tspan x="694.45" dy="0">SHAP 全局解释</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="694.45" y="284.96">计算全局 SHAP 值；识别重要特征组</text>
+</g>
+<g class="node" id="node-local">
+<path class="node-fill" style="fill: var(--sky);" d="M 535.98 450.65 H 825.98 A 20 20 0 0 1 845.98 470.65 V 535.65 A 20 20 0 0 1 825.98 555.65 H 535.98 A 20 20 0 0 1 515.98 535.65 V 470.65 A 20 20 0 0 1 535.98 450.65 Z" />
+<path class="node-stroke" d="M 535.98 450.65 H 825.98 A 20 20 0 0 1 845.98 470.65 V 535.65 A 20 20 0 0 1 825.98 555.65 H 535.98 A 20 20 0 0 1 515.98 535.65 V 470.65 A 20 20 0 0 1 535.98 450.65 Z" />
+<path class="node-stroke ghost" d="M 536 450.66 H 826 A 20 20 0 0 1 846 470.66 V 535.66 A 20 20 0 0 1 826 555.66 H 536 A 20 20 0 0 1 516 535.66 V 470.66 A 20 20 0 0 1 536 450.66 Z" />
+<text class="node-label" style="font-size: 20px;" x="680.25" y="493.86">
+<tspan x="680.25" dy="0">局部样本解释</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="680.25" y="534.96">TP / TN / FP / FN；单条微博判别逻辑</text>
+</g>
+<g class="node" id="node-ablation">
+<path class="node-fill" style="fill: var(--amber);" d="M 537.26 729.51 H 827.26 A 20 20 0 0 1 847.26 749.51 V 814.51 A 20 20 0 0 1 827.26 834.51 H 537.26 A 20 20 0 0 1 517.26 814.51 V 749.51 A 20 20 0 0 1 537.26 729.51 Z" />
+<path class="node-stroke" d="M 537.26 729.51 H 827.26 A 20 20 0 0 1 847.26 749.51 V 814.51 A 20 20 0 0 1 827.26 834.51 H 537.26 A 20 20 0 0 1 517.26 814.51 V 749.51 A 20 20 0 0 1 537.26 729.51 Z" />
+<path class="node-stroke ghost" d="M 537.28 729.53 H 827.28 A 20 20 0 0 1 847.28 749.53 V 814.53 A 20 20 0 0 1 827.28 834.53 H 537.28 A 20 20 0 0 1 517.28 814.53 V 749.53 A 20 20 0 0 1 537.28 729.53 Z" />
+<text class="node-label" style="font-size: 20px;" x="682.98" y="774">
+<tspan x="682.98" dy="0">特征组消融分析</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="682.98" y="815.1">移除单一特征组；重新评估指标变化</text>
+</g>
+<g class="node" id="node-features">
+<path class="node-fill" style="fill: var(--mint);" d="M 1112.11 199.5 H 1432.11 A 20 20 0 0 1 1452.11 219.5 V 279.5 A 20 20 0 0 1 1432.11 299.5 H 1112.11 A 20 20 0 0 1 1092.11 279.5 V 219.5 A 20 20 0 0 1 1112.11 199.5 Z" />
+<path class="node-stroke" d="M 1112.11 199.5 H 1432.11 A 20 20 0 0 1 1452.11 219.5 V 279.5 A 20 20 0 0 1 1432.11 299.5 H 1112.11 A 20 20 0 0 1 1092.11 279.5 V 219.5 A 20 20 0 0 1 1112.11 199.5 Z" />
+<path class="node-stroke ghost" d="M 1112.13 199.51 H 1432.13 A 20 20 0 0 1 1452.13 219.51 V 279.51 A 20 20 0 0 1 1432.13 299.51 H 1112.13 A 20 20 0 0 1 1092.13 279.51 V 219.51 A 20 20 0 0 1 1112.13 199.51 Z" />
+<text class="node-label" style="font-size: 20px;" x="1272.7" y="241.36">
+<tspan x="1272.7" dy="0">重要特征组</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1272.7" y="282.46">TF-IDF / LDA-Topic / 结构化文本 / 时间</text>
+</g>
+<g class="node" id="node-cases">
+<path class="node-fill" style="fill: var(--sky);" d="M 1124.98 434.07 H 1444.98 A 20 20 0 0 1 1464.98 454.07 V 514.07 A 20 20 0 0 1 1444.98 534.07 H 1124.98 A 20 20 0 0 1 1104.98 514.07 V 454.07 A 20 20 0 0 1 1124.98 434.07 Z" />
+<path class="node-stroke" d="M 1124.98 434.07 H 1444.98 A 20 20 0 0 1 1464.98 454.07 V 514.07 A 20 20 0 0 1 1444.98 534.07 H 1124.98 A 20 20 0 0 1 1104.98 514.07 V 454.07 A 20 20 0 0 1 1124.98 434.07 Z" />
+<path class="node-stroke ghost" d="M 1125 434.09 H 1445 A 20 20 0 0 1 1465 454.09 V 514.09 A 20 20 0 0 1 1445 534.09 H 1125 A 20 20 0 0 1 1105 514.09 V 454.09 A 20 20 0 0 1 1125 434.09 Z" />
+<text class="node-label" style="font-size: 20px;" x="1284.15" y="474.7">
+<tspan x="1284.15" dy="0">典型样本类型</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1284.15" y="515.8">高关注正确识别；低关注误判；高关注漏判</text>
+</g>
+<g class="node" id="node-marginal">
+<path class="node-fill" style="fill: var(--amber);" d="M 1126.02 699.26 H 1446.02 A 20 20 0 0 1 1466.02 719.26 V 779.26 A 20 20 0 0 1 1446.02 799.26 H 1126.02 A 20 20 0 0 1 1106.02 779.26 V 719.26 A 20 20 0 0 1 1126.02 699.26 Z" />
+<path class="node-stroke" d="M 1126.02 699.26 H 1446.02 A 20 20 0 0 1 1466.02 719.26 V 779.26 A 20 20 0 0 1 1446.02 799.26 H 1126.02 A 20 20 0 0 1 1106.02 779.26 V 719.26 A 20 20 0 0 1 1126.02 699.26 Z" />
+<path class="node-stroke ghost" d="M 1126.04 699.28 H 1446.04 A 20 20 0 0 1 1466.04 719.28 V 779.28 A 20 20 0 0 1 1446.04 799.28 H 1126.04 A 20 20 0 0 1 1106.04 779.28 V 719.28 A 20 20 0 0 1 1126.04 699.28 Z" />
+<text class="node-label" style="font-size: 20px;" x="1286.88" y="741.36">
+<tspan x="1286.88" dy="0">特征组边际贡献</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1286.88" y="782.46">比较 F1 / ROC-AUC / PR-AUC 变化</text>
+</g>
+<g class="node" id="node-conclusion">
+<path class="node-fill" style="fill: var(--sand);" d="M 1781.14 470.33 H 2001.14 A 55 55 0 0 1 2056.14 525.33 V 525.33 A 55 55 0 0 1 2001.14 580.33 H 1781.14 A 55 55 0 0 1 1726.14 525.33 V 525.33 A 55 55 0 0 1 1781.14 470.33 Z" />
+<path class="node-stroke" d="M 1781.14 470.33 H 2001.14 A 55 55 0 0 1 2056.14 525.33 V 525.33 A 55 55 0 0 1 2001.14 580.33 H 1781.14 A 55 55 0 0 1 1726.14 525.33 V 525.33 A 55 55 0 0 1 1781.14 470.33 Z" />
+<path class="node-stroke ghost" d="M 1781.17 470.35 H 2001.17 A 55 55 0 0 1 2056.17 525.35 V 525.35 A 55 55 0 0 1 2001.17 580.35 H 1781.17 A 55 55 0 0 1 1726.17 525.35 V 525.35 A 55 55 0 0 1 1781.17 470.35 Z" />
+<text class="node-label" style="font-size: 20px;" x="1890.78" y="516.36">
+<tspan x="1890.78" dy="0">形成高关注预测机制解释</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1890.78" y="557.46">主题语义、文本结构、发布时间与情绪因素</text>
+</g>
+  </g>
+</svg>

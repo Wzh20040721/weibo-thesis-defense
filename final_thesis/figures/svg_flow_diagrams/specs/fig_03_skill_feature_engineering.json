@@ -1,0 +1,212 @@
+{
+  "width": 1900,
+  "height": 1120,
+  "title": "文本内容特征工程总流程图",
+  "subtitle": "微博帖子文本与基础字段被转化为统一模型输入矩阵",
+  "direction": "lr",
+  "layoutModel": "columns",
+  "nodes": [
+    {
+      "id": "input",
+      "label": "微博帖子正文与基础字段",
+      "x": 80,
+      "y": 500,
+      "w": 260,
+      "h": 90,
+      "role": "entry",
+      "tone": "sky"
+    },
+    {
+      "id": "pre",
+      "label": "文本预处理",
+      "caption": "去噪、分词、停用词处理、字段整理",
+      "x": 420,
+      "y": 500,
+      "w": 300,
+      "h": 96,
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "tfidf",
+      "label": "TF-IDF 词项特征",
+      "caption": "最多 5000 词项；1-2 gram",
+      "x": 840,
+      "y": 180,
+      "w": 320,
+      "h": 90,
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "topic",
+      "label": "LDA-Topic 主题特征",
+      "caption": "15 个主题概率；主导主题；分布熵",
+      "x": 840,
+      "y": 340,
+      "w": 320,
+      "h": 96,
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "stat",
+      "label": "Stat 结构化文本特征",
+      "caption": "长度、标点、话题、@、AI 术语等 16 项",
+      "x": 840,
+      "y": 510,
+      "w": 340,
+      "h": 100,
+      "role": "core",
+      "tone": "amber"
+    },
+    {
+      "id": "time",
+      "label": "Time 发布时间特征",
+      "caption": "dayofweek / is_am / is_weekend / is_holiday",
+      "x": 840,
+      "y": 685,
+      "w": 340,
+      "h": 96,
+      "role": "core",
+      "tone": "graphite"
+    },
+    {
+      "id": "sentiment",
+      "label": "Sentiment 情感特征",
+      "caption": "sentiment_score / daily index / monthly mean",
+      "x": 840,
+      "y": 850,
+      "w": 340,
+      "h": 96,
+      "role": "core",
+      "tone": "coral"
+    },
+    {
+      "id": "concat",
+      "label": "特征拼接与组合",
+      "x": 1300,
+      "y": 500,
+      "w": 250,
+      "h": 90,
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "matrix",
+      "label": "模型输入矩阵 X",
+      "caption": "统一进入二分类预测模型",
+      "x": 1620,
+      "y": 435,
+      "w": 250,
+      "h": 90,
+      "role": "exit",
+      "tone": "sand",
+      "shape": "pill"
+    },
+    {
+      "id": "target",
+      "label": "目标变量 y",
+      "caption": "高关注 / 低关注",
+      "x": 1620,
+      "y": 620,
+      "w": 250,
+      "h": 84,
+      "role": "data",
+      "tone": "graphite"
+    }
+  ],
+  "edges": [
+    {
+      "from": "input",
+      "to": "pre",
+      "label": "清理文本",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "pre",
+      "to": "tfidf",
+      "label": "词项向量化",
+      "kind": "secondary",
+      "tone": "sky"
+    },
+    {
+      "from": "pre",
+      "to": "topic",
+      "label": "抽取主题分布",
+      "kind": "secondary",
+      "tone": "mint"
+    },
+    {
+      "from": "pre",
+      "to": "stat",
+      "label": "计算文本结构",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "pre",
+      "to": "time",
+      "label": "编码发布时间",
+      "kind": "secondary",
+      "tone": "graphite"
+    },
+    {
+      "from": "pre",
+      "to": "sentiment",
+      "label": "匹配情绪指标",
+      "kind": "secondary",
+      "tone": "coral"
+    },
+    {
+      "from": "tfidf",
+      "to": "concat",
+      "label": "汇入矩阵",
+      "kind": "secondary",
+      "tone": "sky"
+    },
+    {
+      "from": "topic",
+      "to": "concat",
+      "label": "汇入矩阵",
+      "kind": "secondary",
+      "tone": "mint"
+    },
+    {
+      "from": "stat",
+      "to": "concat",
+      "label": "汇入矩阵",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "time",
+      "to": "concat",
+      "label": "汇入矩阵",
+      "kind": "secondary",
+      "tone": "graphite"
+    },
+    {
+      "from": "sentiment",
+      "to": "concat",
+      "label": "汇入矩阵",
+      "kind": "secondary",
+      "tone": "coral"
+    },
+    {
+      "from": "concat",
+      "to": "matrix",
+      "label": "生成 X",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "matrix",
+      "to": "target",
+      "label": "监督学习目标",
+      "kind": "secondary",
+      "tone": "sand"
+    }
+  ]
+}

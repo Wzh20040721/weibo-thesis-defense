@@ -1,0 +1,73 @@
+# Model C ablation: remove text statistical features, keep TF-IDF + LDA-Topic + Time
+experiment_name: "model_C_ablation"
+experiment_version: "no_stat"
+description: "Ablation of model C: remove handcrafted text statistical features, keep TF-IDF, LDA topic and time features."
+
+data_version: "D:/LearningResources/毕业论文/data/clean/yellow_v_posts.csv"
+
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.5
+  label_quantile: 0.5
+
+features:
+  tfidf:
+    enabled: true
+    max_features: 5000
+    min_df: 5
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: false
+
+  text_features:
+    enabled: false
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: false
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: false
+
+  topic_features:
+    enabled: true
+    n_topics: 15
+    max_features: 3000
+    min_df: 5
+    max_df: 0.85
+    exclude_ai_topics: true
+
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+model:
+  model_id: "C_no_stat"
+  name: "xgboost"
+  task_type: "binary"
+  feature_set: "C_ablation_no_stat"
+  n_estimators: 300
+  max_depth: 4
+  learning_rate: 0.06
+  subsample: 0.9
+  colsample_bytree: 0.9
+  min_child_weight: 1
+  gamma: 0.0
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  prediction_threshold: 0.47
+  early_stopping_rounds: 25
+
+output_dir: "experiments/results"
+save_predictions: true
+save_model: true
+save_plots: true

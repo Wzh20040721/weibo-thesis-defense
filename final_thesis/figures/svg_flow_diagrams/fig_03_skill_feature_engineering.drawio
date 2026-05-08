@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="svg-flow-diagram" name="文本内容特征工程总流程图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2173" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="文本内容特征工程总流程图" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=26;fontColor=#2D2926;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="54" width="2029" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="微博帖子文本与基础字段被转化为统一模型输入矩阵" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#7A6F66;" vertex="1" parent="1">
+          <mxGeometry x="72" y="92" width="2029" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node-input" value="微博帖子正文与基础字段" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="24" y="500" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="node-pre" value="文本预处理&#10;去噪、分词、停用词处理、字段整理" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="331.25" y="500" width="300" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="node-tfidf" value="TF-IDF 词项特征&#10;最多 5000 词项；1-2 GRAM" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="898.07" y="180" width="320" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="node-topic" value="LDA-Topic 主题特征&#10;15 个主题概率；主导主题；分布熵" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="904.26" y="340" width="320" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="node-stat" value="Stat 结构化文本特征&#10;长度、标点、话题、@、AI 术语等 16 项" style="whiteSpace=wrap;html=0;fillColor=#FFE8B5;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="890.15" y="510" width="340" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-time" value="Time 发布时间特征&#10;DAYOFWEEK / IS_AM / IS_WEEKEND / IS_HOLIDAY" style="whiteSpace=wrap;html=0;fillColor=#EAE6E1;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="890.15" y="685" width="340" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="node-sentiment" value="Sentiment 情感特征&#10;SENTIMENT_SCORE / DAILY INDEX / MONTHLY MEAN" style="whiteSpace=wrap;html=0;fillColor=#FFE0D7;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="890.15" y="850" width="340" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="node-concat" value="特征拼接与组合" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="1439.14" y="500" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="node-matrix" value="模型输入矩阵 X&#10;统一进入二分类预测模型" style="whiteSpace=wrap;html=0;fillColor=#FFF0CF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="1898.14" y="353.05" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="node-target" value="目标变量 y&#10;高关注 / 低关注" style="whiteSpace=wrap;html=0;fillColor=#EAE6E1;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="1620" y="701.95" width="250" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0" value="清理文本" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-input" target="node-pre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="词项向量化" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-pre" target="node-tfidf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="抽取主题分布" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-pre" target="node-topic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="计算文本结构" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-pre" target="node-stat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="编码发布时间" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2D2926;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-pre" target="node-time">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="匹配情绪指标" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F36B3C;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-pre" target="node-sentiment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="汇入矩阵" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-tfidf" target="node-concat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="汇入矩阵" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-topic" target="node-concat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="汇入矩阵" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-stat" target="node-concat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="汇入矩阵" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2D2926;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-time" target="node-concat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10" value="汇入矩阵" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#F36B3C;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-sentiment" target="node-concat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11" value="生成 X" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-concat" target="node-matrix">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-12" value="监督学习目标" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-matrix" target="node-target">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

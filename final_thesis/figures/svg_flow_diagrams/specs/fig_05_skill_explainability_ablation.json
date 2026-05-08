@@ -1,0 +1,182 @@
+{
+  "width": 1900,
+  "height": 1050,
+  "title": "模型解释与消融分析框架图",
+  "subtitle": "以模型 C 为主解释对象，结合 SHAP、局部样本和特征组消融",
+  "direction": "lr",
+  "layoutModel": "columns",
+  "nodes": [
+    {
+      "id": "model_c",
+      "label": "主解释模型：模型 C",
+      "caption": "XGBoost；TF-IDF / LDA / Stat / Time",
+      "x": 80,
+      "y": 430,
+      "w": 330,
+      "h": 115,
+      "role": "entry",
+      "tone": "sky"
+    },
+    {
+      "id": "model_f",
+      "label": "对比预测模型：模型 F",
+      "caption": "Two-Stage XGBoost",
+      "x": 80,
+      "y": 700,
+      "w": 330,
+      "h": 85,
+      "role": "support",
+      "tone": "graphite"
+    },
+    {
+      "id": "global",
+      "label": "SHAP 全局解释",
+      "caption": "计算全局 SHAP 值；识别重要特征组",
+      "x": 560,
+      "y": 200,
+      "w": 330,
+      "h": 105,
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "local",
+      "label": "局部样本解释",
+      "caption": "TP / TN / FP / FN；单条微博判别逻辑",
+      "x": 560,
+      "y": 450,
+      "w": 330,
+      "h": 105,
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "ablation",
+      "label": "特征组消融分析",
+      "caption": "移除单一特征组；重新评估指标变化",
+      "x": 560,
+      "y": 700,
+      "w": 330,
+      "h": 105,
+      "role": "core",
+      "tone": "amber"
+    },
+    {
+      "id": "features",
+      "label": "重要特征组",
+      "caption": "TF-IDF / LDA-Topic / 结构化文本 / 时间",
+      "x": 1070,
+      "y": 200,
+      "w": 360,
+      "h": 100,
+      "role": "data",
+      "tone": "mint"
+    },
+    {
+      "id": "cases",
+      "label": "典型样本类型",
+      "caption": "高关注正确识别；低关注误判；高关注漏判",
+      "x": 1070,
+      "y": 450,
+      "w": 360,
+      "h": 100,
+      "role": "data",
+      "tone": "sky"
+    },
+    {
+      "id": "marginal",
+      "label": "特征组边际贡献",
+      "caption": "比较 F1 / ROC-AUC / PR-AUC 变化",
+      "x": 1070,
+      "y": 700,
+      "w": 360,
+      "h": 100,
+      "role": "data",
+      "tone": "amber"
+    },
+    {
+      "id": "conclusion",
+      "label": "形成高关注预测机制解释",
+      "caption": "主题语义、文本结构、发布时间与情绪因素",
+      "x": 1510,
+      "y": 470,
+      "w": 330,
+      "h": 110,
+      "role": "exit",
+      "tone": "sand",
+      "shape": "pill"
+    }
+  ],
+  "edges": [
+    {
+      "from": "model_c",
+      "to": "global",
+      "label": "解释全局规律",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "model_c",
+      "to": "local",
+      "label": "解释单条样本",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "model_c",
+      "to": "ablation",
+      "label": "评估特征贡献",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "model_f",
+      "to": "conclusion",
+      "label": "作为预测对照",
+      "kind": "secondary",
+      "tone": "graphite"
+    },
+    {
+      "from": "global",
+      "to": "features",
+      "label": "识别重要性",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "local",
+      "to": "cases",
+      "label": "归纳判别逻辑",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "ablation",
+      "to": "marginal",
+      "label": "计算边际贡献",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "features",
+      "to": "conclusion",
+      "label": "汇入机制解释",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "cases",
+      "to": "conclusion",
+      "label": "汇入机制解释",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "marginal",
+      "to": "conclusion",
+      "label": "汇入机制解释",
+      "kind": "primary",
+      "tone": "amber"
+    }
+  ]
+}

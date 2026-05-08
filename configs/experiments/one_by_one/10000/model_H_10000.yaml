@@ -1,0 +1,97 @@
+# Model H: Two-Stage XGBoost + PACK (Full features)
+# ==================================================
+# Description: Two-stage classifier targeting 98% recall in first stage
+
+experiment_name: "model_H_10000"
+experiment_version: "v1"
+description: "Two-Stage XGBoost + PACK (target_recall=0.98) - max_features=10000"
+
+# Label configuration
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.8
+  label_quantile: 0.8
+
+# Feature configuration - PACK = Full features with SVD
+features:
+  tfidf:
+    enabled: true
+    max_features: 10000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: true
+    svd_components: 20
+
+  text_features:
+    enabled: true
+    features:
+      text_length: true
+      question_count: true
+      exclaim_count: true
+      sentence_count: true
+      avg_sentence_length: true
+      punctuation_count: true
+      punctuation_density: true
+      has_link: true
+      mention_count: true
+      topic_count: true
+      digit_count: true
+      token_count: true
+      type_token_ratio: true
+      ai_term_count: true
+      positive_hint_count: true
+      negative_hint_count: true
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: true
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: true
+    features:
+      sentiment_score: true
+      sentiment_index_daily: true
+      sentiment_index_monthly_mean: true
+
+# Data split
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+# Model: Two-Stage XGBoost
+model:
+  model_id: "H"
+  name: "xgboost_two_stage"
+  task_type: "binary"
+  feature_set: "PACK"
+  # Stage 1 params
+  stage1_n_estimators: 150
+  stage1_max_depth: 4
+  stage1_learning_rate: 0.08
+  subsample: 0.9
+  colsample_bytree: 0.9
+  # Stage 1 threshold search
+  target_recall: 0.98  # Stage 1: target recall >= 98%
+  uncertain_lower_ratio: 0.5  # Uncertain interval: [threshold*0.5, threshold*1.5]
+  uncertain_upper_ratio: 1.5
+  # Stage 2 params
+  stage2_min_samples: 10  # Minimum samples to train Stage 2
+  stage2_n_estimators: 75  # Default: stage1_n_estimators // 2
+  stage2_max_depth: 3  # Default: stage1_max_depth - 1
+  stage2_learning_rate: 0.12  # Default: stage1_learning_rate * 1.5
+
+# Output
+output_dir: "experiments/results"
+save_predictions: true
+save_model: false
+save_plots: true

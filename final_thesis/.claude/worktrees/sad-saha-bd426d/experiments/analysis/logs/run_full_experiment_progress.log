@@ -1,0 +1,22 @@
+[2026-04-06 04:02:13] Feature cache disabled via CLI flag
+[2026-04-06 04:02:13] Loading dataset from C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\数据\清洗后数据\weibo_ai_cleaned.csv
+[2026-04-06 04:02:18] Loaded dataset: 434988 rows x 19 columns
+[2026-04-06 04:02:18] Building entropy-weighted labels from the high-interaction calibration subset
+[2026-04-06 04:02:18] Built labels with selection_q=0.8, selection_threshold=8.000000, label_q=0.8, label_threshold=0.001011
+[2026-04-06 04:02:18] Splitting train/test dataset
+[2026-04-06 04:02:18] Train/test sizes: 347990/86998
+[2026-04-06 04:02:18] Building feature set A / A+B / D for training split
+[2026-04-06 04:10:21] Built training features: A=(347990, 1003), A+B=(347990, 1020), D=(347990, 1107)
+[2026-04-06 04:10:21] Transforming feature set A / A+B / D for test split
+[2026-04-06 04:13:17] Built test features: A=(86998, 1003), A+B=(86998, 1020), D=(86998, 1107)
+[2026-04-06 04:13:17] Training model suite: A/B/C + D/E/F/G/H
+[2026-04-06 04:21:22] Finished training models: A, B, C, D, E, F, H, G
+[2026-04-06 04:21:22] Evaluating trained models
+[2026-04-06 04:21:33] Finished model evaluation
+[2026-04-06 04:21:33] Wrote metric and label summary tables
+[2026-04-06 04:21:33] Rendering result figures
+[2026-04-06 04:21:35] Rendered 8 core figures
+[2026-04-06 04:21:35] Running SHAP summary export
+[2026-04-06 04:21:48] Wrote SHAP artifacts: shap_summary_csv=C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\tables\shap_summary_model_c.csv, shap_top_features_csv=C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\tables\shap_top_features_model_c.csv, shap_top_features_png=C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\figures\shap_top_features_model_c.png, shap_feature_group_summary_csv=C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\tables\shap_feature_group_summary.csv, shap_feature_group_importance_png=C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\figures\shap_feature_group_importance.png, shap_summary_png=C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\figures\shap_summary.png
+[2026-04-06 04:21:48] Wrote verification report: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\verification_report.md
+[2026-04-06 04:21:48] Wrote structured run log: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\logs\run_full_experiment_log.json

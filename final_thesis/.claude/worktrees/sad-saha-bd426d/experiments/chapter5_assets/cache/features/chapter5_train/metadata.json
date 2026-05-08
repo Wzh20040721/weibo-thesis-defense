@@ -1,0 +1,16 @@
+{
+  "cache_version": 5,
+  "fit": true,
+  "build_d": true,
+  "cache_key": "chapter5_train",
+  "data_fingerprint": "d65cfdc30455183539364b3d907f8c2fdf3697a31805aeff630b4744c9bd47be",
+  "vectorizer_signature": {
+    "kind": "none"
+  },
+  "text_svd": {
+    "kind": "none",
+    "n_components": null,
+    "random_state": null,
+    "components_hash": null
+  }
+}

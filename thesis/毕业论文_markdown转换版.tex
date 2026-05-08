@@ -1,0 +1,58 @@
+﻿\documentclass{bjfuthesis}
+
+\usepackage{longtable,booktabs,array}
+\usepackage{calc}
+\usepackage{csquotes}
+\usepackage{bookmark}
+\usepackage{float}
+\usepackage{xurl}
+\urlstyle{same}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\setlength{\emergencystretch}{3em}
+
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\newcounter{none}
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{%
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@
+    \let\@tempa\@tempb
+  \fi
+  \ifdim\@tempa\p@<\p@
+    \scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else
+    \usebox\pandoc@box
+  \fi
+}
+\makeatother
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}%
+  \setlength{\parskip}{0pt}%
+}
+
+\hypersetup{
+  pdftitle={毕业论文（Markdown转换版）},
+  hidelinks,
+  pdfcreator={Pandoc + bjfuthesis}
+}
+
+\input{generated/bib_resources.tex}
+
+\begin{document}
+\frontmatter
+\input{generated/frontmatter.tex}
+\tableofcontents{}
+\mainmatter
+\input{generated/body.tex}
+\backmatter
+\printbibliography
+\end{document}

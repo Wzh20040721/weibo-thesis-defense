@@ -1,0 +1,6 @@
+method: hot_binary_v1
+threshold: 0.0009945307667433524
+weights:
+  comment_num: 0.33764626798132447
+  retweet_num: 0.425205025914519
+  star_num: 0.2371487061041565

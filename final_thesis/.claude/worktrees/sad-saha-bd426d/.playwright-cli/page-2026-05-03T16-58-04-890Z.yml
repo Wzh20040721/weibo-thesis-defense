@@ -1,0 +1,10 @@
+- generic [ref=e2]:
+  - separator [ref=e3]
+  - generic [ref=e4]:
+    - text: 我们的系统检测到您的计算机网络中存在异常流量。请稍后重新发送请求。
+    - link "为什么会这样？" [ref=e5] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=e6]:
+      - text: IP 地址：23.172.200.73
+      - text: 时间：2026-05-03T16:58:04Z
+      - text: 网址：https://scholar.google.com/scholar?q=%E5%9F%BA%E4%BA%8E%E6%B7%B7%E5%90%88%E7%89%B9%E5%BE%97%E5%92%8CXGBoost%E7%AE%97%E6%B3%95%E7%9A%84%E5%BE%AE%E5%8D%9A%E8%BD%AC%E5%8F%91%E9%A2%84%E6%B5%8B

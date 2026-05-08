@@ -1,0 +1,14 @@
+{
+  "model_id": "LR_AB",
+  "feature_set": "A+B",
+  "train_rows": 347990,
+  "test_rows": 86998,
+  "train_precision": 0.28267918665135444,
+  "train_recall": 0.6001864601262191,
+  "train_f1": 0.3843398392652124,
+  "train_roc_auc": 0.6524081110028623,
+  "test_precision": 0.2792976171090485,
+  "test_recall": 0.5904188181296615,
+  "test_f1": 0.37920996388827477,
+  "test_roc_auc": 0.6470461294679308
+}

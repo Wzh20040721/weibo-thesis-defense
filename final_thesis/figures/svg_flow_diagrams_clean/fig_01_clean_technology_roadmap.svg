@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1980" height="760" viewBox="0 0 1980 760" role="img">
+  <title>论文总技术路线图</title>
+  <desc>基于文本内容特征的微博高关注帖子预测研究</desc>
+  
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e8e1d7" opacity="0.38"/>
+      <circle cx="16" cy="12" r="0.8" fill="#e8e1d7" opacity="0.22"/>
+      <circle cx="10" cy="22" r="0.9" fill="#e8e1d7" opacity="0.18"/>
+    </pattern>
+    <marker id="arrow-sky" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#2f7cf6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-mint" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#24b36b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#d79210" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-ink" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#2d2926" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    :root { --ink:#2d2926; --muted:#746a61; --paper:#fcfbf7; --sky:#dcebff; --mint:#dff7e8; --sand:#fff0cf; --amber:#ffe8b5; --graphite:#eae6e1; --coral:#ffe0d7; }
+    .bg { fill: var(--paper); }
+    .title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 34px; font-weight: 700; fill: var(--ink); }
+    .subtitle { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 17px; fill: var(--muted); font-weight: 600; }
+    .label { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 20px; font-weight: 700; fill: var(--ink); }
+    .caption { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 13px; font-weight: 600; fill: var(--muted); }
+    .small { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 14px; fill: var(--muted); font-weight: 600; }
+    .group-title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 18px; fill: #7a6f66; font-weight: 700; }
+    .node-main { stroke: var(--ink); stroke-width: 3; rx: 18; ry: 18; }
+    .node-echo { stroke: var(--ink); stroke-width: 1.5; fill: none; opacity: .45; rx: 18; ry: 18; transform: translate(3px, -3px); }
+    .sky { fill: var(--sky); } .mint { fill: var(--mint); } .sand { fill: var(--sand); } .amber { fill: var(--amber); } .graphite { fill: var(--graphite); } .coral { fill: var(--coral); }
+    .group { fill: none; stroke: #ded4c8; stroke-width: 2; stroke-dasharray: 10 12; rx: 22; ry: 22; }
+    .flow { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 12 10; animation: dash 2.2s linear infinite; }
+    .sky-flow { stroke: #2f7cf6; marker-end: url(#arrow-sky); } .mint-flow { stroke: #24b36b; marker-end: url(#arrow-mint); } .amber-flow { stroke: #d79210; marker-end: url(#arrow-amber); } .ink-flow { stroke: #2d2926; marker-end: url(#arrow-ink); }
+    .static { fill: none; stroke: #7a6f66; stroke-width: 2.5; stroke-dasharray: 7 8; marker-end: url(#arrow-ink); }
+    @keyframes dash { to { stroke-dashoffset: -44; } }
+  </style>
+
+  <rect width="1980" height="760" class="bg"/>
+  <rect width="1980" height="760" fill="url(#paper-dots)" opacity=".75"/>
+  <text x="70" y="80" class="title">论文总技术路线图</text>
+  <text x="70" y="112" class="subtitle">基于文本内容特征的微博高关注帖子预测研究</text>
+  <rect x="60" y="170" width="1840" height="185" class="group"/><text x="88" y="205" class="group-title">主研究流程</text>
+    <g>
+      <rect x="90" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="90" y="225" width="205" height="88" class="node-main sky"/>
+      <text x="192" y="257" text-anchor="middle" class="label">原始微博数据</text>
+      <text x="192" y="294" text-anchor="middle" class="caption">AI 话题相关帖子</text>
+    </g>
+    
+    <g>
+      <rect x="350" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="350" y="225" width="205" height="88" class="node-main sky"/>
+      <text x="452" y="257" text-anchor="middle" class="label">样本筛选</text>
+      <text x="452" y="294" text-anchor="middle" class="caption">发帖数 > 50；黄 V 认证</text>
+    </g>
+    
+    <g>
+      <rect x="610" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="610" y="225" width="205" height="88" class="node-main mint"/>
+      <text x="712" y="257" text-anchor="middle" class="label">关注度标签构建</text>
+      <text x="712" y="294" text-anchor="middle" class="caption">评论/点赞/转发 → 熵权热度</text>
+    </g>
+    
+    <g>
+      <rect x="870" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="870" y="225" width="205" height="88" class="node-main sky"/>
+      <text x="972" y="257" text-anchor="middle" class="label">文本内容特征工程</text>
+      <text x="972" y="294" text-anchor="middle" class="caption">TF-IDF / LDA / Stat / Time / Sentiment</text>
+    </g>
+    
+    <g>
+      <rect x="1130" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="1130" y="225" width="205" height="88" class="node-main amber"/>
+      <text x="1232" y="257" text-anchor="middle" class="label">A-F 递进模型实验</text>
+      <text x="1232" y="294" text-anchor="middle" class="caption">统一训练与评价</text>
+    </g>
+    
+    <g>
+      <rect x="1390" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="1390" y="225" width="205" height="88" class="node-main mint"/>
+      <text x="1492" y="257" text-anchor="middle" class="label">模型解释与消融</text>
+      <text x="1492" y="294" text-anchor="middle" class="caption">SHAP / 局部解释 / 消融</text>
+    </g>
+    
+    <g>
+      <rect x="1650" y="225" width="205" height="88" class="node-echo"/>
+      <rect x="1650" y="225" width="205" height="88" class="node-main sand"/>
+      <text x="1752" y="257" text-anchor="middle" class="label">研究结论</text>
+      <text x="1752" y="294" text-anchor="middle" class="caption">高关注预测机制</text>
+    </g>
+    <path d="M295,269 L350,269" class="flow sky-flow"/><path d="M555,269 L610,269" class="flow sky-flow"/><path d="M815,269 L870,269" class="flow mint-flow"/><path d="M1075,269 L1130,269" class="flow sky-flow"/><path d="M1335,269 L1390,269" class="flow amber-flow"/><path d="M1595,269 L1650,269" class="flow mint-flow"/>
+    <g>
+      <rect x="360" y="500" width="245" height="92" class="node-echo"/>
+      <rect x="360" y="500" width="245" height="92" class="node-main graphite"/>
+      <text x="482" y="534" text-anchor="middle" class="label">最终样本</text>
+      <text x="482" y="571" text-anchor="middle" class="caption">19640 条黄 V 微博帖子</text>
+<text x="482" y="589" text-anchor="middle" class="caption">183 个用户；2013-2025</text>
+    </g>
+    
+    <g>
+      <rect x="625" y="500" width="245" height="108" class="node-echo"/>
+      <rect x="625" y="500" width="245" height="108" class="node-main mint"/>
+      <text x="747" y="542" text-anchor="middle" class="label">二分类标签</text>
+      <text x="747" y="579" text-anchor="middle" class="caption">高关注 / 低关注</text>
+<text x="747" y="597" text-anchor="middle" class="caption">样本比例约 50%</text>
+    </g>
+    
+    <g>
+      <rect x="890" y="500" width="245" height="108" class="node-echo"/>
+      <rect x="890" y="500" width="245" height="108" class="node-main graphite"/>
+      <text x="1012" y="542" text-anchor="middle" class="label">五类特征组</text>
+      <text x="1012" y="579" text-anchor="middle" class="caption">词项、主题、结构</text>
+<text x="1012" y="597" text-anchor="middle" class="caption">时间、情绪</text>
+    </g>
+    <path d="M452,313 C452,395 482,430 482,500" class="flow sky-flow"/><path d="M712,313 C712,398 748,430 748,500" class="flow mint-flow"/><path d="M972,313 C972,398 1012,430 1012,500" class="flow sky-flow"/>
+</svg>

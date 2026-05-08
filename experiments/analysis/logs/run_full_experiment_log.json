@@ -1,0 +1,48 @@
+{
+  "dataset_rows": 434988,
+  "dataset_columns": 19,
+  "train_rows": 347990,
+  "test_rows": 86998,
+  "selection_quantile": 0.8,
+  "selection_threshold": 8.0,
+  "selection_subset_rows": 87953,
+  "label_quantile": 0.8,
+  "threshold": 0.0010113233656645734,
+  "weights": {
+    "comment_num": 0.33023674404628584,
+    "star_num": 0.29554791151084775,
+    "retweet_num": 0.3742153444428664
+  },
+  "runtime_seconds": 1174.8985750675201,
+  "best_model": {
+    "model_id": "G",
+    "feature_set": "PACK",
+    "test_f1": 0.4390436049946823,
+    "test_roc_auc": 0.7211654639584646
+  },
+  "artifacts": {
+    "main_metrics_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\main_metrics.csv",
+    "supplement_metrics_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\supplement_metrics.csv",
+    "label_summary_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\label_summary.csv",
+    "verification_report_md": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\verification_report.md",
+    "figures": [
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\hot_label_distribution.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\test_f1_scores.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\test_roc_auc_scores.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\test_f1_scores_extra_models.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\test_roc_auc_scores_extra_models.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\test_pr_auc_scores_extra_models.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\pr_curve_comparison.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\yearly_hot_rate.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\shap_top_features_model_c.png",
+      "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\shap_feature_group_importance.png"
+    ],
+    "shap_summary_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\shap_summary_model_c.csv",
+    "shap_top_features_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\shap_top_features_model_c.csv",
+    "shap_top_features_png": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\shap_top_features_model_c.png",
+    "shap_feature_group_summary_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\shap_feature_group_summary.csv",
+    "shap_feature_group_importance_png": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\shap_feature_group_importance.png",
+    "shap_summary_png": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\figures\\shap_summary.png"
+  },
+  "warnings": []
+}

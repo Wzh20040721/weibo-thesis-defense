@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1040" viewBox="0 0 1620 1040" role="img">
+  <title>样本筛选与关注度标签构建流程图</title>
+  <desc>标签由评论数、点赞数、转发数的熵权综合热度得分生成</desc>
+  
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e8e1d7" opacity="0.38"/>
+      <circle cx="16" cy="12" r="0.8" fill="#e8e1d7" opacity="0.22"/>
+      <circle cx="10" cy="22" r="0.9" fill="#e8e1d7" opacity="0.18"/>
+    </pattern>
+    <marker id="arrow-sky" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#2f7cf6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-mint" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#24b36b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#d79210" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-ink" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#2d2926" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    :root { --ink:#2d2926; --muted:#746a61; --paper:#fcfbf7; --sky:#dcebff; --mint:#dff7e8; --sand:#fff0cf; --amber:#ffe8b5; --graphite:#eae6e1; --coral:#ffe0d7; }
+    .bg { fill: var(--paper); }
+    .title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 34px; font-weight: 700; fill: var(--ink); }
+    .subtitle { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 17px; fill: var(--muted); font-weight: 600; }
+    .label { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 20px; font-weight: 700; fill: var(--ink); }
+    .caption { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 13px; font-weight: 600; fill: var(--muted); }
+    .small { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 14px; fill: var(--muted); font-weight: 600; }
+    .group-title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 18px; fill: #7a6f66; font-weight: 700; }
+    .node-main { stroke: var(--ink); stroke-width: 3; rx: 18; ry: 18; }
+    .node-echo { stroke: var(--ink); stroke-width: 1.5; fill: none; opacity: .45; rx: 18; ry: 18; transform: translate(3px, -3px); }
+    .sky { fill: var(--sky); } .mint { fill: var(--mint); } .sand { fill: var(--sand); } .amber { fill: var(--amber); } .graphite { fill: var(--graphite); } .coral { fill: var(--coral); }
+    .group { fill: none; stroke: #ded4c8; stroke-width: 2; stroke-dasharray: 10 12; rx: 22; ry: 22; }
+    .flow { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 12 10; animation: dash 2.2s linear infinite; }
+    .sky-flow { stroke: #2f7cf6; marker-end: url(#arrow-sky); } .mint-flow { stroke: #24b36b; marker-end: url(#arrow-mint); } .amber-flow { stroke: #d79210; marker-end: url(#arrow-amber); } .ink-flow { stroke: #2d2926; marker-end: url(#arrow-ink); }
+    .static { fill: none; stroke: #7a6f66; stroke-width: 2.5; stroke-dasharray: 7 8; marker-end: url(#arrow-ink); }
+    @keyframes dash { to { stroke-dashoffset: -44; } }
+  </style>
+
+  <rect width="1620" height="1040" class="bg"/>
+  <rect width="1620" height="1040" fill="url(#paper-dots)" opacity=".75"/>
+  <text x="70" y="80" class="title">样本筛选与关注度标签构建流程图</text>
+  <text x="70" y="112" class="subtitle">标签由评论数、点赞数、转发数的熵权综合热度得分生成</text>
+  <rect x="95" y="170" width="560" height="760" class="group"/><text x="125" y="205" class="group-title">样本筛选</text><rect x="850" y="170" width="650" height="760" class="group"/><text x="880" y="205" class="group-title">标签生成</text>
+    <g>
+      <rect x="230" y="250" width="300" height="80" class="node-echo"/>
+      <rect x="230" y="250" width="300" height="80" class="node-main sky"/>
+      <text x="380" y="290" text-anchor="middle" class="label">原始 AI 话题微博数据</text>
+      
+    </g>
+    
+    <g>
+      <rect x="230" y="365" width="300" height="80" class="node-echo"/>
+      <rect x="230" y="365" width="300" height="80" class="node-main sky"/>
+      <text x="380" y="405" text-anchor="middle" class="label">数据清洗</text>
+      
+    </g>
+    
+    <g>
+      <rect x="230" y="480" width="300" height="80" class="node-echo"/>
+      <rect x="230" y="480" width="300" height="80" class="node-main sky"/>
+      <text x="380" y="508" text-anchor="middle" class="label">保留关键字段</text>
+      <text x="380" y="545" text-anchor="middle" class="caption">正文、时间、互动、认证、发帖数</text>
+    </g>
+    
+    <g>
+      <rect x="230" y="595" width="300" height="80" class="node-echo"/>
+      <rect x="230" y="595" width="300" height="80" class="node-main amber"/>
+      <text x="380" y="635" text-anchor="middle" class="label">用户发帖数 > 50</text>
+      
+    </g>
+    
+    <g>
+      <rect x="230" y="710" width="300" height="80" class="node-echo"/>
+      <rect x="230" y="710" width="300" height="80" class="node-main mint"/>
+      <text x="380" y="750" text-anchor="middle" class="label">黄 V 个人认证筛选</text>
+      
+    </g>
+    <path d="M380,330 L380,365" class="flow sky-flow"/><path d="M380,445 L380,480" class="flow sky-flow"/><path d="M380,560 L380,595" class="flow amber-flow"/><path d="M380,675 L380,710" class="flow amber-flow"/>
+    <g>
+      <rect x="315" y="845" width="360" height="82" class="node-echo"/>
+      <rect x="315" y="845" width="360" height="82" class="node-main graphite"/>
+      <text x="495" y="874" text-anchor="middle" class="label">最终分析样本</text>
+      <text x="495" y="911" text-anchor="middle" class="caption">19640 条帖子；183 个用户；2013-2025</text>
+    </g>
+    <path d="M380,790 L495,845" class="flow mint-flow"/><path d="M675,886 C775,886 830,290 1010,290" class="flow sky-flow"/>
+    <g>
+      <rect x="1010" y="250" width="320" height="80" class="node-echo"/>
+      <rect x="1010" y="250" width="320" height="80" class="node-main sky"/>
+      <text x="1170" y="278" text-anchor="middle" class="label">三类互动指标</text>
+      <text x="1170" y="315" text-anchor="middle" class="caption">评论数 / 点赞数 / 转发数</text>
+    </g>
+    
+    <g>
+      <rect x="1010" y="365" width="320" height="80" class="node-echo"/>
+      <rect x="1010" y="365" width="320" height="80" class="node-main sky"/>
+      <text x="1170" y="405" text-anchor="middle" class="label">归一化或标准化处理</text>
+      
+    </g>
+    
+    <g>
+      <rect x="1010" y="480" width="320" height="80" class="node-echo"/>
+      <rect x="1010" y="480" width="320" height="80" class="node-main mint"/>
+      <text x="1170" y="520" text-anchor="middle" class="label">熵权法计算权重</text>
+      
+    </g>
+    
+    <g>
+      <rect x="1010" y="595" width="320" height="80" class="node-echo"/>
+      <rect x="1010" y="595" width="320" height="80" class="node-main mint"/>
+      <text x="1170" y="635" text-anchor="middle" class="label">熵权综合热度得分</text>
+      
+    </g>
+    
+    <g>
+      <polygon points="1170,700 1325,750 1170,800 1015,750" fill="var(--amber)" stroke="var(--ink)" stroke-width="3"/>
+      <polygon points="1170,700 1325,750 1170,800 1015,750" fill="none" stroke="var(--ink)" stroke-width="1.5" opacity=".45" transform="translate(3,-3)"/>
+      <text x="1170" y="740" text-anchor="middle" class="label">是否位于前 50%</text>
+      <text x="1170" y="773" text-anchor="middle" class="caption">中位数阈值</text>
+    </g>
+    <path d="M1170,330 L1170,365" class="flow sky-flow"/><path d="M1170,445 L1170,480" class="flow mint-flow"/><path d="M1170,560 L1170,595" class="flow mint-flow"/><path d="M1170,675 L1170,700" class="flow amber-flow"/>
+    <g>
+      <rect x="925" y="870" width="245" height="74" rx="37" ry="37" class="node-echo"/>
+      <rect x="925" y="870" width="245" height="74" rx="37" ry="37" class="node-main graphite"/>
+      <text x="1047" y="907" text-anchor="middle" class="label">低关注标签</text>
+      
+    </g>
+    
+    <g>
+      <rect x="1250" y="870" width="245" height="74" rx="37" ry="37" class="node-echo"/>
+      <rect x="1250" y="870" width="245" height="74" rx="37" ry="37" class="node-main sand"/>
+      <text x="1372" y="907" text-anchor="middle" class="label">高关注标签</text>
+      
+    </g>
+    <path d="M1110,795 C1060,840 1030,855 1048,870" class="flow ink-flow"/><path d="M1230,795 C1320,835 1370,850 1372,870" class="flow amber-flow"/>
+</svg>

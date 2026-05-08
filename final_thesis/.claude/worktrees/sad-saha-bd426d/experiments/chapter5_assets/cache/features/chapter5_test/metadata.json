@@ -1,0 +1,25 @@
+{
+  "cache_version": 5,
+  "fit": false,
+  "build_d": true,
+  "cache_key": "chapter5_test",
+  "data_fingerprint": "ccae72a2ba84a0a822604caac4e4fd191995b2fe9cc73a1e360bb7cc47efdbe2",
+  "vectorizer_signature": {
+    "kind": "word_only",
+    "word_max_features": 1000,
+    "word_min_df": 50,
+    "word_max_df": 0.9,
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "word_sublinear_tf": true,
+    "fitted_vocabulary_size": 1000
+  },
+  "text_svd": {
+    "kind": "TruncatedSVD",
+    "n_components": 20,
+    "random_state": 42,
+    "components_hash": "265894dec5fa4bd62956bca915168c2c852793657b3f231bb620f0142b748471"
+  }
+}

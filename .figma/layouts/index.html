@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前端布局预览 - 选择您的设计风格</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 48px;
+            color: white;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: linear-gradient(90deg, #00e5c4, #4da6ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .header p {
+            font-size: 16px;
+            color: #9090a8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 24px;
+        }
+        .card {
+            background: #13131a;
+            border: 1px solid #28283a;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border-color: #00e5c4;
+        }
+        .preview {
+            height: 240px;
+            background: #0d0d12;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .preview iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            transform: scale(0.4);
+            transform-origin: center center;
+            pointer-events: none;
+        }
+        .info {
+            padding: 20px;
+        }
+        .number {
+            display: inline-block;
+            background: linear-gradient(135deg, #00e5c4, #00b39f);
+            color: #0d0d12;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #f0f0f5;
+        }
+        .desc {
+            font-size: 13px;
+            color: #9090a8;
+            line-height: 1.6;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .feature {
+            background: #1a1a24;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            color: #00e5c4;
+        }
+        .cta {
+            margin-top: 48px;
+            text-align: center;
+            padding: 32px;
+            background: #13131a;
+            border-radius: 16px;
+            border: 1px solid #28283a;
+        }
+        .cta h2 {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+        .cta p {
+            color: #9090a8;
+            margin-bottom: 24px;
+        }
+        .select-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff4d6a, #c73e54);
+            color: white;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .select-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,77,106,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎨 前端布局预览</h1>
+            <p>请浏览以下10种设计风格，选择您最喜欢的一种，我将为您完整实现。选择时考虑整体风格、色彩搭配、布局结构和交互体验。</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_01_classic_dashboard.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">01</span>
+                    <h3 class="title">经典仪表盘</h3>
+                    <p class="desc">简洁专业的经典布局，适合严谨的学术研究场景。清晰的信息层次，直观的操作流程。</p>
+                    <div class="features">
+                        <span class="feature">白色主题</span>
+                        <span class="feature">顶部导航</span>
+                        <span class="feature">四列统计</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_02_minimalist.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">02</span>
+                    <h3 class="title">极简主义</h3>
+                    <p class="desc">极简黑色侧边栏设计，大量留白，突出内容本身。适合追求简洁高效的用户。</p>
+                    <div class="features">
+                        <span class="feature">极简设计</span>
+                        <span class="feature">图标导航</span>
+                        <span class="feature">卡片网格</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_03_tech_dark.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">03</span>
+                    <h3 class="title">科技感深色</h3>
+                    <p class="desc">深色背景配合霓虹渐变，科技感十足。适合喜欢炫酷风格的用户，发光效果增强视觉冲击。</p>
+                    <div class="features">
+                        <span class="feature">深色主题</span>
+                        <span class="feature">发光效果</span>
+                        <span class="feature">霓虹渐变</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_04_card_grid.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">04</span>
+                    <h3 class="title">卡片网格</h3>
+                    <p class="desc">清新的浅色背景，卡片式布局带阴影层次感。柔和的色彩搭配，舒适的视觉体验。</p>
+                    <div class="features">
+                        <span class="feature">浅色主题</span>
+                        <span class="feature">卡片阴影</span>
+                        <span class="feature">圆角设计</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_05_sidebar_focus.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">05</span>
+                    <h3 class="title">侧边栏聚焦</h3>
+                    <p class="desc">宽幅侧边栏设计，提供更多空间展示导航和状态信息。强调侧边栏的重要性。</p>
+                    <div class="features">
+                        <span class="feature">宽侧边栏</span>
+                        <span class="feature">状态显示</span>
+                        <span class="feature">深色导航</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_06_gradient.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">06</span>
+                    <h3 class="title">双色渐变</h3>
+                    <p class="desc">紫蓝色渐变贯穿全站，顶部横幅欢迎区设计。时尚感强，视觉效果突出。</p>
+                    <div class="features">
+                        <span class="feature">紫蓝渐变</span>
+                        <span class="feature">欢迎横幅</span>
+                        <span class="feature">卡片装饰</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_07_glassmorphism.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">07</span>
+                    <h3 class="title">玻璃拟态</h3>
+                    <p class="desc">流行的玻璃态设计，半透明毛玻璃效果。梦幻渐变背景，现代感强。</p>
+                    <div class="features">
+                        <span class="feature">毛玻璃效果</span>
+                        <span class="feature">半透明</span>
+                        <span class="feature">渐变背景</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_08_shadcn_light.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">08</span>
+                    <h3 class="title">Shadcn UI 浅色</h3>
+                    <p class="desc">采用 shadcn/ui 设计语言的浅色版本。线条清晰，色彩克制，专业感强。</p>
+                    <div class="features">
+                        <span class="feature">shadcn/ui</span>
+                        <span class="feature">浅色主题</span>
+                        <span class="feature">极简边框</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_09_shadcn_dark.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">09</span>
+                    <h3 class="title">Shadcn UI 深色</h3>
+                    <p class="desc">采用 shadcn/ui 设计语言的深色版本。沉稳内敛，适合长时间使用。</p>
+                    <div class="features">
+                        <span class="feature">shadcn/ui</span>
+                        <span class="feature">深色主题</span>
+                        <span class="feature">专业设计</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="preview">
+                    <iframe src="layout_10_pro_dashboard.html"></iframe>
+                </div>
+                <div class="info">
+                    <span class="number">10</span>
+                    <h3 class="title">专业数据面板</h3>
+                    <p class="desc">专为数据可视化设计的面板布局。暗色背景突出数据，带趋势指标的统计卡片。</p>
+                    <div class="features">
+                        <span class="feature">数据面板</span>
+                        <span class="feature">趋势指标</span>
+                        <span class="feature">暗色专业</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta">
+            <h2>✨ 选择您最喜欢的设计</h2>
+            <p>请告诉我您选择的布局编号（1-10），我将为您完整实现到 Vue.js 项目中。</p>
+            <p style="font-size: 13px; margin-top: 16px; color: #666;">
+                或者如果您想要混合多种布局的特点，也可以告诉我您的想法！
+            </p>
+        </div>
+    </div>
+</body>
+</html>

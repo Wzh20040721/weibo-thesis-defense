@@ -1,0 +1,117 @@
+# Experiment Configuration for Binary Hot Classification with Follower Groups
+# ============================================================================
+
+# Experiment metadata
+experiment_name: "binary_hot_followers"
+experiment_version: "v1"
+description: "Binary hot classification using entropy-weighted heat labels within follower groups"
+
+# Data configuration
+data_version: "weibo_ai_cleaned"  # Path or identifier for the base table
+use_feature_cache: false  # Whether to use cached features
+
+# Label construction configuration
+labeling:
+  method: "hot_binary_followers"  # Label construction method
+  # For hot_binary_v1 parameters (used within each follower group):
+  selection_quantile: 0.8  # Top X% for calibration subset within each group (0.8 = top 20%)
+  label_quantile: 0.8  # Top Y% labeled as hot within each group (0.8 = top 20%)
+  # For hot_binary_followers specific parameters:
+  group_boundaries: [1000, 10000, 100000, 1000000]  # Follower group boundaries
+    # Creates 5 groups:
+    # - Group 0: followers < 1000
+    # - Group 1: 1000 <= followers < 10000
+    # - Group 2: 10000 <= followers < 100000
+    # - Group 3: 100000 <= followers < 1000000
+    # - Group 4: followers >= 1000000
+
+# Feature configuration
+features:
+  # Enable/disable feature groups
+  text_features:
+    enabled: true
+    features:
+      text_length: true
+      question_count: true
+      exclaim_count: true
+      sentence_count: true
+      avg_sentence_length: true
+      punctuation_count: true
+      punctuation_density: true
+      has_link: true
+      mention_count: true
+      topic_count: true
+      digit_count: true
+      token_count: true
+      type_token_ratio: true
+      ai_term_count: true
+      positive_hint_count: true
+      negative_hint_count: true
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: true
+
+  stat_features:
+    enabled: true
+    features:
+      comment_num: true
+      star_num: true
+      retweet_num: true
+      log_comment: true
+      log_star: true
+      log_retweet: true
+      total_engagement: true
+
+  sentiment_features:
+    enabled: true
+    features:
+      sentiment_score: true
+      sentiment_index_daily: true
+      sentiment_index_monthly_mean: true
+
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]  # Unigrams and bigrams
+    sublinear_tf: true
+    use_svd: true
+    svd_components: 20
+
+  # Which pre-built feature sets to create
+  build_sets: ["combined"]  # combined = all enabled features
+
+# Data split configuration
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+# Model configuration
+model:
+  name: "xgboost"
+  task_type: "binary"
+  # XGBoost parameters
+  n_estimators: 300
+  max_depth: 4
+  learning_rate: 0.06
+  subsample: 0.9
+  colsample_bytree: 0.9
+  # LogisticRegression parameters (used if name: logistic_regression)
+  max_iter: 1000
+  solver: "liblinear"
+  class_weight: "balanced"
+  # Early stopping
+  early_stopping_rounds: 25
+
+# Output configuration
+output_dir: "experiments/results"
+save_predictions: true
+save_model: false
+save_plots: true

@@ -1,0 +1,91 @@
+# Model C: XGBoost + Feature A+B (TF-IDF + meta + extra text features)
+# ============ Yellow V (个人认证) Users Only =============
+# Description: XGBoost with enhanced feature set, filtered to personal verified users
+
+experiment_name: "model_C_yellow_v"
+experiment_version: "v1"
+description: "XGBoost + Feature A+B - Yellow V users only (19640 posts from 183 users)"
+
+data_version: "D:/LearningResources/毕业论文/data/clean/yellow_v_posts.csv"
+
+# Label configuration
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.95
+  label_quantile: 0.95
+
+# Feature configuration - Feature A+B = TF-IDF + base meta + extra text features
+features:
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 5
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: false
+
+  # Full text features for A+B
+  text_features:
+    enabled: true
+    features:
+      text_length: true
+      question_count: true
+      exclaim_count: true
+      sentence_count: true
+      avg_sentence_length: true
+      punctuation_count: true
+      punctuation_density: true
+      has_link: true
+      mention_count: true
+      topic_count: true
+      digit_count: true
+      token_count: true
+      type_token_ratio: true
+      ai_term_count: true
+      positive_hint_count: true
+      negative_hint_count: true
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: false
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: false
+
+# Data split
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+# Model: XGBoost with prediction threshold
+model:
+  model_id: "C"
+  name: "xgboost"
+  task_type: "binary"
+  feature_set: "AB"
+  n_estimators: 300
+  max_depth: 4
+  learning_rate: 0.06
+  subsample: 0.9
+  colsample_bytree: 0.9
+  min_child_weight: 1
+  gamma: 0.0
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  prediction_threshold: 0.47
+  early_stopping_rounds: 25
+
+# Output
+output_dir: "experiments/results"
+save_predictions: true
+save_model: false
+save_plots: true

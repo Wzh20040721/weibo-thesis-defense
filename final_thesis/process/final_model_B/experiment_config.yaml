@@ -1,0 +1,102 @@
+data_split:
+  random_state: 42
+  stratify: true
+  test_size: 0.2
+data_version: D:/LearningResources/毕业论文/data/clean/yellow_v_posts.csv
+description: XGBoost + 5000 TF-IDF + Time + LDA Topic - Yellow V users, Top 50% label
+experiment_name: final_model
+experiment_version: B
+features:
+  build_sets:
+  - A
+  - AB
+  - D
+  sentiment_features:
+    enabled: false
+    features: {}
+  stat_features:
+    enabled: false
+    features: {}
+  text_features:
+    enabled: false
+    features: {}
+  tfidf:
+    cache_dir: experiments/cache
+    cache_suffix: ''
+    enabled: true
+    max_df: 0.9
+    max_features: 5000
+    min_df: 5
+    ngram_range:
+    - 1
+    - 2
+    sublinear_tf: true
+    svd_components: 20
+    use_svd: false
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_holiday: false
+      is_weekend: true
+  topic_features:
+    enabled: true
+    exclude_ai_topics: true
+    max_df: 0.85
+    max_features: 3000
+    min_df: 5
+    n_topics: 15
+labeling:
+  group_boundaries:
+  - 1000
+  - 10000
+  - 100000
+  - 1000000
+  interaction_quantile: 0.95
+  label_quantile: 0.5
+  method: hot_binary_v1
+  selection_quantile: 0.5
+model:
+  base_models: null
+  catboost_depth: 6
+  catboost_iterations: 300
+  catboost_learning_rate: 0.05
+  class_weight: balanced
+  colsample_bytree: 0.9
+  early_stopping_rounds: 25
+  feature_set: A_topic
+  gamma: 0.0
+  hard_negative_threshold: 0.6
+  hard_negative_weight: 1.8
+  learning_rate: 0.06
+  max_delta_step: 0
+  max_depth: 4
+  max_iter: 1000
+  min_child_weight: 1
+  model_id: B
+  n_estimators: 200
+  name: xgboost
+  prediction_threshold: 0.5
+  random_state: 42
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  scale_pos_weight: null
+  solver: liblinear
+  stage1_learning_rate: 0.08
+  stage1_max_depth: 4
+  stage1_n_estimators: 150
+  stage2_learning_rate: 0.12
+  stage2_max_depth: 3
+  stage2_min_samples: 10
+  stage2_n_estimators: 75
+  subsample: 0.9
+  target_recall: 0.98
+  task_type: binary
+  uncertain_lower_ratio: 0.5
+  uncertain_upper_ratio: 1.5
+output_dir: experiments/results
+save_model: true
+save_plots: true
+save_predictions: true
+use_feature_cache: true

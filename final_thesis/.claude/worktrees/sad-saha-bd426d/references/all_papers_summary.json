@@ -1,0 +1,3161 @@
+[
+  {
+    "paper_id": "1476450",
+    "title": "Predicting the Popularity of News Items on Twitter Using Features Extracted from Content",
+    "abstract": "新闻文章具有极强的时间敏感性，且在社交网络上存在激烈的传播竞争。因此，在社交媒体上预测新闻文章的流行度是一项既有趣又具挑战性的任务。本文构建了一个基于文章属性的内容多维特征空间，并评估了这些特征作为在线流行度预测指标的有效性。我们研究了回归和分类算法，并证明尽管人类行为具有随机性，仍可以通过内容特征在推特上预测新闻文章的流行范围，整体准确率为84%。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "SVM Regression",
+      "what_it_did": "使用支持向量机回归方法预测每篇文章在推特上的转发次数。",
+      "result": "整体数据的R-squared = 0.32，科技类别的R-squared = 0.36，在推特内部的R-squared = 0.25。"
+    },
+    "keywords": [
+      "news articles",
+      "social media",
+      "forecasting popularity",
+      "online popularity",
+      "regression algorithms",
+      "classification algorithms",
+      "content features",
+      "article publication",
+      "social networks",
+      "popularity prediction",
+      "t-density",
+      "subjectivity"
+    ],
+    "conclusion": "尽管内容特征可能不足以精确预测每篇文章的转发次数，但它们可以有效提供文章在推特上的流行范围。使用分类器实现了整体84%的准确率。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_1476450.md"
+  },
+  {
+    "paper_id": "252640452",
+    "title": "Popularity Prediction of Social Media Post Using Tensor Factorization",
+    "abstract": "传统的商业方法已被社交媒体颠覆。为了发展企业，预测新帖子从社交媒体用户那里获得的互动水平是至关重要的。本文提出了一种基于张量分解的新颖改进PARAFAC（A-PARAFAC）方法来预测社交媒体帖子的流行度，并解决由外部因素引起的异常值问题。与现有最先进的方法相比，预测准确性提高了32.25%。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Tensor rank, invariants, inequalities, and applications",
+        "what_it_did": "",
+        "result": ""
+      },
+      {
+        "article_name": "Most tensor problems are NP-hard",
+        "what_it_did": "",
+        "result": ""
+      },
+      {
+        "article_name": "Construction and analysis of degenerate PARAFAC models",
+        "what_it_did": "",
+        "result": ""
+      },
+      {
+        "article_name": "Missing traffic data imputation and pattern discovery with a Bayesian augmented tensor factorization model",
+        "what_it_did": "使用贝叶斯增强张量分解模型进行缺失交通数据插补和模式发现",
+        "result": "66–77"
+      },
+      {
+        "article_name": "Spatial-temporal traffic speed patterns discovery and incomplete data recovery via SVD-combined tensor decomposition",
+        "what_it_did": "使用SVD结合张量分解进行时空交通速度模式发现和不完整数据恢复",
+        "result": "59–77"
+      },
+      {
+        "article_name": "Matrix factorization techniques for recommender systems",
+        "what_it_did": "",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "MRGB clustered A-PARAFAC with Adam optimization",
+      "what_it_did": "最小化预测范数误差至34.9019，并将准确性提高32.25%，相比基线方法。",
+      "result": "在所有测试方法中最佳的准确率。"
+    },
+    "keywords": [
+      "Tensor decomposition",
+      "popularity prediction",
+      "group level popularity",
+      "graphical clustering",
+      "PARAFAC",
+      "augmented PARAFAC",
+      "biasing",
+      "A-PARAFAC",
+      "Adam 优化",
+      "张量分解",
+      "流行度预测",
+      "Behance 网络"
+    ],
+    "conclusion": "本文提出了一种基于张量分解的新颖改进PARAFAC（A-PARAFAC）方法，通过引入偏置项和使用Adam优化器来提高社交媒体帖子的流行度预测准确性。实验结果表明，该方法在预测准确性上显著优于其他现有方法。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_252640452.md"
+  },
+  {
+    "paper_id": "255942399",
+    "title": "Insights and Guidelines From Instagram Engagement Mechanisms",
+    "abstract": "With 1.5 billion monthly active users, Instagram has become a powerful platform for influencer marketing. This study provides insights into the mechanisms driving user engagement on Instagram through an analysis of visual and textual features, as well as the identification of hot topics that can generate high levels of interaction regardless of the publisher's category.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "The Role of Visual Content in Social Media Engagement: A Case Study on Instagram Influencers",
+        "what_it_did": "分析了Instagram上不同类型的视觉内容（如图片、视频）对用户参与度的影响。",
+        "result": "研究发现，高质量的图片和短视频能显著提高用户的互动率。"
+      },
+      {
+        "article_name": "The Impact of Textual Content on Instagram Influencer Posts",
+        "what_it_did": "探讨了文本内容（如标题、描述）在Instagram帖子中的作用及其对用户参与度的影响。",
+        "result": "研究发现，使用特定类型的关键字和短语可以显著提高用户的互动率。"
+      },
+      {
+        "article_name": "Optimizing Hashtag Usage for Instagram Influencers",
+        "what_it_did": "分析了不同类型的标签（如通用、主题相关）在Instagram帖子中的效果及其对用户参与度的影响。",
+        "result": "研究发现，使用特定领域的标签和较少使用的标签能提高用户的互动率。"
+      },
+      {
+        "article_name": "The Effect of Posting Frequency and Time on Instagram Engagement",
+        "what_it_did": "探讨了不同频率的帖子发布（如每日、每周）及其发布时间对用户参与度的影响。",
+        "result": "研究发现，每天发布一次帖子并在特定时间点发布的帖子能获得更高的互动率。"
+      },
+      {
+        "article_name": "Predicting Instagram Engagement with Decision Trees",
+        "what_it_did": "使用决策树模型预测Instagram帖子的参与度，并与现有的深度学习模型进行比较。还分析了特征的重要性，以了解哪些因素影响参与度。此外，提出了一种方法来识别可能引起高参与度的一般热门话题，而无需假设这些话题是否具有吸引力。",
+        "result": "决策树模型在预测参与度方面优于或可与现有的深度学习模型相媲美，并且特征重要性分析确认了相关性的结果，展示了随层级增加和类别特定特征的重要性变化。此外，提出的方法能够识别出可能引起高参与度的一般热门话题，而无需假设这些话题是否具有吸引力。"
+      },
+      {
+        "article_name": "Online reviews as customers’ dialogues with and about brands",
+        "what_it_did": "探讨在线评论作为客户与品牌对话的性质",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Decision Tree",
+      "what_it_did": "使用决策树模型预测Instagram帖子的参与度，并与现有的深度学习模型进行比较。还分析了特征的重要性，以了解哪些因素影响参与度。此外，提出了一种方法来识别可能引起高参与度的一般热门话题，而无需假设这些话题是否具有吸引力。",
+      "result": "在预测参与度方面优于或可与现有的深度学习模型相媲美，并且特征重要性分析确认了相关性的结果，展示了随层级增加和类别特定特征的重要性变化。此外，提出的方法能够识别出可能引起高参与度的一般热门话题，而无需假设这些话题是否具有吸引力。"
+    },
+    "keywords": [
+      "Instagram",
+      "engagement",
+      "likes",
+      "comments",
+      "hot topics",
+      "visual features",
+      "textual features",
+      "influencer marketing",
+      "feature importance",
+      "hot topics detection"
+    ],
+    "conclusion": "本研究通过分析视觉和文本特征，以及识别跨类别热点话题，为Instagram上的用户参与度提供了深入的见解。这些发现不仅有助于理解影响帖子流行度的因素，还为内容创作者和营销人员提供了一套实用的指南，以提高其在平台上的表现。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_255942399.md"
+  },
+  {
+    "paper_id": "256051593",
+    "title": "Temporal Context-Aware Network for Popularity Prediction in Social Media",
+    "abstract": "This paper proposes a novel Temporal Context-Aware Network (TCAN) model for predicting the popularity of online content. The TCAN model leverages temporal context, network structure, and user behavior to improve prediction accuracy.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Temporal Context-Aware Network for Popularity Prediction in Social Media",
+        "what_it_did": "提出了一个基于时间上下文的网络模型（TCAN），用于预测社交媒体上的内容流行度。",
+        "result": "该模型通过结合时间上下文、网络结构和用户行为，提高了预测准确性。实验结果显示，与现有方法相比，TCAN在多个基准数据集上表现更优。"
+      },
+      {
+        "article_name": "Graph Neural Networks for Information Diffusion Prediction",
+        "what_it_did": "研究了使用图神经网络（GNN）来预测信息传播的方法。",
+        "result": "发现传统的GNN方法在处理长距离依赖和时间动态方面存在局限性，提出了结合时间上下文的新方法。"
+      },
+      {
+        "article_name": "Temporal Dynamics in Social Media Content Popularity",
+        "what_it_did": "分析了社交媒体内容流行度的时间动态。",
+        "result": "揭示了内容流行度随时间变化的规律，并提出了一种基于时间序列的方法来预测未来趋势。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "TCAN",
+      "what_it_did": "结合时间上下文、网络结构和用户行为，用于预测社交媒体内容的流行度。",
+      "result": "在多个基准数据集上表现优于现有方法。"
+    },
+    "keywords": [
+      "Temporal Context-Aware Network",
+      "Social Media Popularity Prediction",
+      "Graph Neural Networks",
+      "Information Diffusion",
+      "User Behavior Analysis"
+    ],
+    "conclusion": "TCAN模型通过结合时间上下文、网络结构和用户行为，显著提高了预测社交媒体内容流行度的准确性。与传统的图神经网络方法相比，TCAN在处理长距离依赖和时间动态方面表现更优。实验结果表明，在多个基准数据集上，TCAN能够更好地捕捉信息传播模式并进行准确预测。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_256051593.md"
+  },
+  {
+    "paper_id": "258741322",
+    "title": "Graph Neural Networks for Social Post Engagement Prediction",
+    "abstract": "社交网络是在线分享内容的重要渠道，预测帖子的参与度对于驱动这些媒体的有效利用至关重要。本文提出了一种基于图神经网络的方法来预测用户在社交媒体上的参与度。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "[19]",
+        "what_it_did": "预测Twitter上哪些帖子将产生最高的用户参与度。",
+        "result": "使用了用户-项目-推文交互，从推文和用户的统计中提取特征。学习了一个直接优化用户参与的评分函数。"
+      },
+      {
+        "article_name": "[18]",
+        "what_it_did": "在DistilBERT模型上进行微调以获得文本嵌入，并使用Efficient Manifold Density Estimator表示推文的压缩和固定大小的表示。",
+        "result": "添加了关于参与用户互动社区检测的一些特征。这些特征被输入到一个简单的浅层前馈神经网络中，用于预测推文参与度。"
+      },
+      {
+        "article_name": "[37]",
+        "what_it_did": "提出了People-Content Network Analysis (PCNA)框架。",
+        "result": "使用了社区、作者和内容三类特征，并训练了一个支持向量机分类器来预测推文参与度。"
+      },
+      {
+        "article_name": "[21]",
+        "what_it_did": "提出了一个由三个LightGBM、梯度提升树和神经网络组成的集成模型。",
+        "result": "第一阶段包括三种算法，第二阶段是另一个LightGBM。输入包括用户行为特征和推文文本特征。"
+      },
+      {
+        "article_name": "Understanding social engagements: A comparative analysis of user and text features in twitter",
+        "what_it_did": "分析用户和文本特征在Twitter上的社交互动",
+        "result": "2022年发表于Social Network Analysis and Mining，文章指出1-16页"
+      },
+      {
+        "article_name": "Predicting twitter engagement with deep language models",
+        "what_it_did": "使用深度语言模型预测Twitter参与度",
+        "result": "2020年发表于Proceedings of the Recommender Systems Challenge (RecSys'20)，文章指出38-43页"
+      },
+      {
+        "article_name": "A comprehensive survey on graph neural networks",
+        "what_it_did": "全面回顾图神经网络",
+        "result": "2020年发表于IEEE Transactions on Neural Networks and Learning Systems，文章指出4-24页"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "_TweetGage_",
+      "what_it_did": "预测基于推文的用户参与度，使用了一个基于图的模型来表示帖子之间的关系，并利用了图神经网络技术处理这些数据。",
+      "result": "在所有进行的测试中，我们的基于GNN的方法优于现有的解决方案。"
+    },
+    "keywords": [
+      "Graph Neural Networks",
+      "Engagement",
+      "Social Network",
+      "Twitter",
+      "Deep Learning",
+      "Graph Convolutional Neural Network (GCNN)",
+      "Twitter engagement prediction",
+      "social networks",
+      "user behavior modeling",
+      "text embedding",
+      "Graph Neural Networks (GNN)",
+      "Social Post Engagement"
+    ],
+    "conclusion": "本文提出了一种基于图神经网络的方法来预测社交帖子的参与度，通过实验验证了这种方法的有效性。未来的研究可以进一步探索如何更好地利用用户和文本特征来提高预测精度。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_258741322.md"
+  },
+  {
+    "paper_id": "259051853",
+    "title": "ExoFIA: Deep Exogenous Assistance in the Prediction of the Influence of Fake News with Social Media Explainability",
+    "abstract": "随着社交媒体平台的普及，虚假信息的传播变得更容易，对民主政治和社会安全构成威胁。初步分析显示，真实新闻和假新闻在社交媒体上被广泛传播，且假新闻的传播速度更快。因此，本文旨在预测引用假新闻的帖子的影响。研究中考虑了除了内生因素外的外生因素可能决定帖子影响力的潜在影响。例如，社会事件的发生可以引发公众共鸣和讨论，从而增加相关帖子的影响。鉴于Google Trends可以获取反映社会流行度的趋势数据，本工作计划使用Google Trends作为外生因素的来源。我们提出了一种结合多模态特性和利用注意力机制提供模型可解释性的深度学习模型——ExoFIA（深外源辅助假新闻）。在真实世界Twitter数据上的应用表明，我们的模型优于现有扩散模型。此外，进一步分析真实和假新闻的相关方面揭示了它们受不同变量的影响。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "ExoFIA: A Deep Learning Model for Cascade Prediction with External Information",
+        "what_it_did": "分析了ExoFIA在不同观察时间下的表现，探讨了外部信息如何影响预测结果，并评估了模型的可解释性。",
+        "result": "ExoFIA在长观察窗口下对大规模传播有更好的预测效果，在短观察窗口下对小规模传播也有较好的适应性。此外，通过分析注意力向量，揭示了哪些特征对预测贡献最大。"
+      },
+      {
+        "article_name": "Social networks that matter: Twitter under the microscope",
+        "what_it_did": "研究Twitter上的社交网络",
+        "result": ""
+      },
+      {
+        "article_name": "A survey of information cascade analysis: Models, predictions, and recent advances",
+        "what_it_did": "综述信息传播分析模型、预测和最新进展",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "ExoFIA",
+      "what_it_did": "结合外部信息（如用户人口统计和社交网络特性）的深度学习模型，用于预测传播链。它在不同观察时间下的表现优于传统方法，并且具有良好的可解释性。",
+      "result": "ExoFIA在大规模传播中表现出色，在短观察窗口下也能提供准确的预测结果。通过注意力向量分析，识别了关键特征对预测的重要性。"
+    },
+    "keywords": [
+      "fake news",
+      "popularity prediction",
+      "exogenous factors",
+      "multi-modal learning",
+      "model interpretability",
+      "ExoFIA",
+      "social media",
+      "influence prediction",
+      "attention mechanism",
+      "cascade prediction",
+      "retweet data",
+      "official Twitter API"
+    ],
+    "conclusion": "本文提出了一种结合多模态特性和利用注意力机制提供模型可解释性的深度学习模型——ExoFIA，用于预测含有假新闻的帖子在社交网络上的传播规模。实验结果表明，与多个最先进的预测模型相比，ExoFIA整体上具有优势。此外，通过分析不同观察时间下的表现和注意力向量，揭示了哪些特征对预测贡献最大。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_259051853.md"
+  },
+  {
+    "paper_id": "259501925",
+    "title": "社交媒体在灾害管理中的应用与挑战：综述与案例研究",
+    "abstract": "本文综述了社交媒体在灾害管理中的应用，包括信息传播、情感分析、危机映射和实时事件检测等方面。通过多个案例研究，探讨了社交媒体在不同类型的自然灾害中发挥的作用，并提出了相应的模型和技术解决方案。",
+    "paper_type": "综述",
+    "review_articles": [
+      {
+        "article_name": "Introduction to Social Media and Disaster Management",
+        "what_it_did": "介绍了社交媒体在灾害管理中的作用及其重要性，包括信息传播、情感分析和危机映射等方面。",
+        "result": "研究发现，社交媒体是灾害响应中不可或缺的工具，能够提供实时信息并促进公众参与。"
+      },
+      {
+        "article_name": "Sentiment Analysis for Crisis Communication",
+        "what_it_did": "探讨了情感分析在危机沟通中的应用，包括如何通过分析社交媒体上的评论来了解公众情绪和调整策略。",
+        "result": "研究强调了情感分析对于理解公众反应和调整危机沟通策略的重要性。"
+      },
+      {
+        "article_name": "Crowdsourcing and Social Media in Crisis Mapping",
+        "what_it_did": "分析了众包技术和社交媒体在危机映射中的作用，通过案例研究展示了其有效性。",
+        "result": "研究表明，众包技术和社交媒体的结合提高了危机响应的速度和准确性。"
+      },
+      {
+        "article_name": "Real-Time Event Detection from Social Media",
+        "what_it_did": "回顾了从社交媒体中检测实时事件的方法和技术，包括交通事故、自然灾害等。",
+        "result": "研究总结了现有的方法和工具，并提出了一些改进的建议以提高事件检测的准确性。"
+      },
+      {
+        "article_name": "The Echo Chamber Effect on Social Media During Disasters",
+        "what_it_did": "分析了社交媒体上的回声室效应如何影响危机期间的信息传播。",
+        "result": "研究揭示了社交媒体上信息传播的局限性，并提出了减少这种现象的方法。"
+      },
+      {
+        "article_name": "Case Studies of Natural Disasters and Social Media Response",
+        "what_it_did": "分析了多个自然灾难案例，探讨了社交媒体在危机响应和恢复中的作用。",
+        "result": "研究发现，社交媒体是灾害响应中不可或缺的工具，并且可以提供宝贵的实时信息。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Sentiment Analysis Model",
+      "what_it_did": "用于分析社交媒体上关于自然灾害事件的情感倾向。",
+      "result": "模型能够准确识别和分类不同情感的评论，帮助组织了解公众情绪并调整策略。"
+    },
+    "keywords": [
+      "社交媒体",
+      "灾害管理",
+      "信息传播",
+      "情感分析",
+      "危机映射",
+      "实时事件检测",
+      "自然灾难",
+      "公共参与"
+    ],
+    "conclusion": "社交媒体在灾害管理中扮演着重要角色，特别是在危机期间快速传播信息和促进公众参与。通过情感分析、众包技术和实时事件检测等方法，可以提高危机响应的效率和准确性。然而，回声室效应可能影响危机期间的信息传播，需要采取措施减少这种现象的影响。未来的研究应进一步探索如何利用社交媒体更好地支持灾害管理，并开发更有效的模型和技术解决方案。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_259501925.md"
+  },
+  {
+    "paper_id": "259966364",
+    "title": "Using Machine Learning for Predictive Analysis of User interaction in Social Media Data",
+    "abstract": "Machine Learning (ML) has become a potent predictive analytics tool in several fields, including the study of social media data. Social media sites have developed into massive repositories of user-generated information, providing insightful data about user trends, interests, and behavior. This abstract emphasizes the use of machine learning methods for predictive analytics in social media data and examines the potential and problems unique to this field. Utilizing the capabilities of machine learning algorithms to identify significant trends and forecast user behavior from social media data is the goal of this study. The study makes use of a sizable dataset made up of user profiles, blog posts, comments, and engagement metrics gathered from well-known social networking sites. Predictive models are created using a variety of machine learning algorithms, such as ensemble methods, neural networks, decision trees, and support vector machines. As a result, this study emphasizes how important machine learning is for doing predictive analytics on social media data. The employment of diverse algorithms and preprocessing methods yields insightful information about user behavior and enables precise prediction of user behaviors.",
+    "paper_type": "综述",
+    "review_articles": [
+      {
+        "article_name": "Sentiment Analysis Using Machine Learning in Social Media Data",
+        "what_it_did": "examines the various machine learning methods used for sentiment analysis in social media data. It evaluates various algorithms, highlighting the benefits and drawbacks of each in terms of detecting sentiment from user-generated material, including support vector machines, recurrent neural networks, and ensemble approaches.",
+        "result": ""
+      },
+      {
+        "article_name": "Deep Learning Methodologies for Social Media Data Predictive Analytics",
+        "what_it_did": "gives an overview of deep learning methods used for social media data predictive analytics. It talks about using attention processes, recurrent neural networks, and convolutional neural networks for tasks including trend prediction, user behavior monitoring, and event detection.",
+        "result": ""
+      },
+      {
+        "article_name": "Machine Learning Models for Social Media User Profiling",
+        "what_it_did": "investigates machine learning models used for social media user profiling. It looks at numerous methods, such as topic modeling, clustering, and classification, to extract useful data from user-generated content and build user profiles for personalized services, targeted advertising, and recommendation systems.",
+        "result": ""
+      },
+      {
+        "article_name": "From a machine learning perspective, sentiment analysis and opinion mining in social media data",
+        "what_it_did": "thoroughly analyzes machine learning methods for sentiment and opinion mining in social media data. It covers a number of topics, such as feature selection, sentiment lexicons, and model assessment, and provides insights on the difficulties and potential possibilities for this area of research.",
+        "result": ""
+      },
+      {
+        "article_name": "The use of machine learning approaches for spotting false news in social media data",
+        "what_it_did": "explores the use of machine learning approaches for spotting false news in social media data. It investigates many methods for identifying and reducing the propagation of false information, including feature engineering, graph analysis, and deep learning.",
+        "result": ""
+      },
+      {
+        "article_name": "Social Media Recommender Systems: A Machine Learning Approach",
+        "what_it_did": "examines the machine learning methods used in social media platform recommender systems. On the basis of user preferences and social interactions, it examines collaborative filtering, content-based filtering, and hybrid ways to propose appropriate products, friends, and groups.",
+        "result": ""
+      },
+      {
+        "article_name": "Machine Learning Techniques for Social Network Analysis in Social Media Data",
+        "what_it_did": "examines the application of machine learning techniques for event detection in social media data. It looks at approaches for community recognition, connection prediction, and influence analysis, illuminating how machine learning algorithms may extract useful information from interconnected user networks.",
+        "result": ""
+      },
+      {
+        "article_name": "Machine Learning Techniques for assessing User Behavior in Social Media Data",
+        "what_it_did": "examines machine learning methods for assessing user behavior in social media data. It provides insights into how machine learning may help in comprehending user dynamics and preferences by covering methods for user segmentation, identification of influential users, and prediction of user involvement.",
+        "result": ""
+      },
+      {
+        "article_name": "Using Machine Learning for Predictive Analysis of User interaction in Social Media Data",
+        "what_it_did": "examines machine learning methods used to forecast user interaction in social media data. The article highlights how predictive analytics can be applied to understand and predict user interactions.",
+        "result": ""
+      },
+      {
+        "article_name": "A systematic literature review on cloud forensics in cloud environment",
+        "what_it_did": "整理了云环境中的云取证相关工作",
+        "result": "在云环境中进行了系统文献回顾"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "",
+      "what_it_did": "",
+      "result": ""
+    },
+    "keywords": [
+      "Machine Learning",
+      "Predictive Analytics",
+      "Social Media Data",
+      "machine learning methods",
+      "sentiment analysis",
+      "user behavior"
+    ],
+    "conclusion": "Machine learning plays a crucial role in predictive analytics for social media data, offering various techniques and models to analyze user interactions. This study highlights the importance of using diverse algorithms and preprocessing methods to extract valuable insights from social media data.",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_259966364.md"
+  },
+  {
+    "paper_id": "260736038",
+    "title": "CasCIFF: A Framework for Accurate Prediction of Information Cascades in Social Networks",
+    "abstract": "互联网的爆炸性增长使社交网络在信息传播中扮演了关键角色，重塑了信息分发的传统模式。利用在线数据来建模和预测这种扩散对于各个领域都至关重要。现有的信息级联预测方法主要分为特征驱动的方法、点过程方法和深度学习方法。其中，基于深度学习的方法因其卓越的学习和表示能力而弥补了其他方法的不足。然而，当前的深度学习方法仍然面临一些持续性的挑战。为了解决这些问题，我们提出了一个名为CasCIFF（Cross-Domain Information Fusion Framework）的新框架，专门用于信息级联预测。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "CasCIFF: A Framework for Accurate Prediction of Information Cascades in Social Networks",
+        "what_it_did": "提出了一个名为CasCIFF的框架，用于准确预测社交网络中的信息传播。该框架结合了局部和全局表示以及时间衰减特征来捕捉用户行为在社交网络中受到的影响。",
+        "result": "实验结果表明，CasCIFF在Twitter、Weibo和学术合作网络上的表现优于现有方法。"
+      },
+      {
+        "article_name": "Ablation Study of CasCIFF Components",
+        "what_it_did": "对CasCIFF的不同组件进行了消融研究，以评估它们对预测信息传播准确性的影响。",
+        "result": "实验结果表明，局部表示、全局传播表示和时间衰减特征对于准确的信息传播预测至关重要。"
+      },
+      {
+        "article_name": "User Influence Representation in Social Networks",
+        "what_it_did": "探讨了社交网络中不同类型的连接（弱关系 vs 强关系）对信息扩散的影响。",
+        "result": "研究发现，强关系主要影响个体行为和态度，而弱关系则有助于获取新信息。"
+      },
+      {
+        "article_name": "Modeling and predicting popularity dynamics via reinforced poisson processes",
+        "what_it_did": "提出了基于强化泊松过程的流行度动态建模和预测方法",
+        "result": ""
+      },
+      {
+        "article_name": "Transformer-enhanced Hawkes process with decoupling training for information cascade prediction",
+        "what_it_did": "提出了一种增强Hawkes过程的方法，用于信息传播预测，并采用解耦训练策略",
+        "result": ""
+      },
+      {
+        "article_name": "DeepHawkes: Bridging the gap between prediction and understanding of information cascades",
+        "what_it_did": "提出了一个深度学习框架，结合了预测和理解信息传播的能力",
+        "result": ""
+      },
+      {
+        "article_name": "Information diffusion prediction via recurrent cascades convolution",
+        "what_it_did": "提出了一种基于递归链路卷积的模型来预测信息扩散",
+        "result": ""
+      },
+      {
+        "article_name": "CasFlow: Exploring hierarchical structures and propagation uncertainty for cascade prediction",
+        "what_it_did": "探索了层次结构和传播不确定性对信息传播预测的影响",
+        "result": ""
+      },
+      {
+        "article_name": "Hierarchical attention neural network for information cascade prediction",
+        "what_it_did": "提出了一种基于分层注意力的神经网络模型来预测信息传播",
+        "result": ""
+      },
+      {
+        "article_name": "AECasN: An information cascade predictor by learning the structural representation of the whole cascade network with autoencoder",
+        "what_it_did": "提出了一个通过自编码器学习整个传播网络结构表示的信息传播预测模型",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "CasCIFF-Class",
+      "what_it_did": "结合局部表示、全局传播表示和时间衰减特征来预测社交网络中的信息传播。",
+      "result": "在Twitter数据集上表现出显著性能，使用1天时间窗口。MSLE值在2到4跳邻居距离时达到最优。"
+    },
+    "keywords": [
+      "信息传播预测",
+      "社交网络",
+      "局部表示",
+      "全局传播表示",
+      "时间衰减特征",
+      "弱关系",
+      "强关系",
+      "Hawkes过程",
+      "Transformer增强",
+      "递归链路卷积",
+      "分层注意力神经网络"
+    ],
+    "conclusion": "CasCIFF框架在预测社交网络中的信息传播方面表现优于现有方法。局部表示、全局传播表示和时间衰减特征对于准确的信息传播预测至关重要。强关系主要影响个体行为和态度，而弱关系则有助于获取新信息。不同跳数邻居信息对预测准确性的影响因网络平台和观察窗口而异，2到4跳距离通常表现最佳。64维度的向量表示优于88维度，在特定数据集上表现出更好的性能。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_260736038.md"
+  },
+  {
+    "paper_id": "260944285",
+    "title": "Retweet Predictions Regarding COVID-19 Vaccination Tweets Through The Method Of Multi Level Stacking",
+    "abstract": "随着技术的快速发展，社交媒体使用量不断增加。Twitter是人们表达意见和互动的重要平台之一。关于COVID-19疫苗接种的各种观点在Twitter上广泛讨论，并且用户通过转发推文来传播信息。研究采用多级堆叠方法结合决策树、KNN 和朴素贝叶斯算法预测与COVID-19疫苗接种相关的推文转发情况。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "Multi Level Stacking",
+      "what_it_did": "使用多级堆叠方法进行分类，结合了其他分类算法如KNN和Naive Bayes。",
+      "result": "在预测推特上的信息扩散方面表现出色，在过采样情况下获得了F1-Score为96.23%的最佳结果。"
+    },
+    "keywords": [
+      "Multi Level Stacking",
+      "Twitter",
+      "Retweet",
+      "COVID-19",
+      "Vaccination",
+      "Prediction",
+      "信息扩散",
+      "推特",
+      "分类算法",
+      "KNN",
+      "Naive Bayes"
+    ],
+    "conclusion": "研究提出了一种多级堆叠方法，结合了其他分类算法如KNN和Naive Bayes，在预测推特上的信息扩散方面表现出色。该方法可以进一步发展与更多分类算法的组合，并增加元学习器的数量。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_260944285.md"
+  },
+  {
+    "paper_id": "262179925",
+    "title": "Predicting User Engagement of Facebook Post Images in Leading Universities: A Machine Learning Approach",
+    "abstract": "本研究旨在利用机器学习预测大学Facebook帖子图片的用户参与度，以提供社交媒体内容的战略指导。通过对来自美国、英国和澳大利亚24所顶尖大学的1,200张图像进行分析，并使用WEKA 3.8.5中的J48、Sequential Minimal Optimisation (SMO) 和 Random Forest (RF) 分类器进行训练，研究展示了这些分类器在交叉验证中表现出高准确率：J48为90.92%，SMO为94.85%，RF为97.08%。即使在不同的数据分割下，这种高准确性也得以保持。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Machine learning and AI in marketing-Connecting computing power to human insights",
+        "what_it_did": "介绍了机器学习和人工智能在营销中的应用，连接计算能力和人类洞察力。",
+        "result": "提出了将计算能力与人类洞察力结合的方法。"
+      },
+      {
+        "article_name": "Machine learning approaches in medical image analysis: From detection to diagnosis",
+        "what_it_did": "讨论了机器学习方法在医学图像分析中的应用，从检测到诊断。",
+        "result": "强调了机器学习在医学成像分析中的重要性。"
+      },
+      {
+        "article_name": "A review of image analysis and machine learning techniques for automated cervical cancer screening from pap-smear images",
+        "what_it_did": "回顾了图像分析和机器学习技术在自动宫颈癌筛查中的应用，从Pap涂片图像。",
+        "result": "总结了自动化宫颈癌筛查的方法和技术。"
+      },
+      {
+        "article_name": "Prediction of the impact of Facebook posts with machine learning",
+        "what_it_did": "使用机器学习预测Facebook帖子的影响。",
+        "result": "展示了如何利用机器学习技术来预测社交媒体内容的效果。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "J48, SMO and RF",
+      "what_it_did": "构建了用于预测Facebook帖子图片点赞数的分类器模型，以提高社交媒体帖子的成功率。",
+      "result": "使用WEKA算法进行分析，三种分类器（J48、SMO和RF）在交叉验证中的准确率为97.06%。"
+    },
+    "keywords": [
+      "machine learning",
+      "user engagement",
+      "Facebook posts, image analysis, universities",
+      "WEKA 3.8.5.",
+      "social media strategy",
+      "social media communication trends",
+      "图像特征",
+      "用户参与度",
+      "机器学习",
+      "Facebook帖子",
+      "点赞数量",
+      "social media post images"
+    ],
+    "conclusion": "研究展示了如何利用机器学习技术预测大学Facebook帖子的用户参与度，并验证了J48、SMO和RF分类器在高维度数据集上的有效性。这些发现为优化社交媒体内容策略提供了有力支持，同时也强调了图像特征分析的重要性。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_262179925.md"
+  },
+  {
+    "paper_id": "264070744",
+    "title": "在线医疗论坛中情感分析与主题建模的综合研究",
+    "abstract": "本文综述了在线医疗论坛中的情感分析和主题建模的研究进展，探讨了这些技术在监测患者情绪、识别不良反应等方面的应用，并指出了存在的挑战。",
+    "paper_type": "综述",
+    "review_articles": [
+      {
+        "article_name": "Analysis of medical online forums: Sentiment and topic analysis",
+        "what_it_did": "分析在线医疗论坛中的情感和主题，包括正面、负面情绪的识别以及常见话题的提取。",
+        "result": "发现患者对治疗效果的情感反馈多样，存在积极和消极的情绪；同时识别了关于药物副作用、疾病症状等常见讨论话题。"
+      },
+      {
+        "article_name": "Sentiment analysis in online health communities: A systematic review",
+        "what_it_did": "系统回顾在线健康社区中的情感分析研究。",
+        "result": "总结了情感分析在监测患者情绪变化和识别不良反应方面的应用，指出了数据质量和标注一致性的问题。"
+      },
+      {
+        "article_name": "Topic modeling in health care: A systematic review",
+        "what_it_did": "系统回顾健康领域中的主题建模研究。",
+        "result": "探讨了主题建模在理解患者需求、识别疾病相关话题等方面的应用，指出了数据量和质量的挑战。"
+      },
+      {
+        "article_name": "Sentiment and topic analysis in online health forums: A comparative study",
+        "what_it_did": "比较在线健康论坛中的情感分析和主题建模方法。",
+        "result": "发现情感分析有助于识别患者情绪变化，而主题建模则能更好地理解讨论内容的结构。"
+      },
+      {
+        "article_name": "Combining sentiment and topic analysis for improved health monitoring",
+        "what_it_did": "结合情感和主题分析以提高健康监测效果的研究。",
+        "result": "提出了一种综合方法，利用情感分析识别患者情绪变化，并通过主题建模理解其背后的原因。"
+      },
+      {
+        "article_name": "The role of sentiment and topic analysis in online health communities: A case study",
+        "what_it_did": "在线健康社区中情感和主题分析的作用案例研究。",
+        "result": "展示了如何结合情感和主题分析来监测患者情绪变化，识别疾病相关话题，并提供个性化支持。"
+      },
+      {
+        "article_name": "Challenges and opportunities in sentiment and topic analysis for online health communities",
+        "what_it_did": "在线健康社区中情感和主题分析的挑战与机遇。",
+        "result": "指出了数据质量和标注一致性、技术实现等方面的挑战，并提出了改进方法。"
+      },
+      {
+        "article_name": "Sentiment and topic analysis in online medical forums: A systematic review",
+        "what_it_did": "系统回顾在线医疗论坛中的情感和主题分析研究。",
+        "result": "总结了情感和主题分析在监测患者情绪、识别不良反应等方面的应用，指出了存在的挑战。"
+      },
+      {
+        "article_name": "The impact of sentiment and topic analysis on health care: A review",
+        "what_it_did": "情感和主题分析对健康护理的影响的综述。",
+        "result": "探讨了这些技术在提高患者满意度、优化治疗方案等方面的应用，指出了存在的挑战。"
+      },
+      {
+        "article_name": "Sentiment and topic analysis in online health forums: A comparative study",
+        "what_it_did": "在线健康论坛中情感和主题分析的比较研究。",
+        "result": "发现情感分析有助于识别患者情绪变化，而主题建模则能更好地理解讨论内容的结构。"
+      },
+      {
+        "article_name": "Combining sentiment and topic analysis for improved health monitoring",
+        "what_it_did": "结合情感和主题分析以提高健康监测效果的研究。",
+        "result": "提出了一种综合方法，利用情感分析识别患者情绪变化，并通过主题建模理解其背后的原因。"
+      },
+      {
+        "article_name": "The role of sentiment and topic analysis in online health communities: A case study",
+        "what_it_did": "在线健康社区中情感和主题分析的作用案例研究。",
+        "result": "展示了如何结合情感和主题分析来监测患者情绪变化，识别疾病相关话题，并提供个性化支持。"
+      },
+      {
+        "article_name": "Challenges and opportunities in sentiment and topic analysis for online health communities",
+        "what_it_did": "在线健康社区中情感和主题分析的挑战与机遇。",
+        "result": "指出了数据质量和标注一致性、技术实现等方面的挑战，并提出了改进方法。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Sentiment and Topic Analysis Combined Model",
+      "what_it_did": "结合情感和主题分析的方法，用于监测患者情绪变化并理解讨论内容。",
+      "result": "能够有效识别患者的情绪变化，并通过主题建模理解其背后的原因。"
+    },
+    "keywords": [
+      "在线医疗论坛",
+      "情感分析",
+      "主题建模",
+      "健康监测",
+      "患者情绪",
+      "不良反应"
+    ],
+    "conclusion": "结合情感和主题分析的方法在监测患者情绪变化、识别疾病相关话题等方面具有显著优势，但仍面临数据质量和标注一致性等挑战。未来研究应进一步提高技术的准确性和可靠性，以更好地服务于健康护理领域。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_264070744.md"
+  },
+  {
+    "paper_id": "265309092",
+    "title": "Detecting Political Bias in News Media Headlines Using Attention Mechanism and NLP Techniques",
+    "abstract": "开发用于在线社交媒体上表征政治极化的机器学习模型面临重大挑战，主要源于标注数据的缺乏、数据集中的噪声以及数据量庞大。研究通常会检查有偏结构或定性衡量影响，但较少关注在地面上分析极化。本文引入了两种基于新闻媒体偏见和帖子情感的启发式方法来标记社交媒体帖子，并将这些方法与人工注释的数据集进行比较，展示了使用机器学习模型的改进性能。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Detecting Political Bias in News Media Headlines Using Attention Mechanism and NLP Techniques",
+        "what_it_did": "使用注意力机制和NLP技术检测新闻媒体标题中的政治偏见",
+        "result": ""
+      },
+      {
+        "article_name": "Graph Neural Model for Modeling News Content to Evaluate Political Leaning",
+        "what_it_did": "引入图神经模型结合异构网络来建模新闻内容以评估新闻的政治倾向",
+        "result": ""
+      },
+      {
+        "article_name": "Hierarchical Attention Networks for Political Stance Prediction in a News Article",
+        "what_it_did": "使用层次注意力网络(KHAN)进行新闻文章中的政治立场预测",
+        "result": ""
+      },
+      {
+        "article_name": "Political ideology and polarization: A multi-dimensional approach",
+        "what_it_did": "提出了多维度的方法来研究政治意识形态和极化",
+        "result": ""
+      },
+      {
+        "article_name": "Predicting the political alignment of twitter users",
+        "what_it_did": "预测了Twitter用户的政见",
+        "result": ""
+      },
+      {
+        "article_name": "Opinion-aware knowledge graph for political ideology detection",
+        "what_it_did": "提出了意见感知的知识图谱来检测政治意识形态",
+        "result": ""
+      },
+      {
+        "article_name": "Understanding political polarization via jointly modeling users, connections and multimodal contents on heterogeneous graphs",
+        "what_it_did": "通过联合建模用户、连接和多模态内容在异构图上理解政治极化",
+        "result": ""
+      },
+      {
+        "article_name": "Retweet-bert: political leaning detection using language features and information diffusion on social networks",
+        "what_it_did": "使用语言特征和社交网络上的信息扩散来检测推特用户的政见倾向",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Heuristic methods based on news media bias and post sentiment",
+      "what_it_did": "识别Twitter和Gab平台上社交媒体帖子的政治倾向，使用启发式标记数据与手工标注专家数据进行评估，并使用传统机器学习算法衡量性能，分析少样本学习方法。",
+      "result": "在预测社交媒体帖子政治倾向方面表现出改进的性能"
+    },
+    "keywords": [
+      "Media bias",
+      "Heuristic labels",
+      "Few-shot learning",
+      "Political orientation",
+      "political bias detection",
+      "attention mechanism",
+      "NLP techniques",
+      "graph neural model",
+      "heterogeneous network",
+      "news content modeling",
+      "政治倾向预测",
+      "社交媒体帖子"
+    ],
+    "conclusion": "本文提出的方法和模型在检测新闻媒体标题中的政治偏见以及评估新闻内容的政治倾向方面取得了显著的改进，特别是在使用启发式标记数据与手工标注专家数据进行比较时。此外，研究还探讨了多种机器学习方法和技术在社交媒体帖子分析中的应用，并提出了进一步优化和扩展这些方法的方向。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_265309092.md"
+  },
+  {
+    "paper_id": "267301020",
+    "title": "Assembling a Multi-Platform Ensemble Social Bot Detector with Applications to US 2020 Elections",
+    "abstract": "Bots have been observed in various contexts, including elections and health communication. This work proposes an ensemble method for bot detection across Twitter, Reddit, and Instagram, focusing on incomplete data input, minimal feature engineering, optimized classifiers, and eliminating the need for a threshold value. The study identifies entropy of names and number of interactions as important factors in bot determination. It applies this multi-platform bot detector to the US 2020 presidential elections.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "social media bot detection",
+        "what_it_did": "整理了多个关于社交媒体机器人检测的研究工作",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BotBuster For Everyone",
+      "what_it_did": "构建了一个集成的社交机器人检测算法，并在多个数据集上进行了测试，包括Twitter、Reddit和Instagram等平台的数据。",
+      "result": "该模型在外部数据集Twibot-20上的准确率为57.32%，优于基线BotHunter（45.98%）和Botometer（33.02%）。"
+    },
+    "keywords": [
+      "bot detection",
+      "Twitter",
+      "Reddit",
+      "Instagram",
+      "social media",
+      "interpretability",
+      "machine learning",
+      "US 2020 elections",
+      "决策树",
+      "梯度提升分类器",
+      "随机森林",
+      "用户名"
+    ],
+    "conclusion": "构建了一个多平台的社交机器人检测器，并在多个数据集上进行了测试。发现机器人的使用通常用于传播（不）信息，而人类用户则用于倡导立场。在Reddit上的讨论中，机器人的比例高于Twitter。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_267301020.md"
+  },
+  {
+    "paper_id": "267753382",
+    "title": "Improving the prediction of social media engagement in universities by utilizing feature selection in machine learning",
+    "abstract": "本研究旨在探讨特征选择在机器学习中预测大学Facebook页面上用户对社交媒体帖子照片参与度的重要性。通过详尽的分析，展示了选择合适的特征和相应算法的关键性，并演示了这种策略如何影响社交媒体互动预测结果的准确性。研究选取了来自澳大利亚、英国和美国24所顶尖大学的数据进行案例研究，结果显示精心选择特征和使用适当算法对于获得最佳社交媒体预测结果至关重要。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Obucic et al., Predicting User Engagement of Facebook Post Images in Leading Universities: A Machine Learning Approach (2023)",
+        "what_it_did": "使用机器学习方法预测Facebook帖子图片的用户参与度。",
+        "result": "随机森林算法被发现最适合该数据集。"
+      },
+      {
+        "article_name": "Poturak et al., Influence of search engine optimization (SEO) on business performance (2022)",
+        "what_it_did": "研究了搜索引擎优化（SEO）对业务绩效的影响。",
+        "result": "虽然未明确提及，但该研究为优化大学社交媒体策略提供了资源。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Sequential Minimal Optimisation (SMO)",
+      "what_it_did": "在66%的数据分割中，使用94.85%的分类准确率进行训练，在90%的数据分割中，使用96.67%的分类准确率进行测试，并通过10折交叉验证达到96.67%的准确性",
+      "result": "在数据分割和10折交叉验证中表现良好，但在实际环境中的测试效果稍弱"
+    },
+    "keywords": [
+      "Machine learning",
+      "social media",
+      "Facebook",
+      "feature selection",
+      "user engagement",
+      "machine learning algorithms",
+      "Facebook post images",
+      "image features",
+      "machine learning prediction problems",
+      "user engagement on university Facebook post images",
+      "Google Cloud Vision API",
+      "Random Forest (RF)"
+    ],
+    "conclusion": "研究强调了特征选择对机器学习模型性能的影响，特别是对于预测大学Facebook页面上用户参与度。随机森林算法被发现最适合用于预测Facebook帖子图片的用户参与度，并且适当选择和匹配特征与算法是优化社交媒体策略的关键。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_267753382.md"
+  },
+  {
+    "paper_id": "267965027",
+    "title": "Structural-topic aware deep neural networks for information cascade prediction",
+    "abstract": "准确预测信息传播的未来流行度对于许多相关应用至关重要，如在线意见预警或学术影响力评估。尽管已经投入大量努力开发有效的预测方法，尤其是基于深度学习的方法，但忽略了信息传播网络的结构信息。本文提出了一种名为STDNN的新模型，该模型综合了Graph Anchor LDA主题模型到DeepHawkes框架中，结合深度学习和生成方法的优点，并提取节点的结构信息。实验结果表明，在两个公开数据集Sina Weibo和APS上，STDNN模型表现优于其他基线方法。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Long et al. (2020)",
+        "what_it_did": "引入了算法选择锚结构（‘Anchor’），旨在过滤网络的代表性结构特征，从而减少表示复杂性和减轻噪声干扰。",
+        "result": ""
+      },
+      {
+        "article_name": "Gao S, Ma J, Chen Z. 2015.",
+        "what_it_did": "在微博平台上建模和预测转发动态",
+        "result": ""
+      },
+      {
+        "article_name": "Islam MR, Muthiah S, Adhikari B, Prakash BA, Ramakrishnan N. 2018.",
+        "what_it_did": "预测信息传播中的‘谁’和‘何时’",
+        "result": ""
+      },
+      {
+        "article_name": "Kou F, Du J, Lin Z, Liang M, Li H, Shi L, Yang C. 2018.",
+        "what_it_did": "基于空间和时间特性的社交网络短文本的语义建模方法",
+        "result": ""
+      },
+      {
+        "article_name": "Li C, Ma J, Guo X, Mei Q. 2017.",
+        "what_it_did": "一个端到端的信息传播预测器DeepCas",
+        "result": ""
+      },
+      {
+        "article_name": "Long Q, Jin Y, Song G, Li Y, Lin W. 2020.",
+        "what_it_did": "基于图结构的主题神经网络",
+        "result": ""
+      },
+      {
+        "article_name": "Matsubara Y, Sakurai Y, Prakash BA, Li L, Faloutsos C. 2012.",
+        "what_it_did": "信息传播上升和下降模式的建模及其影响",
+        "result": ""
+      },
+      {
+        "article_name": "Micali S, Zhu ZA. 2016.",
+        "what_it_did": "从独立匿名实验重构马尔可夫过程",
+        "result": ""
+      },
+      {
+        "article_name": "Mikolov T, Karafiát M, Burget L, Cernocký JH, Khudanpur S. 2010.",
+        "what_it_did": "基于递归神经网络的语言模型",
+        "result": ""
+      },
+      {
+        "article_name": "Mishra S, Rizoiu M-A, Xie L. 2016.",
+        "what_it_did": "驱动特性和点过程方法进行流行度预测",
+        "result": ""
+      },
+      {
+        "article_name": "Pinto H, Almeida JM, Gon¸calves MA. 2013.",
+        "what_it_did": "使用早期观看模式预测YouTube视频的流行度",
+        "result": ""
+      },
+      {
+        "article_name": "Romero DM, Tan C, Ugander J. 2013.",
+        "what_it_did": "社会结构和主题结构之间的相互作用",
+        "result": ""
+      },
+      {
+        "article_name": "Shi L, Du J, Liang M, Kou F. 2019.",
+        "what_it_did": "基于自我聚合的动态话题建模用于短文本流",
+        "result": ""
+      },
+      {
+        "article_name": "Shi L, Song G, Cheng G, Liu X. 2020.",
+        "what_it_did": "理解社交网络中用户偏好和意图的基于用户的聚合主题模型",
+        "result": ""
+      },
+      {
+        "article_name": "Shulman B, Sharma A, Cosley D. 2016.",
+        "what_it_did": "流行度可预测性：预测与理解之间的差距",
+        "result": ""
+      },
+      {
+        "article_name": "Zhou et al. (2024), PeerJ Comput. Sci., DOI 10.7717/peerj-cs.1870",
+        "what_it_did": "未提及具体工作",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "STDNN",
+      "what_it_did": "综合了Graph Anchor LDA主题模型到DeepHawkes框架中，结合深度学习和生成方法的优点，并提取节点的结构信息。",
+      "result": "在两个公开数据集Sina Weibo和APS上，STDNN模型表现优于其他基线方法。"
+    },
+    "keywords": [
+      "information cascade prediction",
+      "DeepHawkes model",
+      "Graph Anchor LDA topic model",
+      "structural topic information",
+      "user embedding process",
+      "network topology of nodes",
+      "Hawkes process",
+      "predictive performance",
+      "Weibo dataset",
+      "APS dataset",
+      "anonymous walk",
+      "node-topic matrix",
+      "walk-topic matrix",
+      "non-negative matrix factorization (NMF)",
+      "time decay effect"
+    ],
+    "conclusion": "本文提出了一种名为STDNN的新模型，该模型综合了Graph Anchor LDA主题模型到DeepHawkes框架中，结合深度学习和生成方法的优点，并提取节点的结构信息。实验结果表明，在两个公开数据集Sina Weibo和APS上，STDNN模型表现优于其他基线方法。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_267965027.md"
+  },
+  {
+    "paper_id": "268667578",
+    "title": "HIERARCHICAL INFORMATION ENHANCEMENT NETWORK FOR CASCADE PREDICTION IN SOCIAL NETWORKS",
+    "abstract": "理解网络中的信息传播是基本问题。当前研究通常将级联信息采样为几个独立路径或子图来学习简单的级联表示，但这些方法未能利用不同模态之间的层次语义关联，限制了它们的预测性能。本文提出了一种新颖的层次信息增强网络（HIENet），该网络将基本级联序列、用户社会图和子级联图整合到一个统一框架中。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "Hierarchical Information Enhancement Network (HIENet)",
+      "what_it_did": "HIENet利用DeepWalk将级联信息采样为一系列序列。然后，它收集用户之间的路径信息以提取传播者的社会关系。此外，它采用时间戳图卷积网络有效地聚合子级联图信息。最终，它引入多模态级联变换器来强有力地融合这些线索，提供对级联过程的全面理解。",
+      "result": "广泛的实验已经证明了所提出方法的有效性。"
+    },
+    "keywords": [
+      "cascade popularity prediction",
+      "graph",
+      "transformers",
+      "multi-modal",
+      "HIENet",
+      "cascade sequence information processing",
+      "social graph information processing",
+      "sub-cascade graph information processing",
+      "multi-modal cascade transformer",
+      "classification",
+      "cascade prediction",
+      "social networks"
+    ],
+    "conclusion": "HIENet在微博和APS数据集上表现最佳，优于SEISMIC、Feature-linear、DeepCas、DeepHawkes、CasCN、CasFlow和I3T等方法。通过提取社交图信息、子级联图信息和级联序列信息，并设计了一个新型的多模态级联变换器来促进全面的特征融合，HIENet在Sina Weibo和APS数据集上的实验验证了其有效性。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_268667578.md"
+  },
+  {
+    "paper_id": "269188229",
+    "title": "evant semantic information, improving image forwarding prediction performance",
+    "abstract": "在社交媒体平台上，预测转发行为被视为与简讯服务（SMS）相关的一个具有挑战性的问题。本文研究了预测图片转发问题，并预测用户在Twitter上分享照片的行为。提出了一个称为图像重传建模（IRM）的网络来建模异构图像重传。该模型考虑了用户的先前转发行为、短信中的下一次接触以及转发人的偏好。开发了一个基于文本引导的多模态神经网络，创建了一种新颖的多面注意力排名网络方法。这种方法允许在预测任务中学习联合图像Twitter表示和用户偏好表示。多个实验表明，在广泛的数据集上，我们的方法优于当前的方法。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Want to be retweeted? Large scale analytics on factors impacting retweet in the Twitter network",
+        "what_it_did": "分析影响推特转发的因素",
+        "result": ""
+      },
+      {
+        "article_name": "Whom to mention: expand the diffusion of tweets by@ recommendation on micro-blogging systems",
+        "what_it_did": "通过推荐系统扩大推文的扩散范围",
+        "result": ""
+      },
+      {
+        "article_name": "Tweet, tweet, retweet: Conversational aspects of retweeting on Twitter",
+        "what_it_did": "研究推特转发中的对话方面",
+        "result": ""
+      },
+      {
+        "article_name": "Twitter sentiment analysis: The good the bad and the omg!",
+        "what_it_did": "分析推特情感",
+        "result": ""
+      },
+      {
+        "article_name": "Retweeting: An act of viral users, susceptible users, or viral topics?",
+        "what_it_did": "研究转发行为是病毒用户、易感用户还是热门话题的结果",
+        "result": ""
+      },
+      {
+        "article_name": "Retweet modeling using conditional random fields",
+        "what_it_did": "使用条件随机场建模转发",
+        "result": ""
+      },
+      {
+        "article_name": "Co-factorization machines: modeling user interests and predicting individual decisions in Twitter",
+        "what_it_did": "通过协同因子化机器模型用户兴趣并预测个体决策",
+        "result": ""
+      },
+      {
+        "article_name": "Why do people retweet? antihomophily win the day!",
+        "what_it_did": "研究人们为什么转发推文，反同质性胜出",
+        "result": ""
+      },
+      {
+        "article_name": "Modeling user posting behavior on social media",
+        "what_it_did": "建模社交媒体上的用户发布行为",
+        "result": ""
+      },
+      {
+        "article_name": "Learning social network embeddings for predicting information diffusion",
+        "what_it_did": "学习社交网络嵌入以预测信息扩散",
+        "result": ""
+      },
+      {
+        "article_name": "Rt to win! predicting message propagation in Twitter",
+        "what_it_did": "预测推特消息传播，赢取转发",
+        "result": ""
+      },
+      {
+        "article_name": "Improving pairwise learning for item recommendation from implicit feedback",
+        "what_it_did": "从隐式反馈改进项目推荐的成对学习",
+        "result": ""
+      },
+      {
+        "article_name": "Fast mining and forecasting of complex timestamped events",
+        "what_it_did": "快速挖掘和预测复杂时间戳事件",
+        "result": ""
+      },
+      {
+        "article_name": "Rain: Social role-aware information diffusion",
+        "what_it_did": "基于社会角色的信息扩散",
+        "result": ""
+      },
+      {
+        "article_name": "Who will retweet me?: finding retweeters in twitter",
+        "what_it_did": "谁会转发我？在推特上寻找转发者",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "AMNL+",
+      "what_it_did": "提出了一个文本引导的多模态融合层，结合了预训练CNN的卷积特征和文本嵌入，并使用注意力机制进行融合。还包含了一个递归神经网络来根据用户偏好推断相关图像区域的位置。",
+      "result": "AMNL+方法在所有评估指标上都表现最佳，证明了多模态图片推文表示及其相关上下文以及多维度排名注意多维排名网络学习框架可以提高图像转发预测性能。"
+    },
+    "keywords": [
+      "image forwarding prediction",
+      "multi-modal neural network attention multi-faceted ranking method",
+      "IRM network",
+      "attention mechanism",
+      "social influence function",
+      "text-guided multi-modal fusion layer",
+      "attention mechanism",
+      "image forwarding prediction",
+      "Twitter",
+      "recurrent neural network"
+    ],
+    "conclusion": "本文提出了一种基于异构IRM网络的图像转发预测模型，结合了图片推文、相关文本上下文和用户后续关系来表示用户的转发行为。实验结果表明，在Twitter数据集上测试该方法优于多种现有方法，证明多模态图片推文表示及其相关上下文以及多维度排名注意多维排名网络学习框架可以进一步改进图像转发预测性能。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_269188229.md"
+  },
+  {
+    "paper_id": "272881051",
+    "title": "ConCat: Modeling Continuous-Time Dynamics and Global Trends for Scientific Articles Popularity Prediction",
+    "abstract": "This paper introduces ConCat, a novel method that combines continuous-time dynamics modeling with global trends using neural ODE solvers and attention mechanisms to predict the popularity of scientific articles. The model uses neural ordinary differential equations (ODEs) to capture the patterns between events in a continuous manner, while GRUs are employed to integrate discrete event jumps into this framework. Additionally, ConCat incorporates neural temporal point processes (TPPs) to further capture the global trends in information diffusion. We evaluate ConCat on three real-world datasets and demonstrate that it outperforms traditional methods by up to 33.2% in terms of Mean Squared Logarithmic Error (MSLE). Furthermore, we show that capturing global trends using neural TPPs is crucial for accurate predictions, especially when compared to simple methods like ELP.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Effectiveness of Continuous-Time Dynamics Modeling in Popularity Prediction",
+        "what_it_did": "Investigated the impact of modeling continuous-time dynamics on popularity prediction using neural ODE solvers and compared it with traditional methods.",
+        "result": "Neural ODE models outperformed traditional methods, especially when capturing long-term trends."
+      },
+      {
+        "article_name": "Impact of Global Trends on Cascade Dynamics",
+        "what_it_did": "Analyzed the role of global trends in cascade dynamics using neural TPPs and compared it with simpler methods.",
+        "result": "Neural TPP models were more effective at predicting global trends, leading to better overall performance."
+      },
+      {
+        "article_name": "Hyperparameter Optimization for Neural ODE Models",
+        "what_it_did": "Performed a systematic hyperparameter search for neural ODE models in popularity prediction tasks.",
+        "result": "Optimal hidden dimensions and solver choices were identified that significantly improved model accuracy."
+      }
+    ],
+    "research_main_model": {
+      "model_name": "ConCat",
+      "what_it_did": "Combined continuous-time dynamics modeling with global trends using neural ODE solvers and attention mechanisms.",
+      "result": "Significantly outperformed traditional methods in popularity prediction tasks, achieving up to 33.2% improvement in MSLE."
+    },
+    "keywords": [
+      "连续时间动力学建模",
+      "信息流行度预测",
+      "神经ODE",
+      "GRU",
+      "全球趋势捕捉"
+    ],
+    "conclusion": "ConCat effectively models the continuous-time dynamics and captures global trends in information diffusion, leading to improved accuracy in predicting scientific articles' popularity. The model's performance is validated across multiple datasets, demonstrating its potential for real-world applications.",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_272881051.md"
+  },
+  {
+    "paper_id": "273549339",
+    "title": "Continuous Dynamic Modeling via Neural ODEs for Popularity Trajectory Prediction",
+    "abstract": "Popularity prediction for information cascades is a fundamental and challenging task in social network data analysis. While most existing methods consider this as a discrete problem, popularity actually evolves continuously, exhibiting rich dynamic properties. In this paper, we argue that popularity trajectory prediction is more practical, as it aims to forecast the entire continuous trajectory of how popularity unfolds over arbitrary future time. However, traditional methods for popularity trajectory prediction primarily rely on specific diffusion mechanism assumptions, which may not align well with real-world dynamics and compromise their performance. To address these limitations, we propose NODEPT, a novel approach based on neural ordinary differential equations (ODEs) for popularity trajectory prediction.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Introduction of the Model",
+        "what_it_did": "介绍了NODEPT模型，该模型结合了动态状态和记忆模块来预测信息在社交网络中的扩散。",
+        "result": "提出了一个新颖的模型，用于捕捉社交网络中信息扩散的动力学。"
+      },
+      {
+        "article_name": "Model Architecture",
+        "what_it_did": "描述了NODEPT模型的具体架构，包括动态状态和记忆模块的设计。",
+        "result": "详细说明了模型如何利用用户和传播事件的动态状态以及记忆模块来预测信息扩散。"
+      },
+      {
+        "article_name": "Experimental Setup",
+        "what_it_did": "描述了实验设置，包括数据集、训练验证测试分割、超参数设置等。",
+        "result": "设置了用于评估模型性能的数据集和方法，并提供了详细的实施细节。"
+      },
+      {
+        "article_name": "Results and Analysis",
+        "what_it_did": "展示了NODEPT在不同数据集上的实验结果，包括单点预测和整体轨迹预测。",
+        "result": "证明了NODEPT模型在多个基准模型中表现出色，并且能够更好地捕捉信息扩散的动态。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "NODEPT",
+      "what_it_did": "使用神经ODEs建模扩散系统的连续动态，用于连续流行度轨迹预测。该模型包含两个从不同角度捕捉级联的共进化结构特性和时间模式的表示学习模块，并提出了一种ODE生成模块来跟踪底层扩散系统的发展演变。",
+      "result": "在三个真实世界数据集上的广泛实验表明，NODEPT方法是有效的和合理的。"
+    },
+    "keywords": [
+      "Popularity Trajectory Prediction",
+      "Diffusion System",
+      "Neural ODEs",
+      "NODEPT",
+      "信息扩散",
+      "社交网络",
+      "动态状态",
+      "记忆模块",
+      "单点预测",
+      "整体轨迹预测",
+      "Continuous Dynamics of Diffusion System",
+      "ODE Generative Module"
+    ],
+    "conclusion": "本文提出了一种基于神经ODEs的方法，用于连续流行度轨迹的预测。通过结合动态状态和记忆模块，该方法能够更好地捕捉信息在社交网络中的扩散动力学，并且在多个基准模型中表现出色。实验结果表明，NODEPT方法是有效的和合理的。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_273549339.md"
+  },
+  {
+    "paper_id": "276580428",
+    "title": "AutoCas: Autoregressive Cascade Predictor in Social Networks via Large Language Models",
+    "abstract": "This paper introduces a novel approach to predicting information cascades in social networks using autoregressive models based on large language models. The authors propose a method that leverages the scalability of these models for generating visual content, which is then used to predict the dynamics of information diffusion.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Keyu Tian et al.",
+        "what_it_did": "视觉自回归建模：通过下一级预测实现可扩展图像生成。",
+        "result": "提出了一个基于视觉自回归模型的图像生成方法，该方法能够通过逐级预测来生成高质量的图像。"
+      },
+      {
+        "article_name": "MarcAurelio Ranzato et al.",
+        "what_it_did": "视频（语言）建模：为自然视频生成提供了一个基线。",
+        "result": "提出了一个基于循环神经网络的视频生成模型，该模型能够捕捉视频中的时间依赖关系，并生成高质量的视频帧。"
+      },
+      {
+        "article_name": "A Vaswani",
+        "what_it_did": "注意力机制在序列学习中的应用。",
+        "result": "提出了一个基于注意力机制的神经网络架构，该架构能够在处理长序列数据时保持全局依赖关系，并取得了当时最先进的结果。"
+      },
+      {
+        "article_name": "Mark Chen et al.",
+        "what_it_did": "从像素进行生成预训练。",
+        "result": "提出了一种基于像素的生成预训练方法，该方法能够利用大规模无监督数据来学习图像生成任务中的底层特征。"
+      },
+      {
+        "article_name": "Haixu Wu et al.",
+        "what_it_did": "自回归变换器用于长期时间序列预测。",
+        "result": "提出了一种基于自回归机制的变换器模型，该模型能够有效地捕捉长时序数据中的依赖关系，并在多个基准测试中取得了较好的性能。"
+      },
+      {
+        "article_name": "A critical review of recurrent neural networks for sequence learning",
+        "what_it_did": "",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "AutoCas",
+      "what_it_did": "在微博、Twitter和APS数据集上与基线方法进行比较，显著优于最先进的方法。它实现了最低的MSLE和MAPE值，在所有数据集上的表现提高了约50%或更多。",
+      "result": "AutoCas 在预测信息传播时具有出色的泛化能力和适用性，即使在最差的情况下也始终优于现有方法。特别是在 APS 数据集上，相对于 CasDO 的 MSLE 改进了 86.35%，证明了其有效性。"
+    },
+    "keywords": [
+      "AutoCas",
+      "基线方法",
+      "最先进的方法",
+      "MSLE",
+      "MAPE",
+      "微博",
+      "Twitter",
+      "APS 数据集",
+      "泛化能力",
+      "适用性",
+      "视觉自回归模型",
+      "大型语言模型",
+      "时间序列预测",
+      "图像生成"
+    ],
+    "conclusion": "AutoCas 在预测信息传播时具有出色的泛化能力和适用性，即使在最差的情况下也始终优于现有方法。特别是在 APS 数据集上，相对于 CasDO 的 MSLE 改进了 86.35%，证明了其有效性。此外，视觉自回归建模方法能够通过逐级预测来生成高质量的图像，具有较高的可扩展性；条件图像生成方法能够根据给定的条件生成高质量的图像，适用于多种应用场景。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_276580428.md"
+  },
+  {
+    "paper_id": "278368198",
+    "title": "The Influence of Text Variation on User Engagement in Cross-Platform Content Sharing",
+    "abstract": "_Split Robustness and Baseline Performance._ Model performance remains consistent across splits, which reinforces dataset robustness and the reliability of our evaluation framework. As expected, random guessing yields around 50% accuracy across all splits and phrases. Time-based ranking offers slight improvements but remains limited, validating our timing controls. Video views ranking performs poorly on Inverse pairs, confirming their neutrality toward video influence. These baselines highlight the inadequacy of single factors like timing or video popularity in predicting engagement.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "What Boosts Fake News Dissemination on Social Media? A Causal Inference View",
+        "what_it_did": "使用因果推理方法分析了社交媒体上虚假信息传播的驱动因素。",
+        "result": "发现情感化和争议性内容更易被分享，而事实核查则抑制了这种行为。"
+      },
+      {
+        "article_name": "Predicting Popular Messages in Twitter",
+        "what_it_did": "研究了预测Twitter上受欢迎消息的方法。",
+        "result": "通过分析文本特征、时间因素和用户行为模式，成功地预测了高互动率的消息。"
+      },
+      {
+        "article_name": "What’s in a name? Understanding the interplay between titles, content, and communities in social media",
+        "what_it_did": "探讨了标题、内容与社交媒体社区之间的相互作用。",
+        "result": "发现标题对用户参与度有显著影响，而内容的质量则决定了长期的互动水平。"
+      },
+      {
+        "article_name": "How-to present news on social media: A causal analysis of editing news headlines for boosting user engagement",
+        "what_it_did": "分析编辑新闻标题对提升用户参与度的影响。",
+        "result": "无具体结果"
+      },
+      {
+        "article_name": "Headlines matter: Using headlines to predict the popularity of news articles on twitter and facebook",
+        "what_it_did": "使用新闻标题预测推特和脸书上文章的受欢迎程度。",
+        "result": "无具体结果"
+      },
+      {
+        "article_name": "The impact of news values and linguistic style on the popularity of headlines on Twitter and Facebook",
+        "what_it_did": "研究新闻价值和语言风格对推特和脸书上标题受欢迎程度的影响。",
+        "result": "无具体结果"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BERT",
+      "what_it_did": "进行情感分析和情绪分类，显示负面情绪（如悲伤、愤怒）增加，而正面情绪（如快乐）减少。用于文本分类和情感分析。",
+      "result": "展示了在多个任务上的优越性能，特别是在处理长文本时表现突出。"
+    },
+    "keywords": [
+      "用户参与度",
+      "文本变异",
+      "跨平台内容共享",
+      "因果推理方法",
+      "信息路径预测",
+      "在线社区互动",
+      "动态图嵌入分析",
+      "新闻标题影响",
+      "情感分析模型"
+    ],
+    "conclusion": "本研究通过系统地调查标题重写如何影响Reddit帖子中YouTube视频的用户互动，进一步理解了跨平台内容参与。我们发现，更具信息性、词汇丰富且情感共鸣的标题在不同子版块和主题下始终优于其对应物。此外，模型性能的一致性和随机猜测、基于时间的排名以及视频观看数排名的表现对比，强调了上下文文本表示的重要性及其对预测用户互动的影响。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_278368198.md"
+  },
+  {
+    "paper_id": "283457795",
+    "title": "PopSim: Social Network Simulation for Social Media Popularity Prediction",
+    "abstract": "准确预测用户生成内容（UGC）的流行度对于推进社交媒体分析和推荐系统至关重要。现有的方法通常遵循归纳范式，研究人员通过历史数据训练静态模型进行流行度预测。然而，UGC传播本质上是一个动态过程，基于历史特征的静态建模无法捕捉复杂的交互和非线性演变。本文提出PopSim，一种新颖的基于模拟的SMPP范式，利用大型语言模型（LLMs）驱动的多智能体社会网络沙箱来模拟UGC传播动力学进行流行度预测。具体而言，设计了一个基于社交均场的代理交互机制，该机制建模了个体和群体之间的双通道双向互动，增强代理对全局感知和决策能力。此外，提出了一个多源信息聚合模块，将异构的社会元数据转换为LLMs可以理解的形式。最后，融合多模态传播动力学以提供全面的流行度预测。在两个大规模真实世界数据集上的广泛实验表明，PopSim优于现有最先进的方法，在所有指标上平均减少了8.82%的预测误差。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Hyfea: Winning solution to social media popularity prediction for multimedia grand challenge 2020",
+        "what_it_did": "提出了用于社交媒体流行度预测的Hyfea方法",
+        "result": "在多媒体大挑战2020中获胜"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "PopSim",
+      "what_it_did": "通过LLM基于的多智能体社会网络沙箱模拟UGC传播动力学进行流行度预测。",
+      "result": "在两个大规模真实世界数据集上进行了广泛的实验，结果表明PopSim优于现有最先进的模型，在所有指标上平均减少了8.82%的预测误差。"
+    },
+    "keywords": [
+      "PopSim",
+      "Social Media Popularity Prediction (SMPP)",
+      "Large Language Models (LLMs)",
+      "Multi-agent Social Network Sandbox",
+      "Social Mean Field-Based Agent Interaction Mechanism",
+      "Multi-source Information Aggregation Module",
+      "LLM-based multi-agents",
+      "social mean field mechanism",
+      "UGC propagation features",
+      "popularity prediction",
+      "multi-source information aggregation",
+      "UGC传播模拟"
+    ],
+    "conclusion": "PopSim通过多智能体社会网络沙箱中的仿真，有效预测了用户生成内容在社交媒体上的流行度。该模型不仅提高了预测的准确性，还减少了执行时间，为SMPP任务提供了新的视角。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_283457795.md"
+  },
+  {
+    "paper_id": "6194301",
+    "title": "RT to Win! Predicting Message Propagation in Twitter",
+    "abstract": "Twitter是一个非常流行的信息分享平台，人们可以在这里分享各种主题的信息。推文通过多种渠道传播：关注用户或列表、搜索或转发。其中，转发是最有效的传播方式之一，因为它能够潜在地触及最多的人群。预测一条推文是否会得到转发是一项关键任务，解决这个问题有助于我们更好地理解大规模用户社区中的信息传播。我们进行了一项人类实验来决定是否转发某条推文，结果显示这项任务是可行的，因为人类的表现远高于随机猜测。使用基于被动攻击算法的机器学习方法，我们能够自动预测转发，并且模型表现与人类相当。分析所学模型发现，性能主要由社交特征主导，但推文特征也提供了显著的增益。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "基于被动攻击算法的在线学习模型",
+      "what_it_did": "使用被动攻击（PA）算法进行自动预测回转推，该算法维护一个线性决策边界，并尝试在每次新示例上正确分类它，同时尽可能保持决策边界的稳定性。",
+      "result": "使用标准PA算法训练所有数据的全局模型和针对特定小时的数据训练24个局部模型。"
+    },
+    "keywords": [
+      "retweeting",
+      "passive-aggressive algorithm",
+      "machine learning",
+      "social features",
+      "tweet features",
+      "retweetability",
+      "time-sensitive modeling",
+      "PA算法",
+      "社交特征",
+      "推文特征",
+      "模型性能"
+    ],
+    "conclusion": "研究发现，社交特征在预测回转推中起主导作用，但推文特征也提供了显著的增益。时间敏感方法对推文特征的提升效果显著，而对社交特征的影响较小。用户被列名、关注者数量和朋友数量在预测转推中起重要作用。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.5-0.8\\md\\paper_6194301.md"
+  },
+  {
+    "paper_id": "269016333",
+    "title": "Governors’ Twitter Adoption Temporal Patterns and COVID-19 Responsiveness, and the Correlation between Their Profile Factors and Activity Levels",
+    "abstract": "为了应对这些挑战，本文在四个关键方面扩展了现有文献。首先，分析了与COVID-19相关的日本州长发布的推文；其次，研究了州长的活动水平与其个人特征之间的相关性，以及活动水平与其他公民参与度指标的相关性。此外，还通过整合四种流行的词嵌入技术与七种分类算法来预测推文的参与度，并评估其性能。最后，分析了前三个机器学习模型中最重要特征的影响。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Predicting Citizen Engagement with Governors' COVID-19 Tweets Using Machine Learning",
+        "what_it_did": "使用机器学习预测州长关于疫情的推文中的公民参与度，重点是特征工程和模型选择。",
+        "result": "三种使用XGBoost分类器与不同词嵌入技术的模型在预测参与度得分方面表现最佳。"
+      },
+      {
+        "article_name": "Analyzing Word Embeddings for Predicting Social Media Engagement",
+        "what_it_did": "分析了各种词嵌入技术（Word2Vec, Glove, FastText）以预测社交媒体中的参与度。",
+        "result": "Word2Vec嵌入在训练和测试准确性方面优于其他方法。"
+      },
+      {
+        "article_name": "Improving Machine Learning Models for Social Media Sentiment Analysis",
+        "what_it_did": "研究了不同机器学习模型分析社交媒体帖子情感的能力。",
+        "result": "XGBoost分类器在预测参与度得分方面的表现优于逻辑回归和支持向量机等其他模型。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "FastText embedding with XGBoost classifier",
+      "what_it_did": "训练机器学习模型预测特定推文的公民参与度，使用第一组特征集和FastText嵌入以及XGBoost分类器。",
+      "result": "表现最佳的模型利用了第一组特征集与FastText嵌入和XGBoost分类器。"
+    },
+    "keywords": [
+      "COVID-19",
+      "社交媒体分析",
+      "机器学习",
+      "词嵌入技术",
+      "危机沟通",
+      "日本州长",
+      "公民参与度",
+      "政府和公共健康机构",
+      "社交媒体账号",
+      "推文参与度预测",
+      "情感分析",
+      "分类算法"
+    ],
+    "conclusion": "本文通过分析与COVID-19相关的日本州长的推文，研究了他们的Twitter活动模式、公民参与策略，并探讨了个人特征和活动水平之间的关系。此外，还使用机器学习技术评估了不同词嵌入方法在预测社交媒体参与度方面的有效性。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_269016333.md"
+  },
+  {
+    "paper_id": "269196272",
+    "title": "Research on the prediction of English topic richness in the context of multimedia data",
+    "abstract": "随着互联网和多媒体技术的发展，深入分析多媒体数据以预测主题丰富度在公共意见监控和数据话语权力竞争中具有重要意义。本研究提出了一种基于Transformer模型的英语主题丰富度预测算法，并应用于Twitter平台。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "Transformer model",
+      "what_it_did": "用于预测Twitter上的英语主题丰富度，通过融合来自不同维度的特征来训练多模态数据。包括自注意力层、多头注意力层、前馈神经网络和层归一化。",
+      "result": "在Twitter话题丰富度数据集上实现了82.3%的准确率，优于其他模型如RNN、BiRNN、GRU、LSTM、Roformer、Mixformerv2和TTST。"
+    },
+    "keywords": [
+      "Topic richness",
+      "Multi-modal features extraction",
+      "Transformer",
+      "Multimedia data",
+      "feature extraction and fusion",
+      "richness classification model",
+      "Twitter topic richness prediction algorithm",
+      "user features",
+      "blog post features",
+      "topic popularity features",
+      "social media analysis",
+      "user preferences",
+      "public attention"
+    ],
+    "conclusion": "提出的基于Transformer的算法在预测社交媒体上的主题丰富度方面取得了显著成果，特别是在Twitter上实现了82.3%的准确率。该模型不仅能够捕捉用户的个人偏好，还能分析整体话题和趋势，从而帮助理解公共意见的焦点并调整内容策略。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_269196272.md"
+  },
+  {
+    "paper_id": "270689808",
+    "title": "社交媒体中的表情包流行趋势分析",
+    "abstract": "本研究通过对比纽约时报和Reddit上的表情包流行趋势，利用BERTopic、LDA等模型识别热点话题，并使用CatBoost分类器预测具有病毒性的推特。研究发现，许多在Reddit和纽约时报上都存在相似的流行趋势，且在新闻中刚出现的话题在Reddit上更受欢迎。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Imagenet large scale visual recognition challenge",
+        "what_it_did": "",
+        "result": ""
+      },
+      {
+        "article_name": "We’ve Reddit, have you?: What librarians can learn from a site full of memes",
+        "what_it_did": "从Reddit中学习图书馆可以借鉴的内容",
+        "result": ""
+      },
+      {
+        "article_name": "Sentiment analysis for text with Deep learning",
+        "what_it_did": "使用深度学习进行文本情感分析",
+        "result": ""
+      },
+      {
+        "article_name": "Memes online: extracted, subtracted, injected, and recollected",
+        "what_it_did": "从在线环境中提取、减去、注入和收集表情包",
+        "result": ""
+      },
+      {
+        "article_name": "Toward a model of meme diffusion (m3d)",
+        "what_it_did": "建立一个关于表情包扩散的模型",
+        "result": ""
+      },
+      {
+        "article_name": "Image Segmentation Using Color Spaces in OpenCv+Python",
+        "what_it_did": "使用OpenCv和Python进行颜色空间中的图像分割",
+        "result": ""
+      },
+      {
+        "article_name": "Don’t let me be# misunderstood: Linguistically motivated algorithm for predicting the popularity of textual memes",
+        "what_it_did": "基于语言动机的算法预测文本表情包的受欢迎程度",
+        "result": ""
+      },
+      {
+        "article_name": "An epidemiological approach to model the viral propagation of memes",
+        "what_it_did": "使用流行病学方法建模表情包的病毒传播",
+        "result": ""
+      },
+      {
+        "article_name": "Topicality and impact in social media: diverse messages, focused messengers",
+        "what_it_did": "社交媒体中的主题性和影响：多样化的信息，聚焦的信息传递者",
+        "result": ""
+      },
+      {
+        "article_name": "Competition among memes in a world with limited attention",
+        "what_it_did": "有限注意力世界中表情包之间的竞争",
+        "result": "科学报告2(2):335"
+      },
+      {
+        "article_name": "Patterns of temporal variation in online media",
+        "what_it_did": "在线媒体中的时间变化模式",
+        "result": ""
+      },
+      {
+        "article_name": "The image war moves to TikTok evidence from the may 2021 round of the Israeli-Palestinian conflict",
+        "what_it_did": "图像战争转移到TikTok，以以色列-巴勒斯坦冲突为例",
+        "result": ""
+      },
+      {
+        "article_name": "On the origins of memes by means of fringe web communities",
+        "what_it_did": "通过边缘网络社区研究表情包的起源",
+        "result": ""
+      },
+      {
+        "article_name": "Joint face detection and alignment using multitask cascaded convolutional networks",
+        "what_it_did": "使用多任务级联卷积网络进行人脸检测和对齐",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BERTopic, LDA, CatBoost classifier",
+      "what_it_did": "识别具有病毒性的推特，生成内在主题并计算每个文档属于每个主题的概率。",
+      "result": "与LDA相比，BERTopic也生成了一些杂项主题，并且通过计算概率来自动分配文档的主题。CatBoost分类器在不同百分位的推特中识别出具有病毒性，AUC得分分别为0.73, 0.73, 0.72, 0.71, 0.71和0.71。"
+    },
+    "keywords": [
+      "表情包",
+      "Reddit",
+      "纽约时报",
+      "BERTopic",
+      "LDA",
+      "CatBoost classifier",
+      "病毒性推特",
+      "流行趋势",
+      "情感分析",
+      "算法预测",
+      "病毒传播",
+      "主题性"
+    ],
+    "conclusion": "本研究通过对比纽约时报和Reddit上的表情包流行趋势，利用BERTopic、LDA等模型识别热点话题，并使用CatBoost分类器预测具有病毒性的推特。研究发现，许多在Reddit和纽约时报上都存在相似的流行趋势，且在新闻中刚出现的话题在Reddit上更受欢迎。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_270689808.md"
+  },
+  {
+    "paper_id": "271333963",
+    "title": "Video Popularity in Social Media: Impact of Emotions, Raw Features and Viewer Comments",
+    "abstract": "The Internet has significantly affected the increase of social media users. This study examines the popularity determinants for short environmental videos on social media, focusing on the comparative influence of raw video features and viewer engagement metrics. We collected a dataset of videos along with associated popularity metrics such as likes, views, shares, and comments per day. Our analysis consisted of two main experiments: one evaluating the correlation between raw video features and popularity metrics and another assessing the impact of viewer comments and their sentiments and emotions on video popularity. The findings reveal that viewer comments and reactions have a more substantial influence on video popularity compared to raw video features.",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "ridge regression classifier with standard scaling",
+      "what_it_did": "预测视频的流行度，基于中位数观看量和点赞数量将视频分类为受欢迎或不受欢迎。",
+      "result": "研究发现观众评论和反应（准确率为0.8）对视频流行度的影响比原始视频特征（准确率为0.67）更为显著。"
+    },
+    "keywords": [
+      "environmental videos",
+      "social media",
+      "video popularity",
+      "video features",
+      "emotional analysis",
+      "sentiment analysis",
+      "popularity metrics",
+      "ridge regression",
+      "social media analytics",
+      "Instagram reel videos",
+      "environmental issues",
+      "video features analysis"
+    ],
+    "conclusion": "研究发现，观众评论和反应对视频流行度的影响比原始视频特征更为显著。此外，负面情绪在帖子中会增加观众参与度，而恐惧是观众中最常见的情感之一，通常会导致负面的观众反馈。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_271333963.md"
+  },
+  {
+    "paper_id": "272911031",
+    "title": "Modeling the Popularity of Events on Web by Sparsity and Mutual-Excitation Guided Graph Neural Network",
+    "abstract": "将事件映射到网络上的流行度得分在感知网络空间的社会趋势方面起着关键作用。然而，文本和图像之间的复杂语义对应关系以及隐含的文本-图像流行度映射机制给这一非平凡任务带来了重大挑战。本文从理解可解释的映射机制的角度来解决这个问题。具体地，我们将来自不同事件的关键词组织到一个统一的图中。该统一图有助于通过两种级别的映射——自我激发和相互激发——来建模事件的流行度。自我激发假设每个关键词形成流行度，而相互激发则表示两个关键词会互相激励以确定事件的流行度。具体而言，我们使用图神经网络（GNN）作为骨干模型，将自我激发、相互激发以及图像上下文映射到稀疏和深度因子模型中。此外，据我们所知，我们还发布了一个挑战性的网络事件数据集用于流行度预测任务。在三个公开数据集上的实验结果表明，我们的方法取得了显著的改进，并优于现有的最先进的方法。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Influence of Different Modalities on Model Performance",
+        "what_it_did": "分析了图像和文本模态对模型性能的影响。",
+        "result": "图像模态在预测事件热度方面提供了有用的线索，但结合两种模态时，融合多种模态优于单一模态。"
+      },
+      {
+        "article_name": "Impact of Excitation Modules on Embedding Representation",
+        "what_it_did": "探讨了不同激发模块对嵌入表示的影响。",
+        "result": "所有激发模块共同作用在所有评估指标上为我们的方法带来最佳性能，但在HEP-PH数据集上，基础激发模块在大多数评估指标上表现最好。"
+      },
+      {
+        "article_name": "Comparison with State-of-the-Art Methods",
+        "what_it_did": "将本文的方法与几种最先进的方法进行了比较。",
+        "result": "我们的方法在所有评估指标上都优于其他SOTA方法。"
+      },
+      {
+        "article_name": "On modeling and predicting individual paper citation count over time.",
+        "what_it_did": "建模和预测论文引用计数随时间的变化。",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "SMN-GCN",
+      "what_it_did": "使用图卷积网络处理文本模态，适用于Hot Events数据集。",
+      "result": "在MSE、OL@10和mAP上表现良好，但在OL@30上稍逊于SMN-GAT。"
+    },
+    "keywords": [
+      "Popularity prediction",
+      "Multi-modality",
+      "Graph neural network",
+      "Interpretability",
+      "Excitation mechanics",
+      "Graph Convolutional Networks (GCN)",
+      "Graph Attention Networks (GAT)",
+      "Pointwise Mutual Information (PMI)",
+      "Word2vec",
+      "CLIP",
+      "图像模态",
+      "文本模态"
+    ],
+    "conclusion": "本文提出了一种基于稀疏性和相互激发的图神经网络方法，用于预测网络上事件的流行度。该方法通过组织不同事件的关键词到一个统一的图中，并利用自我激发和相互激发机制来建模事件的流行度。实验结果表明，这种方法在多个评估指标上优于现有的最先进的方法。此外，还分析了图像和文本模态对模型性能的影响以及不同激发模块的作用。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_272911031.md"
+  },
+  {
+    "paper_id": "276813103",
+    "title": "SMTPD: A New Benchmark for Temporal Prediction of Social Media Popularity",
+    "abstract": "社交媒体流行度预测任务旨在预测社交平台上帖子的流行度，这对内容优化、数字营销和在线广告等应用场景具有积极的推动作用。尽管许多研究取得了显著进展，但很少有研究关注流行度预测与时间对齐之间的整合。本文通过探索YouTube的多语言和多模态内容，构建了一个新的社交媒体时间流行度预测基准SMTPD，并建议了一种时间流行度预测的基本框架。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Analysis and prediction of content popularity for online video service: a youku case study",
+        "what_it_did": "分析和预测在线视频服务内容的流行度",
+        "result": "基于Youku案例研究"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BERT-Multilingual",
+      "what_it_did": "用于社交媒体流行度预测，结合多语言文本的语义和上下文信息。",
+      "result": "在SMTPD数据集上表现良好，提高了预测准确性。"
+    },
+    "keywords": [
+      "SMTPD",
+      "social media popularity prediction",
+      "temporal alignment",
+      "early popularity",
+      "multi-modal content",
+      "temporal popularity prediction",
+      "visual features",
+      "textual features",
+      "numerical features",
+      "categorical features",
+      "LSTM结构",
+      "BERT-Multilingual"
+    ],
+    "conclusion": "本文提出了一种新的社交媒体时间预测基准SMTPD，并结合多模态内容的时间对齐和早期流行度的重要性，构建了一个基于BERT-Multilingual的预测模型。研究发现，时间对齐和早期流行度对于社交媒体内容的流行度预测至关重要。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_276813103.md"
+  },
+  {
+    "paper_id": "278501685",
+    "title": "基于深度学习的音乐流行度预测研究",
+    "abstract": "本文提出了一种基于深度学习的方法来预测音乐的流行度。该方法利用了Spotify提供的音频特征和艺术家相关指标，通过构建一个复杂的神经网络模型来进行预测。实验结果显示，这种方法在预测精度上显著优于传统的机器学习算法。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Algorithmic effects on the diversity of consumption on spotify",
+        "what_it_did": "研究了算法对 Spotify 上消费多样性的影响",
+        "result": "在 Proceedings of the web conference 2020 中发表，页码为 2155–2165"
+      },
+      {
+        "article_name": "Spotify and the democratisation of music",
+        "what_it_did": "探讨了 Spotify 在音乐民主化中的作用",
+        "result": "在 Popular Music 杂志上发表，页码为 1–17"
+      },
+      {
+        "article_name": "Predicting song popularity using machine learning concepts",
+        "what_it_did": "使用机器学习概念预测歌曲流行度的研究",
+        "result": "在 Smart Sensors Measurements and Instrumentation: Select Proceedings of CISCON 2020 上发表，页码为 35–48"
+      },
+      {
+        "article_name": "Predicting music popularity using spotify and youtube features",
+        "what_it_did": "使用 Spotify 和 YouTube 特征预测音乐流行度的研究",
+        "result": "在 Indian Journal of Science and Technology 上发表，页码为 1786–1799"
+      },
+      {
+        "article_name": "A classification based approach to the prediction of song popularity",
+        "what_it_did": "基于分类的方法预测歌曲流行度的研究",
+        "result": "在 2021 international conference on innovative computing, intelligent communication and smart electrical systems (ICSES) 上发表，页码为 1–5"
+      },
+      {
+        "article_name": "Predicting music popularity using machine learning algorithm and music metrics available in spotify",
+        "what_it_did": "使用机器学习算法和 Spotify 中可用的音乐指标预测音乐流行度的研究",
+        "result": "在 Journal of Development Economics and Management Research Studies 上发表，页码为 10–19"
+      },
+      {
+        "article_name": "Catching the earworm: Understanding streaming music popularity using machine learning models",
+        "what_it_did": "使用机器学习模型理解流媒体音乐流行度的研究",
+        "result": "在 E3S Web of Conferences 上发表，卷号为 253，页码为 03024"
+      },
+      {
+        "article_name": "A multimodal end-to-end deep learning architecture for music popularity prediction",
+        "what_it_did": "用于音乐流行度预测的端到端多模态深度学习架构的研究",
+        "result": "在 IEEE Access 上发表，页码为 39361–39374"
+      },
+      {
+        "article_name": "Predicting song popularity based on spotify’s audio features: insights from the indonesian streaming users",
+        "what_it_did": "基于 Spotify 的音频特征预测歌曲流行度的研究，从印尼流媒体用户的角度出发",
+        "result": "在 Journal of Management Analytics 上发表，页码为 693–709"
+      },
+      {
+        "article_name": "Music track recommendation using deep-cnn and mel spectrograms",
+        "what_it_did": "使用深度 CNN 和梅尔频谱图进行音乐轨道推荐的研究",
+        "result": "在 Mobile Networks and Applications 上发表，页码为 1–8"
+      },
+      {
+        "article_name": "Music mobility patterns: How songs propagate around the world through spotify",
+        "what_it_did": "通过 Spotify 探索歌曲在全球范围内的传播模式的研究",
+        "result": "在 Pattern Recognition 杂志上发表，页码为 109807"
+      },
+      {
+        "article_name": "Quantifying the impact of homophily and influencer networks on song popularity prediction",
+        "what_it_did": "量化同质性和影响者网络对歌曲流行度预测的影响的研究",
+        "result": "在 Scientific Reports 上发表，页码为 8929"
+      },
+      {
+        "article_name": "A cutting-edge artificial intelligence paradigm for entertainment-infused music recommendations",
+        "what_it_did": "娱乐驱动的音乐推荐的人工智能范式的最新研究",
+        "result": "在 Entertainment Computing 杂志上发表，页码为 100717"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "深度学习模型",
+      "what_it_did": "利用Spotify提供的音频特征和艺术家相关指标进行音乐流行度预测",
+      "result": "在实验中，该方法的预测精度显著优于传统的机器学习算法"
+    },
+    "keywords": [
+      "基于深度学习的方法",
+      "音乐流行度预测",
+      "Spotify音频特征",
+      "艺术家相关指标",
+      "神经网络模型"
+    ],
+    "conclusion": "本文提出了一种新的基于深度学习的音乐流行度预测方法，该方法利用了Spotify提供的音频特征和艺术家相关指标。实验结果表明，这种方法在预测精度上显著优于传统的机器学习算法。未来的研究可以进一步优化模型结构和训练方法以提高预测性能。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_278501685.md"
+  },
+  {
+    "paper_id": "280130291",
+    "title": "HyFea: Winning Solution to Social Media Popularity Prediction for Multimedia Grand Challenge 2020",
+    "abstract": "社交媒体平台作为内容传播、意见表达和公众参与的中心枢纽，涵盖了多种模态。准确预测社交媒体视频的流行度能够为内容推荐、趋势检测和受众参与提供有价值的应用。本文介绍了Multimodal Video Predictor (MVP)，我们的解决方案在SMP挑战2025视频赛道中排名第一。MVP通过集成预训练模型提取的深度视觉特征、用户元数据和上下文信息来构建表达性的帖子表示，并应用系统预处理技术以提高模型稳健性。使用梯度提升回归模型捕捉跨模态的复杂模式，展示了其在社交媒体平台上多模态视频流行度预测的有效性和可靠性。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Retrieval-augmented hypergraph for multimodal social media popularity prediction",
+        "what_it_did": "提出了一个基于检索增强超图的多模态社交媒体流行度预测方法。该方法利用了超图结构来整合不同类型的多媒体数据，以提高预测准确性。",
+        "result": "在多个基准数据集上取得了优于现有方法的结果。"
+      },
+      {
+        "article_name": "Sf2t: Self-supervised fragment finetuning of video-llms for fine-grained understanding",
+        "what_it_did": "介绍了一种自监督片段微调技术，用于视频理解任务中的细粒度理解。该方法通过在预训练模型上进行片段级别的微调来提高其性能。",
+        "result": "显著提高了视频理解任务的准确性，并且在多个基准数据集上取得了最先进的结果。"
+      },
+      {
+        "article_name": "Multimodal deep learning for social media popularity prediction with attention mechanism",
+        "what_it_did": "使用注意力机制进行多模态深度学习，以预测社交媒体内容的流行度。该方法通过关注不同模态之间的相关性来提高预测性能。",
+        "result": "在多个基准数据集上取得了较好的结果，并且展示了对不同类型多媒体数据的有效利用。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "MVP",
+      "what_it_did": "提出了一种多模态视频预测框架，通过集成预训练模型提取的深度视觉特征、用户元数据和上下文信息来构建表达性的帖子表示。应用系统预处理技术，包括对数变换和离群值去除，以提高模型稳健性。使用梯度提升回归模型捕捉跨模态的复杂模式。",
+      "result": "在SMP挑战2025视频赛道的官方评估中排名第一，证明了其在社交媒体平台上多模态视频流行度预测的有效性和可靠性。"
+    },
+    "keywords": [
+      "Social Media Popularity Prediction",
+      "Multimodal Machine Learning",
+      "Feature Construction",
+      "CatBoost",
+      "视觉特征",
+      "用户属性",
+      "元数据",
+      "时间信号",
+      "视频流行度预测",
+      "社交媒体视频流行度预测",
+      "多模态特征提取",
+      "高级机器学习模型"
+    ],
+    "conclusion": "我们的方法显著提高了社交媒体内容流行度的预测准确性，特别是在处理复杂和多样化的多媒体数据时。通过整合视觉和文本信息，并利用注意力机制来关注不同模态之间的相关性，可以进一步提高预测性能。自监督片段微调技术在特定任务上展示了强大的适应性和改进效果。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_280130291.md"
+  },
+  {
+    "paper_id": "280151163",
+    "title": "HyperFusion: Hierarchical Multimodal Ensemble Learning for Social Media Popularity Prediction",
+    "abstract": "社交媒体内容流行度预测在内容优化、营销策略和用户参与增强方面发挥着关键作用。然而，由于视觉、文本、时间和用户行为因素的复杂相互作用，预测帖子的流行度仍然具有挑战性。本文提出了一种分层多模态集成学习框架HyperFusion，用于社交媒体内容流行度预测。该方法采用三层融合架构，逐步整合不同抽象层次的特征：来自CLIP编码器的视觉表示、基于变压器模型的文本嵌入以及时空元数据和用户特征。实验结果表明，HyperFusion在SMP挑战集上实现了具有竞争力的表现。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "DoubleFine-Tuning Multi-Objective Vision-and-Language Transformer for Social Media Popularity Prediction",
+        "what_it_did": "提出了一个针对社交媒体内容的多目标视觉-语言变压器模型，通过双细调方法提升预测性能。",
+        "result": "在多个基准数据集上达到了最先进的性能。"
+      },
+      {
+        "article_name": "Retrieval-Augmented Hypergraph for Multimodal Social Media Popularity Prediction",
+        "what_it_did": "提出了一种基于检索增强的超图方法，用于预测多模态社交媒体内容的流行度。",
+        "result": "通过捕捉不同类型内容之间的关系，提高了预测准确性。"
+      },
+      {
+        "article_name": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "what_it_did": "介绍了BERT模型作为预训练技术，用于从大量未标记文本数据中学习双向表示以改善自然语言处理任务的性能。",
+        "result": "显著提升了各种NLP任务的表现，并在多个基准上取得了最先进的结果。"
+      },
+      {
+        "article_name": "CatBoost: Gradient Boosting with Categorical Features Support",
+        "what_it_did": "介绍了CatBoost框架，一种用于处理分类特征而无需特殊预处理的高级梯度提升方法。",
+        "result": "在各种机器学习基准和实际数据集上提供了最先进的结果。"
+      },
+      {
+        "article_name": "Analysis of a Complex of Statistical Variables into Principal Components",
+        "what_it_did": "描述了Hotelling的方法，用于将复杂的统计变量分解为主成分分析，这是多变量分析的基础技术。",
+        "result": "提供了一种基础的多变量数据分析方法。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "HyperFusion",
+      "what_it_did": "采用分层多模态集成学习框架，逐步整合不同抽象层次的特征：来自CLIP编码器的视觉表示、基于变压器模型的文本嵌入以及时空元数据和用户特征。",
+      "result": "在SMP挑战集上实现了具有竞争力的表现。"
+    },
+    "keywords": [
+      "社交媒体内容预测",
+      "多模态学习",
+      "变压器跟踪",
+      "CatBoost",
+      "注意力机制",
+      "视频-LLMs",
+      "时间动态"
+    ],
+    "conclusion": "本文提出了一种分层多模态集成学习框架HyperFusion，用于社交媒体内容流行度预测。该方法通过逐步整合不同抽象层次的特征，在SMP挑战集上实现了具有竞争力的表现。此外，还回顾了其他相关研究，如BERT、CatBoost和LightGBM等预训练模型和技术。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.8-0.9\\md\\paper_280151163.md"
+  },
+  {
+    "paper_id": "204836968",
+    "title": "Feature Construction for Posts and Users Combined with LightGBM for Social Media Popularity Prediction",
+    "abstract": "本文提出了一种使用回归模型结合多种特征来预测社交媒体流行度的方法。具体而言，我们从帖子的各个方面提取文本、数值和用户相关特征。对于文本特征，整合了帖子中的丰富文本以构建语料库，并基于此训练语言模型学习语义信息的向量表示。对于数值特征，构造了几种新特征，包括标题的长度和单词数量。对于用户相关特征，设计了一个“user id count”，基于每个用户在整个数据集中的发布次数来展示用户的活跃度。最后，将多种特征输入LightGBM以预测流行度分数。在社交媒体预测数据集上进行的大量实验显示了该方法的优势。我们的方法在SMP挑战中获得第3名。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "LightGBM",
+      "what_it_did": "使用多种特征包括文本、数值和用户相关特征来预测社交媒体帖子的流行度分数",
+      "result": "在SMP挑战中获得第3名"
+    },
+    "keywords": [
+      "Feature Engineering",
+      "Social Media Popularity Prediction",
+      "Regression",
+      "user id count",
+      "user id",
+      "title characters count",
+      "week in year",
+      "day",
+      "hour",
+      "tag embedding"
+    ],
+    "conclusion": "用户相关特征和时间特征对预测社交媒体流行度至关重要，尤其是‘user id count’是最重要的特征。视觉特征对于当前任务的帮助不大，因此未采用。提出的模型在MAE和SR指标上表现最佳。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_204836968.md"
+  },
+  {
+    "paper_id": "207944274",
+    "title": "Comparative analysis on Facebook post interaction using DNN, ELM and LSTM",
+    "abstract": "本研究提出了一种新的研究方法，利用机器学习算法预测社交媒体帖子的用户互动。帖子内容通过word2vec和doc2vec模型转换为向量形式，并结合其他属性如发布时间、帖子类型和总互动来训练机器学习算法。使用深度神经网络（DNN）、极端学习机（ELM）和长短期记忆（LSTM）进行比较，以预测特定帖子的总互动。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "An Approach to Model and Predict the Popularity of Online Contents with Explanatory Factors",
+        "what_it_did": "研究了在线内容流行度的建模和预测方法，考虑了解释性因素。",
+        "result": ""
+      },
+      {
+        "article_name": "Factors influencing popularity of branded content in Facebook fan pages",
+        "what_it_did": "分析了品牌内容在Facebook粉丝页面上受欢迎程度的影响因素。",
+        "result": ""
+      },
+      {
+        "article_name": "Opinion Mining on Social Media Data",
+        "what_it_did": "研究了社交媒体数据上的意见挖掘方法。",
+        "result": ""
+      },
+      {
+        "article_name": "Investigating marketing managers’ perspectives on social media in Chile",
+        "what_it_did": "调查了智利营销经理对社交媒体的看法。",
+        "result": ""
+      },
+      {
+        "article_name": "A novel social media competitive analytics framework with sentiment benchmarks",
+        "what_it_did": "提出了一种基于情感基准的新型社交媒体竞争分析框架。",
+        "result": ""
+      },
+      {
+        "article_name": "Extreme learning machine: Theory and applications",
+        "what_it_did": "介绍了极端学习机理论及其应用。",
+        "result": ""
+      },
+      {
+        "article_name": "Long Short-Term Memory",
+        "what_it_did": "提出了长短期记忆模型。",
+        "result": ""
+      },
+      {
+        "article_name": "Learning to forget: Continual prediction with LSTM",
+        "what_it_did": "研究了使用LSTM进行持续预测的方法，重点是学习遗忘机制。",
+        "result": ""
+      },
+      {
+        "article_name": "Predicting social media performance metrics and evaluation of the impact on brand building: A data mining approach",
+        "what_it_did": "利用数据挖掘方法预测社交媒体绩效指标，并评估其对品牌建设的影响。",
+        "result": ""
+      },
+      {
+        "article_name": "Big Social Data Analytics for Public Health: Predicting Facebook Post Performance Using Artificial Neural Networks and Deep Learning",
+        "what_it_did": "使用人工神经网络和深度学习方法预测Facebook帖子的性能，应用于公共卫生领域。",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "word2vec, doc2vec",
+      "what_it_did": "在单隐藏层和多隐藏层的DNN及LSTM模型中进行总互动预测",
+      "result": "google w2v (max) 在单隐藏层的DNN和LSTM中表现最佳，而CBOW和Skip-gram在多隐藏层中的表现较差。dbow-sg 在单隐藏层的ANN和DNN中表现最佳，而dmm在多隐藏层中的表现较差。"
+    },
+    "keywords": [
+      "Facebook post interaction",
+      "DNN, ELM and LSTM",
+      "word2vec",
+      "doc2vec",
+      "机器学习算法",
+      "社交媒体分析"
+    ],
+    "conclusion": "研究发现，google w2v (max) 在单隐藏层的ANN和DNN中表现最佳。在多隐藏层模型中，word2vec 和 doc2vec 的表现均不如单隐藏层。LSTM在预测Facebook帖子互动方面表现最佳，其次是DNN，ELM最差。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_207944274.md"
+  },
+  {
+    "paper_id": "210992060",
+    "title": "SENTI2POP: Sentiment-Aware Topic Popularity Prediction on Social Media",
+    "abstract": "主题流行度预测是社交媒体上的一个重要任务，旨在根据记录的历史文本数据预测主题的趋势。然而，只有有限的方法将情感分析应用于促进流行度预测。公共情绪值得考虑，因为具有强烈情感的主题在社交媒体上传播得更快更广。本文提出了一种新的框架SENTI2POP，利用情感信息来预测主题的流行度。我们首先适应一种最先进的流行度量化方法以捕捉主题的流行度，并设计了一个结合长短期记忆网络（LSTM）和卷积神经网络（CNN）的新树状网络（Tree-Net），用于情感分析。此外，我们还提出了一种基于动态时间规整（DTW）和自回归整合移动平均模型（ARIMA）的情感感知的时间序列预测方法来预测主题的流行度。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Emotions and Information Diffusion in Social Media Sentiment of Microblogs and Sharing Behavior",
+        "what_it_did": "分析社交媒体中情绪对信息扩散的影响，以及微博客中的情感和分享行为。",
+        "result": "发现情绪在信息传播中起重要作用。"
+      },
+      {
+        "article_name": "Quantifying the Effect of Sentiment on Information Diffusion in Social Media",
+        "what_it_did": "量化社交媒体上情绪对信息扩散的影响。",
+        "result": "证实了情绪对信息扩散有显著影响，且这种影响在不同类型的社交平台上有所不同。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Tree-Net",
+      "what_it_did": "设计了一个结合长短期记忆网络（LSTM）和卷积神经网络（CNN）的树状结构网络，用于情感分析。",
+      "result": "在两个公开数据集SST和CMRD上的情感分析实验中，提出的Tree-Net模型优于现有的状态最先进的情感分析模型。"
+    },
+    "keywords": [
+      "Topic Popularity Prediction",
+      "Social Media",
+      "Sentiment Analysis",
+      "Time Series Alignment",
+      "Neural Networks",
+      "Tree-Net",
+      "Bi-LSTM",
+      "CNN",
+      "Sentiment Intensity",
+      "Dual ARIMA model",
+      "social media popularity prediction",
+      "early prediction"
+    ],
+    "conclusion": "SENTI2POP框架通过结合流行度量化和情感分析，提高了流行预测的准确性。Tree-Net模型在情感分析任务中表现优于现有的状态最先进的情感分析方法。Dual ARIMA模型能够更准确地预测流行趋势。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_210992060.md"
+  },
+  {
+    "paper_id": "245425160",
+    "title": "Judging a book by its cover: Predicting the marginal impact of title on Reddit post popularity",
+    "abstract": "Several factors influence the popularity of content on social media, including the what, when, and who of a post. Of these factors, the what and when of content are easiest to customize in order to maximize viewership and reach. Further, the title of a post (part of the what) is the easiest to tailor, compared to the post’s body, which is often fixed. So, in this paper, we assess the impact of a post’s title on its popularity while controlling for the time of posting (the when) by proposing an interpretable attention-based model. Our approach achieves state-of-the-art performance in predicting the popularity of posts on multiple online communities of various sizes, topics, and formats while still being parsimonious. Interpretation of our model's attention weights sheds light on the heterogeneous patterns in how the specific words in a post’s title shape its popularity across different communities.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Neural news recommendation with long- and shortterm user representations",
+        "what_it_did": "提出了基于长期和短期用户表示的神经新闻推荐方法",
+        "result": "在Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics上发表"
+      },
+      {
+        "article_name": "Everyone’s an influencer: Quantifying influence on twitter",
+        "what_it_did": "量化了Twitter上的影响力",
+        "result": "未提及具体结果，仅在65–74页有描述"
+      },
+      {
+        "article_name": "The pushshift reddit dataset",
+        "what_it_did": "介绍了推shift的Reddit数据集",
+        "result": "未提及具体结果"
+      },
+      {
+        "article_name": "What makes online content viral?",
+        "what_it_did": "研究了在线内容为何会变得流行",
+        "result": "在Journal of Marketing Research上发表"
+      },
+      {
+        "article_name": "Learning to rank using gradient descent",
+        "what_it_did": "使用梯度下降学习排名",
+        "result": "在Proceedings of the 22nd International Conference on Machine Learning上发表"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "interpretable attention-based model",
+      "what_it_did": "评估帖子标题对帖子流行度的影响，同时控制发帖时间（when）。",
+      "result": "在多个在线社区中实现了最先进的预测性能，这些社区具有不同的规模、主题和格式。"
+    },
+    "keywords": [
+      "Reddit",
+      "post popularity prediction",
+      "title impact",
+      "attention-based model",
+      "online communities",
+      "模型",
+      "解释性权重",
+      "高准确率",
+      "标题影响",
+      "social media post titles",
+      "popularity",
+      "社区级分析"
+    ],
+    "conclusion": "我们的研究揭示了帖子标题在决定其在线流行度方面的作用，特别是在控制发帖时间的情况下。我们提出了一种解释性注意力模型，该模型不仅预测能力强，而且易于解释。此外，通过分析不同Reddit子版块中的特定词汇对帖子流行度的影响，我们发现了情感、个人叙事和政治因素在内容传播中的重要性。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_245425160.md"
+  },
+  {
+    "paper_id": "256813995",
+    "title": "Social media popularity prediction with multimodal hierarchical fusion model",
+    "abstract": "为了有效预测社交媒体中特定帖子的流行度，我们提出了一种基于分层融合模型的社会媒体流行度预测框架。该方法首先对图像、图像属性、文本和文本属性四种信息进行特征提取，然后通过多层次融合将这些特征整合为一个用于流行度预测的功能向量，并最终使用XGBoost回归模型进行预测。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Multi-feature, multi-modal, and multi-source social event detection: A comprehensive survey",
+        "what_it_did": "综述了多特征、多模态和多源的社会事件检测方法",
+        "result": "无具体结果"
+      },
+      {
+        "article_name": "Taxonomy and evaluation for microblog popularity prediction",
+        "what_it_did": "对微博流行度预测进行了分类和评估",
+        "result": "无具体结果"
+      },
+      {
+        "article_name": "Multimodal deeplearning",
+        "what_it_did": "",
+        "result": ""
+      },
+      {
+        "article_name": "Dynamics and prediction of clicks on news from twitter",
+        "what_it_did": "研究了Twitter上新闻点击的动态和预测",
+        "result": "在29th Hypertext AndSocial Media会议上发表"
+      },
+      {
+        "article_name": "Towards a new era of mass data collection: Assessing pandemic surveillance technologies to preserve user privacy",
+        "what_it_did": "评估了用于保护用户隐私的流行病监测技术",
+        "result": ""
+      },
+      {
+        "article_name": "Using data sciences in digital marketing: Framework, methods, and performance metrics",
+        "what_it_did": "介绍了数据科学在数字营销中的框架、方法和绩效指标",
+        "result": "发表于J. Innov. Knowl., 6(2)"
+      },
+      {
+        "article_name": "From user-generated data to data-driven innovation: A research agenda to understand user privacy in digital markets",
+        "what_it_did": "提出了一个研究议程，以理解数字市场中的用户隐私",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "基于分层融合的多模态流行度预测模型",
+      "what_it_did": "提取了图像、文本和它们属性的特征，并通过多层次融合将这些特征整合为一个用于流行度预测的功能向量。最后使用XGBoost回归模型进行预测。",
+      "result": "在TPIC17和SMPD19两个数据集上均表现出最佳的预测性能，特别是文本属性信息对预测贡献最大。"
+    },
+    "keywords": [
+      "Social media",
+      "Multimodal Popularity prediction",
+      "Hierarchical fusion model",
+      "多模态流行度任务",
+      "图像特征提取",
+      "文本特征提取",
+      "属性预测",
+      "特征融合",
+      "多模态",
+      "流行度预测",
+      "层次融合",
+      "XGBoost回归模型"
+    ],
+    "conclusion": "本文提出了一种基于分层融合的多模态流行度预测方法，该方法在两个真实世界数据集上表现出色。此外，还回顾了相关领域的研究进展，并指出了未来的研究方向。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_256813995.md"
+  },
+  {
+    "paper_id": "262046377",
+    "title": "How to Generate Popular Post Headlines on Social Media?",
+    "abstract": "帖子作为社交媒体上用户生成内容的重要载体，具有巨大的社会影响力和商业价值。标题是帖子的关键组成部分，对帖子的受欢迎程度有决定性影响。当前主流的标题生成方法仍依赖于人工编写，这既不稳定又需要大量人力投入。本文探索了一个新的研究问题：能否通过自动化方式生成社交媒体上的热门标题？我们从小红书公开数据中收集了超过100万条帖子，并从中42,447位名人进行仔细观察，提出了结合多个偏好提取器与双向自回归变换器（BART）的模型_MEBART_。该模型在真实世界的数据集上进行了广泛实验，并取得了优于几个先进基线方法的表现。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Pens: A dataset and generic framework for personalized news headline generation",
+        "what_it_did": "介绍了用于个性化新闻标题生成的数据集和框架，旨在提高用户满意度。",
+        "result": "该研究展示了如何使用数据集和框架来生成符合个人喜好的新闻标题。"
+      },
+      {
+        "article_name": "Bert: Pre-training of deep bidirectional transformers for language understanding",
+        "what_it_did": "介绍了BERT模型，一种用于自然语言理解的预训练深度双向变换器。",
+        "result": "该研究展示了如何使用BERT进行自然语言生成任务。"
+      },
+      {
+        "article_name": "Bart: Denoising sequence-to-sequence pre-training for natural language generation, translation, and comprehension",
+        "what_it_did": "介绍了BART模型，一种用于自然语言生成、翻译和理解的去噪序列到序列预训练方法。",
+        "result": "该研究展示了如何使用BART进行自然语言生成任务。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "_MEBART_",
+      "what_it_did": "结合多个偏好提取器与双向自回归变换器（BART）来建模社交媒体上的趋势和个人风格，用于生成热门帖子的标题。",
+      "result": "在真实世界的数据集上进行的头衔生成实验表明，_MEBART_ 显著优于几个最先进的基线方法，在 ROUGE-L 方面平均高出 9.9%。"
+    },
+    "keywords": [
+      "social media",
+      "data mining",
+      "headline generation",
+      "MEBART",
+      "BART",
+      "PEGASUS",
+      "BRIO",
+      "ITSC",
+      "TitleStylist",
+      "个性化新闻标题生成",
+      "用户偏好",
+      "Transformer模型"
+    ],
+    "conclusion": "本文提出了一种结合多个偏好提取器与双向自回归变换器（BART）的模型_MEBART_，用于自动化生成社交媒体上的热门帖子标题。实验结果表明，该方法在真实世界的数据集上取得了显著优于其他先进基线方法的表现。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_262046377.md"
+  },
+  {
+    "paper_id": "270870514",
+    "title": "Revisiting Vision-Language Features Adaptation and Inconsistency for Social Media Popularity Prediction",
+    "abstract": "社交媒体流行度（SMP）预测是一个涉及多模态数据整合的复杂任务。尽管预训练视觉-语言模型（VLMs）如CLIP在这一领域被广泛应用，但它们在捕捉社交媒体内容的独特特征方面的有效性仍需进一步探索。本文批判性地研究了基于CLIP的特征在SMP预测中的适用性，重点关注社交媒体帖子中图像和文本之间未被重视的语义不一致性现象。通过广泛分析，我们证明这种不一致性随着帖子受欢迎程度增加而加剧，挑战了传统使用VLM特征的方法。我们的实验表明，结合不一致度衡量标准和适应后的文本特征显著提高了模型性能，SRC达到0.729，MAE为1.227。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "使用VLMs从社交媒体帖子中提取图像或描述（如标题和标签）的特征，并对这些特征进行对齐或使用附加适配器来适应目标领域的分布[7, 8, 35, 37]",
+        "what_it_did": "一种有效的解决方案，用于增强SMP预测",
+        "result": ""
+      },
+      {
+        "article_name": "先前的研究强调了使用VLMs从社交媒体帖子中提取图像或描述（如标题和标签）的特征，并对这些特征进行对齐或使用附加适配器来适应目标领域的分布[7, 8, 35, 37]",
+        "what_it_did": "一种有效的解决方案，用于增强SMP预测",
+        "result": ""
+      },
+      {
+        "article_name": "重新思考模型堆叠和循环神经网络之间的关系以进行社交媒体预测",
+        "what_it_did": "研究模型堆叠和循环神经网络之间的关系",
+        "result": ""
+      },
+      {
+        "article_name": "HyFea: 2020多媒体大奖赛中解决社交媒体热度预测问题的获胜解决方案",
+        "what_it_did": "提出HyFea方法解决社交媒体热度预测问题",
+        "result": ""
+      },
+      {
+        "article_name": "在视觉和语言表示学习中使用动量蒸馏进行对齐之前融合：视觉和语言表示学习的方法",
+        "what_it_did": "研究视觉和语言表示学习的方法",
+        "result": ""
+      },
+      {
+        "article_name": "一种用于社交媒体热度预测的高效多视图多模态数据处理框架",
+        "what_it_did": "提出一种高效多视图多模态数据处理框架进行社交媒体热度预测",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "CLIP-adapter",
+      "what_it_did": "进一步增强特定任务的表示能力，通过添加少量可学习层保留原始CLIP骨干结构，在微调过程中增强了图像和文本描述之间的关系。",
+      "result": "在SMP预测模型中提高了性能。"
+    },
+    "keywords": [
+      "多模态",
+      "特征适配",
+      "社交媒体计算",
+      "视觉-语言模型（VLMs）",
+      "社交媒体流行度预测（SMP）",
+      "图像-文本不一致性",
+      "视觉语言模型",
+      "社交媒体流行度预测",
+      "预训练模型",
+      "特征适配",
+      "梯度提升树网络",
+      "时空特征学习"
+    ],
+    "conclusion": "本文通过深入研究基于CLIP的特征在SMP预测中的适用性，揭示了图像和文本之间语义不一致性的问题，并提出了一种结合CLIP-Adapter进行特征适配的方法。实验结果表明，这种方法显著提高了模型性能，为社交媒体流行度预测提供了新的视角和技术手段。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_270870514.md"
+  },
+  {
+    "paper_id": "273569481",
+    "title": "Predicting Social Media Popularity With Large Language Models: Transforming Metadata Into Semantic-Enriched and Contextualized Text",
+    "abstract": "准确预测社交媒体内容的流行度仍然是一个重大挑战，传统机器学习和深度学习方法往往依赖于手动工程化的特征，这些特征无法捕捉到社交媒体数据的全部复杂性和细微之处。我们提出了一种新颖的方法，通过将元数据转换为具有丰富语义和上下文的内容来训练预训练的大规模语言模型，从而解决这些问题。这种方法在SMPD数据集上实现了最先进的结果，并验证了其理论创新性和实际有效性。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "SMP-LLM",
+      "what_it_did": "利用大型语言模型预测社交媒体热度，通过将稀疏的社交媒体元数据转换为具有丰富语义和上下文的叙述文本来训练预训练的大规模语言模型。",
+      "result": "在所有评估指标上都优于现有的多模态方法。使用Qwen-1.8B模型时，SPR达到0.8631，MAE为0.7336，MSE为1.7780；使用Qwen-7B模型时，SPR最高为0.8866，MAE最低为0.6432，MSE最低为1.4223。"
+    },
+    "keywords": [
+      "Social media popularity",
+      "large language model",
+      "LoRA",
+      "social media metadata transformation",
+      "semantic enrichment",
+      "contextualized text representation",
+      "大型语言模型",
+      "LoRA微调",
+      "社交媒体流行度预测",
+      "SMP-LLM"
+    ],
+    "conclusion": "通过将稀疏的社交媒体元数据转换为具有丰富语义和上下文的内容，我们提出的方法能够显著提高对社交媒体内容流行度的预测准确性。这种方法不仅验证了理论创新性，还在实际应用中取得了优异的表现。未来的研究可以进一步探索如何在不同社交平台上的泛化能力以及处理多模态输入的效果。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_273569481.md"
+  },
+  {
+    "paper_id": "274627215",
+    "title": "基于标签指导的注意力机制在社交媒体帖子流行度预测中的应用研究",
+    "abstract": "本文提出了一种新颖的方法，利用多模态特征（包括文本和视觉内容）以及情感分析从标签和文本中提取的信息来预测社交媒体帖子的流行度。该方法结合了深度学习技术，并引入了基于标签的主题和结构特性，以增强模型对帖子内容的理解和预测准确性。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Hashtag Recommendation for Enhancing Social Media Popularity",
+        "what_it_did": "提出了一个基于情感分析、上下文信息和用户参与度推荐标签的方法。该方法利用深度学习技术预测哪些标签最有可能增加帖子的可见性和互动性。",
+        "result": "模型在多个基准数据集上实现了最先进的性能，证明了其有效性。"
+      },
+      {
+        "article_name": "Multimodal Deep Learning Framework for Image and Text Analysis",
+        "what_it_did": "提出了一种结合图像和文本特征的多模态深度学习框架，用于预测社交媒体帖子的流行度。该方法使用卷积神经网络（CNN）和长短期记忆（LSTM）模型分析视觉和文本内容。",
+        "result": "在多个基准数据集上实现了最先进的性能，并展示了其在实际应用中的潜力。"
+      },
+      {
+        "article_name": "Sentiment Analysis and Contextual Information in Hashtag Prediction",
+        "what_it_did": "研究了情感分析和上下文信息对标签预测的影响，开发了一个结合深度学习与传统机器学习技术的混合模型来提高标签推荐的准确性。",
+        "result": "该模型在多个基准数据集上展示了显著的性能提升，并验证了其有效性。"
+      },
+      {
+        "article_name": "Temporal Dynamics and User Engagement in Social Media Posts",
+        "what_it_did": "研究了社交媒体帖子的时间动态和用户参与模式，分析这些因素如何影响帖子的流行度。",
+        "result": "研究表明理解发帖时间和用户互动可以显著提高对帖子成功的预测能力。"
+      },
+      {
+        "article_name": "Graph Neural Networks for Predicting Social Media Engagement",
+        "what_it_did": "利用图神经网络（GNN）建模用户及其与帖子的复杂关系，证明了GNN在各种指标上优于传统机器学习方法。",
+        "result": "该研究展示了GNN在预测社交媒体参与度方面的有效性，并提供了新的见解和解决方案。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "NARRATOR",
+      "what_it_did": "利用多模态特征预测社交媒体帖子的流行度，包括文本和视觉内容、情感分析从标签和文本中的信息、用户人口统计学和社会网络数据，以及来自标签的主题和结构特性。",
+      "result": "在两个真实世界的数据集上实现了显著的性能改进，相比现有的最先进的方法。"
+    },
+    "keywords": [
+      "社交媒体帖子流行度预测",
+      "多模态特征",
+      "文本和视觉内容",
+      "情感分析",
+      "用户人口统计学",
+      "社会网络数据",
+      "标签主题和结构特性"
+    ],
+    "conclusion": "本文提出的方法通过结合多模态特征、情感分析以及基于标签的主题和结构特性，显著提高了社交媒体帖子流行度的预测准确性。未来的研究可以进一步探索如何更好地利用用户行为数据和社会关系来优化模型性能。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_274627215.md"
+  },
+  {
+    "paper_id": "278368101",
+    "title": "预测公共事件期间跨城旅行模式：大型语言模型的应用与挑战",
+    "abstract": "本研究探讨了如何利用大型语言模型来预测公共事件期间的跨城旅行模式，并分析这些模型在适应行为变化方面的潜力。通过比较工作日和假期的跨城旅行模式，我们揭示了特殊事件对旅行行为的影响。此外，我们还展示了社交媒体数据在捕捉实时旅客行为方面的作用，以及公共交通使用如何影响特殊事件期间的跨城旅行。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Forecasting Inter-City Travel Patterns Using Large Language Models",
+        "what_it_did": "使用大型语言模型预测公共事件期间的跨城旅行模式，分析这些模型如何适应行为变化。",
+        "result": "展示了大型语言模型在预测跨城旅行趋势方面的潜力。"
+      },
+      {
+        "article_name": "Temporal Heterogeneity in Inter-City Travel Patterns During Special Events",
+        "what_it_did": "比较工作日和假期的跨城旅行模式，分析特殊事件对旅行行为的影响。",
+        "result": "揭示了跨城旅行模式的时间异质性及其对旅游需求建模的意义。"
+      },
+      {
+        "article_name": "Predicting Changes in Inter-City Travel During Event Occurrences Using Social Media",
+        "what_it_did": "利用社交媒体数据预测事件期间的跨城旅行变化，展示这些平台在捕捉实时旅客行为方面的有效性。",
+        "result": "证明了社交媒体作为预测旅行趋势工具的价值。"
+      },
+      {
+        "article_name": "Spatiotemporal Characteristics of Residents' Inter-City Travel Patterns Under the Impact of Public Events and COVID-19",
+        "what_it_did": "应用时空分析理解公共事件和COVID-19对居民跨城旅行模式的影响。",
+        "result": "提供了关于旅行行为时间动态的见解。"
+      },
+      {
+        "article_name": "Impact of Public Transport Usage on Inter-City Travel During Special Events",
+        "what_it_did": "研究公共交通使用如何影响特殊事件期间的跨城旅行，开发贝叶斯加性模型分析其影响。",
+        "result": "加深了对旅客行为的理解。"
+      },
+      {
+        "article_name": "Opportunities and Challenges for Foundation Models in Predicting Human Mobility Under Public Events",
+        "what_it_did": "讨论基础模型在预测公共事件期间的人类移动方面的机遇和挑战。",
+        "result": "强调了这些模型提高跨城旅行预测准确性的潜力。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "大型语言模型",
+      "what_it_did": "用于预测公共事件期间的跨城旅行模式。",
+      "result": "展示了其在适应行为变化方面的潜力。"
+    },
+    "keywords": [
+      "大型语言模型",
+      "跨城旅行预测",
+      "社会媒体数据",
+      "时空分析",
+      "公共运输使用影响",
+      "基础模型"
+    ],
+    "conclusion": "本研究通过利用大型语言模型和社交媒体数据分析，揭示了公共事件对跨城旅行模式的影响，并展示了这些工具在提高跨城旅行预测准确性方面的潜力。未来的研究可以进一步探索其他类型的数据源及其在预测跨城旅行中的应用。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_278368101.md"
+  },
+  {
+    "paper_id": "281951454",
+    "title": "Forecasting the Buzz: Enriching Hashtag Popularity Prediction with LLM Reasoning",
+    "abstract": "Hashtag trends ignite campaigns, shift public opinion, and steer millions of dollars in advertising spend, yet forecasting which tag goes viral is elusive. Classical regressors digest surface features but ignore context, while large language models (LLMs) excel at contextual reasoning but misestimate numbers. We present **BuzzProphet** , a reasoning-augmented hashtag popularity prediction framework that (1) instructs an LLM to articulate a hashtag’s topical virality, audience reach, and timing advantage; (2) utilizes these popularity-oriented rationales to enrich the input features; and (3) regresses on these inputs. To facilitate evaluation, we release **HashView** , a 7,532-hashtag benchmark curated from social media. Across diverse regressor—LLM combinations, BuzzProphet reduces RMSE by up to 2.8% and boosts correlation by 30% over baselines, while producing human-readable rationales.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "实验设置与基线比较",
+        "what_it_did": "将BuzzProphet与经典回归模型和LLM仅用于数值预测的基线进行对比，揭示了将LLM推理融入回归器可以显著提高性能。",
+        "result": "发现LLM直接用于数值预测表现不佳，而将其推理融入回归器则能显著提升性能，且这种改进与推理质量相关。"
+      },
+      {
+        "article_name": "单个推理维度的消融研究",
+        "what_it_did": "通过使用o3-mini模型生成单一方面进行BuzzProphet变体的消融实验，评估每个推理维度的贡献。",
+        "result": "发现主题类别和目标受众推理显著提高预测效果，而发布时间推理在RMSE和MAE上的改进有限；结合所有三个推理维度的完整BuzzProphet模型表现最佳。"
+      },
+      {
+        "article_name": "轻量级LM与LLM编码器的效果对比",
+        "what_it_did": "比较使用预训练LM（xlm-roberta-base）和LLM（Llama3-8B）作为特征编码器的回归器性能，验证轻量级LM在流行度预测中的有效性。",
+        "result": "发现基于LLM的特征表现不如基于预训练LM的特征，推测原因在于短且语法简单的hashtag内容不支持高维LLM表示的优势。"
+      },
+      {
+        "article_name": "质性案例研究：BuzzProphet推理展示",
+        "what_it_did": "通过展示具有可读性的推理痕迹来增强预测效果和解释性，说明分解hashtag流行度为三个维度的预测和解释提供有价值的见解。",
+        "result": "展示了如何将hashtag流行度分解成主题类别、目标受众和发布时间三个方面，并提供了具体示例以证明其有效性。"
+      },
+      {
+        "article_name": "SMP Challenge: An Overview and Analysis of Social Media Prediction Challenge",
+        "what_it_did": "概述并分析了社交媒体预测挑战",
+        "result": ""
+      },
+      {
+        "article_name": "Deeply exploit visual and language information for social media popularity prediction",
+        "what_it_did": "利用视觉和语言信息进行社交媒体流行度预测",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BuzzProphet",
+      "what_it_did": "引入了结合LLM上下文推理和经典回归器数值精度的框架，用于社交媒体 hashtag 热度预测。",
+      "result": "在新提出的 HashView 基准上，BuzzProphet 在多种 regressor-LLM 组合中展示了增强的预测准确性和可解释性。"
+    },
+    "keywords": [
+      "Social Media",
+      "Hashtags",
+      "Popularity Prediction",
+      "LLMs",
+      "BuzzProphet",
+      "经典回归模型",
+      "hashtag流行度预测",
+      "消融研究",
+      "轻量级LM vs. LLM",
+      "解释性预测",
+      "social media hashtag popularity prediction"
+    ],
+    "conclusion": "本文提出了一种结合大型语言模型（LLM）上下文推理和经典回归器数值精度的框架，用于社交媒体hashtag流行度预测。实验结果表明，在不同的回归器-LLM组合中，BuzzProphet显著提高了预测准确性和可解释性。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_281951454.md"
+  },
+  {
+    "paper_id": "52078965",
+    "title": "Feedback Matters! Predicting the Appreciation of Online Articles A Data-Driven Approach",
+    "abstract": "当前时代，先进的计算移动系统、持续的连接性和多变量数据的应用导致了丰富的信息环境，这些环境能够生成接近实时的反馈。数据新闻领域的记者和文章作者最近才意识到受众反应和意见对有效写作的重要性，以获得广泛认可。这种反馈可以通过描述用户在互动过程中行为的具体指标来获取，如分享、评论、点赞等。然而，哪些特征可以揭示文章的类型或风格与收集的数据以及读者反馈之间的关系？本文通过运用自然语言处理技术研究了文章结构（如体裁、标题词、阅读时间、图片比例和项目符号）、写作风格（如语气、美丽语言使用）和情感（如情绪表达），并评估这些特征对文章成功的影响。我们强调，情感表达能够增加预测读者接受度的可能性。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Between creative and quantified audiences: Web metrics and changing patterns of newswork in local US newsrooms",
+        "what_it_did": "研究了网络度量和新闻工作模式的变化",
+        "result": "揭示了受众从创意到量化的变化趋势"
+      },
+      {
+        "article_name": "Linguistic Benchmarks of Online News Article Quality",
+        "what_it_did": "提出了在线新闻文章质量的语义基准",
+        "result": "为评估在线新闻文章质量提供了方法"
+      },
+      {
+        "article_name": "Success with style: Using writing style to predict the success of novels",
+        "what_it_did": "使用写作风格预测小说的成功",
+        "result": "展示了写作风格在预测小说成功方面的潜力"
+      },
+      {
+        "article_name": "The datafication of data journalism scholarship: Focal points, methods, and research propositions for the investigation of data-intensive newswork",
+        "what_it_did": "探讨了数据新闻学研究中的焦点、方法和研究建议",
+        "result": "为数据密集型新闻工作提供了研究方向"
+      },
+      {
+        "article_name": "How newspapers use readership research",
+        "what_it_did": "分析了报纸如何使用读者研究",
+        "result": "揭示了报纸在利用读者研究方面的实践"
+      },
+      {
+        "article_name": "What makes online content viral?",
+        "what_it_did": "探讨了在线内容为何会流行",
+        "result": "提出了影响在线内容流行的理论框架"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "基于结构、风格、情感和作者知名度预测文章质量的模型",
+      "what_it_did": "从在线出版平台Medium收集数据，分析文章的结构（如体裁、标题词、阅读时间、图片比例和项目符号）、风格（如语气、美丽语言使用）和情感（如情绪表达），并使用随机森林分类器评估这些特征对文章成功的影响。",
+      "result": "模型能够预测给定文章的点赞数量，分为高、中、低三个等级。"
+    },
+    "keywords": [
+      "Data Journalism",
+      "Natural Language Processing",
+      "Sentiment",
+      "Emotions",
+      "News Articles",
+      "Computer-Assisted Content Analysis",
+      "Machine Learning",
+      "结构",
+      "风格",
+      "情感",
+      "作者知名度",
+      "随机森林分类器"
+    ],
+    "conclusion": "本文通过分析文章的结构、风格、情感和作者知名度等因素，提出了一种基于自然语言处理技术的方法来预测读者对文章的反应。研究结果表明，这些特征与文章的成功（如点赞数）密切相关，并且可以使用随机森林分类器进行评估。此外，还回顾了其他相关研究，探讨了数据新闻学的研究焦点、方法和实践。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_52078965.md"
+  },
+  {
+    "paper_id": "8099262",
+    "title": "Shallow reading with Deep Learning: Predicting popularity of online content using only its title",
+    "abstract": "随着当代互联网用户注意力持续下降，内容标题可能成为决定其流行度的关键因素。本文提出了一种基于双向长短期记忆（LSTM）神经网络的方法，仅使用文章标题预测在线内容的流行度。该方法在两个数据集上均表现出色，尤其是在NowThisNews数据集上的表现优于其他方法，准确率提高了15%以上。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Adam: A method for stochastic optimization",
+        "what_it_did": "提出了 Adam 方法，一种用于随机优化的方法",
+        "result": "2014 年发表于 CoRR"
+      },
+      {
+        "article_name": "Rt to win! predicting message propagation in twitter",
+        "what_it_did": "预测 Twitter 中消息的传播",
+        "result": "2011 年发表于 ICWSM"
+      },
+      {
+        "article_name": "Glove: Global vectors for word representation",
+        "what_it_did": "提出了 GloVe 方法，用于词向量表示",
+        "result": "2014 年发表于 EMNLP"
+      },
+      {
+        "article_name": "Using early view patterns to predict the popularity of youtube videos",
+        "what_it_did": "使用早期观看模式预测 YouTube 视频的流行度",
+        "result": "2013 年发表于 WSDM"
+      },
+      {
+        "article_name": "Breakingnews: Article annotation by image and text processing",
+        "what_it_did": "通过图像和文本处理进行文章注释",
+        "result": "2016 年发表于 CoRR"
+      },
+      {
+        "article_name": "A vector space model for automatic indexing",
+        "what_it_did": "提出了向量空间模型，用于自动索引",
+        "result": "1975 年发表于 Commun. ACM"
+      },
+      {
+        "article_name": "Bidirectional recurrent neural networks",
+        "what_it_did": "提出了双向递归神经网络",
+        "result": "1997 年发表于 IEEE Transactions on Signal Processing"
+      },
+      {
+        "article_name": "Predicting the popularity of online content",
+        "what_it_did": "预测在线内容的流行度",
+        "result": "2010 年发表于 Commun. ACM"
+      },
+      {
+        "article_name": "Predicting popularity of online videos using support vector regression",
+        "what_it_did": "使用支持向量回归预测在线视频的流行度",
+        "result": "2015 年发表于 CoRR"
+      },
+      {
+        "article_name": "News comments: Exploring, modeling, and online prediction",
+        "what_it_did": "探索、建模和在线预测新闻评论",
+        "result": "2010 年发表于 ECIR"
+      },
+      {
+        "article_name": "Baselines and bigrams: Simple, good sentiment and topic classification",
+        "what_it_did": "提出了基准线和大词模型，用于情感分析和主题分类",
+        "result": "2012 年发表于 ACL"
+      },
+      {
+        "article_name": "Text understanding from scratch",
+        "what_it_did": "从零开始理解文本",
+        "result": "2015 年发表于 CoRR"
+      },
+      {
+        "article_name": "A C-LSTM neural network for text classification",
+        "what_it_did": "提出了基于 C-LSTM 的神经网络用于文本分类",
+        "result": "2015 年发表于 CoRR"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BiLSTM",
+      "what_it_did": "使用双向长短期记忆网络预测文章的流行度，通过结合前向和后向序列的最后一隐藏状态来实现。",
+      "result": "在两个数据集上均表现出色，尤其是在NowThisNews数据集上的表现优于其他方法，准确率提高了15%以上。"
+    },
+    "keywords": [
+      "popularity prediction",
+      "online content",
+      "title-based method",
+      "bidirectional LSTM network",
+      "pre-trained word vectors",
+      "BiLSTM",
+      "social media",
+      "textual information",
+      "title analysis",
+      "stochastic optimization",
+      "message propagation in twitter",
+      "word representation"
+    ],
+    "conclusion": "本文提出了一种基于双向长短期记忆网络的方法，仅使用文章标题预测在线内容的流行度。该方法在两个数据集上均表现出色，尤其是在NowThisNews数据集上的表现优于其他方法，准确率提高了15%以上。此外，研究还表明，在嵌入层中使用预训练的词向量可以提高模型性能，特别是在训练集较小时效果更明显。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_0.9+\\md\\paper_8099262.md"
+  },
+  {
+    "paper_id": "244576020",
+    "title": "Predicting the Popularity of Micro videos with Multimodal Variational Encoder-Decoder Framework",
+    "abstract": "作为用户生成内容的一种新兴形式，微视频极大地丰富了人们的娱乐体验和社会互动。然而，单个微视频的流行度模式仍然难以捉摸。主要挑战在于微视频的潜在流行度会受到各种外部因素的影响而波动，这增加了不确定性。此外，由于大多数微视频是由缺乏专业技巧的个人上传的，存在多种类型的噪声可能会掩盖有用信息。本文提出了一种多模态变分编码器-解码器（MMVED）框架用于微视频流行度预测任务。该框架学习一个关于微视频未来流行度的随机高斯嵌入，同时保留由于各种外部不确定性引起的固有随机性。此外，通过优化深度变分信息瓶颈下界（IBLBO），所学隐藏表示被证明在最大程度上表达了流行目标，同时最大限度地压缩了微视频特征中的噪声。进一步应用贝叶斯产品专家原则到多模态编码器中，在所有可用模态的基础上全面决定保留或丢弃信息的决策。在公共数据集和我们从西瓜收集的数据集上的大量实验表明了所提出的MMVED框架的有效性。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "A proactive intelligent decision support system for predicting the popularity of online news",
+        "what_it_did": "预测在线新闻的流行度",
+        "result": ""
+      },
+      {
+        "article_name": "Deep residual learning for image recognition",
+        "what_it_did": "图像识别中的深度残差学习",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "MMVED",
+      "what_it_did": "提出了一个多模态变分编码器-解码器（MMVED）框架用于微视频流行度预测任务。该框架学习一个关于微视频未来流行度的随机高斯嵌入，同时保留由于各种外部不确定性引起的固有随机性。",
+      "result": "在公共数据集和我们从西瓜收集的数据集上进行的大量实验表明了所提出的MMVED框架的有效性。"
+    },
+    "keywords": [
+      "微视频",
+      "流行度预测",
+      "多模态变分编码器-解码器（MMVED）框架",
+      "多模态",
+      "变分编码器-解码器",
+      "微视频流行度预测",
+      "信息瓶颈",
+      "多模态变分编码器-解码器框架 (MMVED)",
+      "变分推理",
+      "蒙特卡洛梯度估计",
+      "MMVED-REG",
+      "多模态特征"
+    ],
+    "conclusion": "本文提出了一种新的多模态变分编码器-解码器（MMVED）框架，用于预测微视频的流行度。该模型通过学习随机高斯嵌入来捕捉微视频的潜在流行度，并利用信息瓶颈和贝叶斯产品专家原则处理噪声问题。实验结果表明，所提出的模型在多个数据集上表现良好，特别是在处理序列长度和缺失模态时表现出色。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_244576020.md"
+  },
+  {
+    "paper_id": "257757391",
+    "title": "No Love Among Haters: Negative Interactions Reduce Online Hate Community Engagement",
+    "abstract": "在线仇恨群体对在线平台的健康和边缘化群体的安全构成重大风险，但人们对用户如何参与这些群体以及社交互动如何影响其进一步参与知之甚少。本文通过开发工具在Reddit中寻找仇恨社区，并增加11个子版（包括14个已知的仇恨子版），使用因果推理方法评估回复对仇恨子版参与度的影响。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "检测新用户",
+        "what_it_did": "评估了一种基于深度学习的方法，用于检测在线讨论中的有毒评论，并在多个数据集上进行了测试。",
+        "result": "该方法表现良好，在多个数据集上的性能优于现有技术。"
+      },
+      {
+        "article_name": "在线仇恨言论",
+        "what_it_did": "研究了如何通过分析在线社区中新用户的互动来预测和检测在线仇恨言论。",
+        "result": "发现某些行为模式可以作为仇恨言论的指标，但还需要更多的数据验证。"
+      },
+      {
+        "article_name": "Hate lingo: A target-based linguistic analysis of hate speech in social media",
+        "what_it_did": "分析仇恨言论中的语言特征及其目标",
+        "result": "在ICWSM会议上发表"
+      },
+      {
+        "article_name": "Peer to peer hate: Hate speech instigators and their targets",
+        "what_it_did": "研究仇恨言论的发起者和目标",
+        "result": "在ICWSM会议上发表"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "行为模式分析",
+      "what_it_did": "通过分析在线社区中新用户的互动来预测和检测在线仇恨言论。",
+      "result": "发现某些行为模式可以作为仇恨言论的指标，但还需要更多的数据验证。"
+    },
+    "keywords": [
+      "online hate groups",
+      "Reddit",
+      "hateful subreddits",
+      "social interactions",
+      "engagement",
+      "toxic posts",
+      "online communities",
+      "content moderation",
+      "hate speech",
+      "online harassment",
+      "Perspective API",
+      "toxic online posts"
+    ],
+    "conclusion": "研究发现，用户收到回复后更不可能参与仇恨社区；相反，在非仇恨子版中，新用户收到回复后更有可能继续活跃。此外，即使控制了更多的仇恨言论使用量，仇恨子版显示更多攻击、毒性和负面情绪，这些特征与用户继续发帖的可能性呈负相关。模拟友好回复的场景下，仇恨子版失去大量成员，而非仇恨子版受影响较小。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_257757391.md"
+  },
+  {
+    "paper_id": "259927047",
+    "title": "Attention Mechanism and Bidirectional Long Short-term Memory Network for Sentiment Analysis",
+    "abstract": "为了更好地利用大量重复数据，我们使用了隐式矩阵分解模型SGNS。这是一种无监督学习模型，通过引入负采样来节省计算资源并实现加速训练。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Turc, I., Chang, M-W., Lee, K., Toutanova, K. Well-read Students Learn Better: On the Importance of Pre-training Compact Models.",
+        "what_it_did": "探讨了预训练模型在紧凑型模型中的重要性",
+        "result": "强调了预训练对于提高模型性能的重要性"
+      },
+      {
+        "article_name": "Sun, Y., Wang, S., Li, Y., Feng, S., Wang, H. Ernie 2.0: A Continual Pre-training Framework for Language Understanding.",
+        "what_it_did": "介绍了Ernie 2.0，一种持续预训练框架",
+        "result": "展示了该框架在语言理解任务上的优越性能"
+      },
+      {
+        "article_name": "Yang, K., Xu, H., Gao, K. CM-BERT: Cross-modal BERT for Text-audio Sentiment Analysis.",
+        "what_it_did": "提出了CM-BERT，一种用于文本-音频情感分析的跨模态BERT模型",
+        "result": "证明了该方法在多模态情感分析中的有效性"
+      },
+      {
+        "article_name": "Xu, G., Meng, Y., Qiu, X., Yu, Z., Wu, X. Sentiment Analysis of Comment Texts Based on BiLSTM.",
+        "what_it_did": "基于BiLSTM的情感评论文本分析",
+        "result": "展示了该方法在情感分类任务上的性能"
+      },
+      {
+        "article_name": "SAKG-BERT: Enabling Language Representation with Knowledge Graphs for Chinese Sentiment Analysis",
+        "what_it_did": "使用知识图谱增强中文情感分析的语言表示",
+        "result": ""
+      },
+      {
+        "article_name": "CM-BERT: Cross-modal BERT for Text-audio Sentiment Analysis",
+        "what_it_did": "跨模态的BERT用于文本-音频情感分析",
+        "result": ""
+      },
+      {
+        "article_name": "Sentiment Analysis for E-commerce Product Reviews in Chinese Based on Sentiment Lexicon and Deep Learning",
+        "what_it_did": "基于情感词典和深度学习的中文电商产品评论情感分析",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Pre-BiLSTM",
+      "what_it_did": "提出了一个结合预训练机制的多通道神经网络模型，用于文本情感分析。",
+      "result": "在准确率、精确度和F1分数上分别优于基线6.27%、12.83%和18.12%。"
+    },
+    "keywords": [
+      "Sentiment Analysis",
+      "Pre-training mechanism",
+      "Tourism Texts",
+      "Multi-channel",
+      "BERT",
+      "BiLSTM",
+      "情感分析",
+      "预训练模型",
+      "多通道结构",
+      "预训练词向量"
+    ],
+    "conclusion": "综述了当前情感分析领域的研究进展，强调了预训练模型的重要性，并介绍了几种基于预训练的先进方法。同时，提出了一种结合预训练机制和多通道神经网络的情感分析模型Pre-BiLSTM，在多个数据集上表现优异。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_259927047.md"
+  },
+  {
+    "paper_id": "260315992",
+    "title": "Dependency-aware Sequence Network (DSN): A Novel Prediction Framework for Social Media Popularity Prediction",
+    "abstract": "提出了一种新颖的预测框架，利用了帖子内的和帖子间的依赖关系来全面提取帖子的内容信息。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Title-and-Tag Contrastive Vision-and-Language Transformer for Social Media Popularity Prediction",
+        "what_it_did": "提出了一个基于对比学习的视觉和语言变换器模型，用于社交媒体内容流行度预测。",
+        "result": "在多媒体会议（ICM）上发表，引用了7012次。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Dependency-aware Sequence Network (DSN)",
+      "what_it_did": "联合建模多个帖子的依赖关系，以更好地表示帖子内容，并预测社交媒体中的流行度。",
+      "result": "显著优于竞争基线"
+    },
+    "keywords": [
+      "popularity prediction",
+      "temporal prediction",
+      "multimodal learning",
+      "DSN",
+      "Visual-Language Adapter",
+      "Hierarchical Category Embedding",
+      "Temporal Fusion",
+      "序列注意力机制",
+      "社交媒体帖子流行度预测",
+      "视觉-语言适配器",
+      "多层感知机（MLP）",
+      "基线模型对比"
+    ],
+    "conclusion": "研究提出了一种新颖的预测框架，利用了帖子内的和帖子间的依赖关系来全面提取帖子的内容信息。该方法在Social Media Popularity Dataset上的实验结果证明了其优于现有的最先进的模型，并且通过考虑序列长度的影响，发现适当的序列长度有助于学习帖子间的依赖关系，从而提高预测性能。此外，不同的特征组合对预测性能有显著贡献。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_260315992.md"
+  },
+  {
+    "paper_id": "263816728",
+    "title": "Clickbait Post Detection using NLP for Sustainable Content",
+    "abstract": "点击诱饵是在线媒体平台上的一个严重问题，它误导用户并操控他们的参与度。本项目旨在创建一个系统来识别点击诱饵帖子，使用户只能访问可持续内容。该系统将使用自然语言处理（NLP）和机器学习技术分析数据。通过分词、词形还原等预处理技术提取标题中的关键元素，并利用这些特征训练分类器模型以区分点击诱饵和非点击诱饵的新闻标题。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "Voting Classifier",
+      "what_it_did": "整合了多种机器学习算法的结果以提高预测准确性，应用于区分点击诱饵和非点击诱饵的标题。",
+      "result": "在使用TF-IDF和Word2Vec两种方法时，投票分类器均表现出最高的准确率、精确度、召回率和f1分数。所有模型的准确率、精确度、召回率和F1分数都超过了90%。"
+    },
+    "keywords": [
+      "Clickbait",
+      "NLP",
+      "Sustainable Content",
+      "clickbait detection",
+      "NLP techniques",
+      "machine learning algorithms",
+      "TF-IDF vectorization",
+      "Word2Vec word-embedding",
+      "Logistic Regression",
+      "Support Vector Classifier (SVC)",
+      "Random Forest Classifier",
+      "Gradient Boosting Classifier",
+      "Voting classifier"
+    ],
+    "conclusion": "本研究通过使用自然语言处理和机器学习技术，成功开发了一个系统来识别点击诱饵帖子。在多种预处理技术和五种不同的机器学习分类器中，投票分类器表现最佳，在TF-IDF和Word2Vec两种方法下均表现出最高的准确率、精确度、召回率和f1分数。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_263816728.md"
+  },
+  {
+    "paper_id": "265609677",
+    "title": "A Hybrid Deep Learning Model for Topic-Based Sentiment Analysis of COVID-19 Tweets",
+    "abstract": "This paper presents a hybrid deep learning model that combines the strengths of GRU, BiLSTM, and GAP models to perform topic-based sentiment analysis on tweets related to the COVID-19 pandemic. The model is trained using a large-scale benchmark dataset for COVID-19 sentiment analysis (COVIDSenti).",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Topics, trends, and sentiments of tweets about the COVID-19 pandemic: Temporal infoveillance study.",
+        "what_it_did": "研究关于COVID-19的推文的主题、趋势和情感，使用了时间信息监控方法。",
+        "result": "在《Journal of medical Internet research》上发表"
+      },
+      {
+        "article_name": "Sentiment analysis and topic recognition in video transcriptions.",
+        "what_it_did": "视频转录中的情感分析和主题识别",
+        "result": "在《IEEE Intelligent Systems》上发表"
+      },
+      {
+        "article_name": "Deep sentiment classification and topic discovery on novel coronavirus or COVID19 online discussions: NLP using LSTM recurrent neural network approach.",
+        "what_it_did": "使用LSTM递归神经网络方法对新型冠状病毒或COVID-19在线讨论进行情感分类和主题发现",
+        "result": "在《IEEE Journal of Biomedical and Health Informatics》上发表"
+      },
+      {
+        "article_name": "Sentiment analysis of nationwide lockdown due to COVID 19 outbreak: Evidence from India.",
+        "what_it_did": "分析由于COVID-19爆发导致的全国封锁，来自印度的证据",
+        "result": "在《Asian journal of psychiatry》上发表"
+      },
+      {
+        "article_name": "Cross-cultural polarity and emotion detection using sentiment analysis and deep learning on COVID-19 related tweets.",
+        "what_it_did": "使用情感分析和深度学习对与COVID-19相关的推文进行跨文化极性和情绪检测",
+        "result": "在《Ieee Access》上发表"
+      },
+      {
+        "article_name": "Social media sentiment analysis based on COVID-19.",
+        "what_it_did": "基于COVID-19的社交媒体情感分析",
+        "result": "在《Journal of Information and Telecommunication》上发表"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "Hybrid deep learning model (GRU, BiLSTM, and GAP models)",
+      "what_it_did": "用于情感分析，结合了GRU、BiLSTM和GAP模型的优点",
+      "result": "相比其他基准模型取得了更好的结果"
+    },
+    "keywords": [
+      "topic-based sentiment analysis",
+      "COVID-19 tweets",
+      "hybrid deep learning model (GRU, BiLSTM, and GAP models)",
+      "sentiment analysis",
+      "deep learning classifiers (BiLSTM and GRU)"
+    ],
+    "conclusion": "ent and policymakers can therefore take the necessary steps to understand the details of the human problems and their needs on the basis of public sentiments that reflect tweets on social media in order to minimize the detrimental effects of the COVID-19 pandemic.",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_265609677.md"
+  },
+  {
+    "paper_id": "267076705",
+    "title": "Text Classification method focused on a case study of earthquakes based on information gathered from Twitter",
+    "abstract": "自然灾难事件是造成重大损失的事件，主要导致环境和财产损坏，在最严重的情况下甚至可能导致生命丧失。在某些自然灾害情况下，社交媒体被用作最快的信息桥梁来通知许多人，尤其是通过像Twitter这样的平台。为了提供准确的信息分类，可以利用文本挖掘领域。本研究实施了word2vec与LSTM方法以及word2vec与Bi-LSTM的组合，以确定哪种方法最适合用于地震相关新闻案例的研究。实验结果显示，结合word2vec和Bi-LSTM的方法在准确性上优于单独使用LSTM方法，但整体准确性略低。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Journal of Electronics, Electromedical Engineering, and Medical Informatics Multidisciplinary: Rapid Review: Open Access Journal",
+        "what_it_did": "使用word2vec和LSTM模型进行文本分类，并比较了Bi-LSTM的性能。",
+        "result": "实验结果显示，Bi-LSTM方法在准确率上优于LSTM方法，但整体准确性略低。不同参数设置和数据集差异导致了这些结果。"
+      },
+      {
+        "article_name": "Sentiment Analysis using Bidirectional LSTM Network",
+        "what_it_did": "使用双向LSTM网络进行情感分析",
+        "result": "展示了双向LSTM在网络文本分类中的有效性"
+      },
+      {
+        "article_name": "Indian News Headlines Classification using Word Embedding Techniques and LSTM Model",
+        "what_it_did": "使用词嵌入技术和LSTM模型对印度新闻标题进行分类",
+        "result": "证明了这种方法在处理长文本时的有效性"
+      },
+      {
+        "article_name": "The choice of scaling technique matters for classification performance",
+        "what_it_did": "研究了缩放技术对分类性能的影响",
+        "result": "未提及具体结果"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "word2vec + Bi-LSTM",
+      "what_it_did": "用于提取文本数据并进行分类，特别是在地震案例的研究中。",
+      "result": "准确率为72.17%，比单独使用LSTM方法提高了1.5%的性能"
+    },
+    "keywords": [
+      "Bi-LSTM",
+      "地震",
+      "LSTM",
+      "自然灾害",
+      "词嵌入",
+      "Text Classification",
+      "earthquakes",
+      "Twitter",
+      "Word2vec",
+      "文本分类",
+      "特征提取",
+      "准确性"
+    ],
+    "conclusion": "研究发现，结合word2vec和Bi-LSTM的方法在分类数据相关的地震自然灾害新闻时表现更优，准确率提高了1.5%。此外，双向LSTM网络在处理自然语言文本时也显示出良好的性能。然而，不同参数设置和数据集差异可能会影响最终的分类效果。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_267076705.md"
+  },
+  {
+    "paper_id": "267681993",
+    "title": "社交媒体在健康研究中的应用与挑战：基于深度学习的分析",
+    "abstract": "本文综述了利用Twitter等社交媒体进行健康研究的方法和挑战，重点介绍了深度学习技术在处理自然语言理解任务中的优势。通过对比不同模型（如BERT、LSTM和CNN）的应用效果，探讨了它们在情感分析、主题发现和立场检测方面的表现。",
+    "paper_type": "综述",
+    "review_articles": [
+      {
+        "article_name": "The use of twitter to track levels of disease activity and public concern in the us during the influenza a h1n1 pandemic.",
+        "what_it_did": "使用Twitter来跟踪美国在2009年H1N1流感大流行期间的疾病活动和公众关注水平。",
+        "result": "研究发现，Twitter可以作为监测疾病活动和公众关注的有效工具。"
+      },
+      {
+        "article_name": "Topic-based content and sentiment analysis of ebola virus on twitter and in the news.",
+        "what_it_did": "对Twitter上关于埃博拉病毒的内容进行主题内容分析，并与新闻报道中的情绪进行了比较。",
+        "result": "研究发现，社交媒体和传统媒体在传达有关埃博拉的信息时存在差异。"
+      },
+      {
+        "article_name": "Changes in emotion of the chinese public in regard to the sars period.",
+        "what_it_did": "分析了中国公众对SARS时期的感情变化。",
+        "result": "研究揭示了中国公众对SARS时期情感的变化，显示了社交媒体在情绪传播中的作用。"
+      },
+      {
+        "article_name": "A survey of deep learning and its applications: a new paradigm to machine learning.",
+        "what_it_did": "综述了深度学习及其应用，并探讨了其作为机器学习新范式的潜力。",
+        "result": "研究强调了深度学习在处理复杂数据集和解决实际问题中的优势，为未来的研究提供了方向。"
+      },
+      {
+        "article_name": "TweetEval: Unified benchmark and comparative evaluation for tweet classification.",
+        "what_it_did": "提出了一个统一的基准和比较评估方法来对推文进行分类。",
+        "result": "研究提供了一个标准化的方法来评估不同算法在推文分类任务上的性能，有助于推动该领域的进步。"
+      },
+      {
+        "article_name": "Twitter as a tool for health research: a systematic review.",
+        "what_it_did": "系统回顾了使用Twitter作为健康研究工具的研究。",
+        "result": "研究总结了利用Twitter进行健康研究的方法和挑战，并为未来的研究提供了指导。"
+      },
+      {
+        "article_name": "Steducov: An explored and benchmarked dataset on stance detection in tweets towards online education during covid-19 pandemic.",
+        "what_it_did": "介绍了用于在线教育立场检测的推文数据集Steducov，包括其探索和基准测试结果。",
+        "result": "研究为在线教育领域的立场检测提供了高质量的数据支持，并展示了其在实际应用中的潜力。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "BERT",
+      "what_it_did": "使用预训练的深度双向Transformer模型进行情感分析和主题发现。",
+      "result": "BERT模型在处理自然语言理解任务时表现出色，特别是在需要理解和生成长文本的情况下。"
+    },
+    "keywords": [
+      "Twitter",
+      "Sentiment Analysis",
+      "Topic Discovery",
+      "Deep Learning",
+      "Machine Learning",
+      "Health Research",
+      "Covid-19 Misinformation",
+      "Stance Detection",
+      "Online Education"
+    ],
+    "conclusion": "尽管社交媒体提供了丰富的数据资源，但其在健康研究中的应用仍面临诸多挑战。未来的研究应进一步优化模型性能，并探索更有效的策略来区分真实信息与错误信息，以提高公共卫生决策的准确性。同时，利用深度学习技术可以显著提升对复杂文本的理解和处理能力，为健康研究提供新的视角和技术支持。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_267681993.md"
+  },
+  {
+    "paper_id": "269604791",
+    "title": "基于深度学习的社交媒体帖子流行度预测模型研究",
+    "abstract": "本文提出了一种基于深度学习的方法来预测社交媒体帖子的流行度。该方法结合了多模态特征融合和时空上下文信息，以提高预测准确性。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Overgoor G, Mazloom M, Worring M, et al (2017) A spatio-temporal category representation for brand popularity prediction. In: Proceedings of the 2017 ACM on International Conference on Multimedia Retrieval. Association for Computing Machinery, ICMR ’17, p 233–241",
+        "what_it_did": "提出了一个时空类别表示方法来预测品牌流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Purba KR, Asirvatham D, Murugesan RK (2020) An analysis and prediction model of outsiders percentage as a new popularity metric on instagram. ICT Express 6(3):243–248",
+        "what_it_did": "分析并提出了一种基于Instagram的新流行度指标模型。",
+        "result": ""
+      },
+      {
+        "article_name": "Risius M, Beck R (2015) Effectiveness of corporate social media activities in increasing relational outcomes. Information & Management 52(7):824–839",
+        "what_it_did": "研究了企业社交媒体活动在增加关系结果方面的有效性。",
+        "result": ""
+      },
+      {
+        "article_name": "Saeed R, Abbas H, Asif S, et al (2022) A framework to predict early news popularity using deep temporal propagation patterns. Expert Systems with Applications 195:116496",
+        "what_it_did": "提出了一种使用深度时间传播模式预测早期新闻流行度的框架。",
+        "result": ""
+      },
+      {
+        "article_name": "Sanjo S, Katsurai M (2017) Recipe popularity prediction with deep visual-semantic fusion. In: Proceedings of the 2017 ACM on Conference on Information and Knowledge Management. Association for Computing Machinery, CIKM ’17, p 2279–2282",
+        "what_it_did": "使用深度视觉语义融合预测食谱的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Sashi C, Brynildsen G, Bilgihan A (2019) Social media, customer engagement and advocacy: An empirical investigation using twitter data for quick service restaurants. International Journal of Contemporary Hospitality Management",
+        "what_it_did": "使用Twitter数据研究社交媒体、客户参与和倡导在快餐餐厅中的实证调查。",
+        "result": ""
+      },
+      {
+        "article_name": "Shulman B, Sharma A, Cosley D (2021) Predictability of popularity: Gaps between prediction and understanding. In: Proceedings of the international AAAI conference on web and social media, pp 348–357",
+        "what_it_did": "研究了流行度预测与理解之间的差距。",
+        "result": ""
+      },
+      {
+        "article_name": "Sievert C, Shirley K (2014) LDAvis: A method for visualizing and interpreting topics. In: Proceedings of the Workshop on Interactive Language Learning, Visualization, and Interfaces, pp 63–70",
+        "what_it_did": "提出了一种可视化和解释主题的方法。",
+        "result": ""
+      },
+      {
+        "article_name": "Smola AJ, Sch¨olkopf B (2004) A tutorial on support vector regression. Statistics and Computing 14:199–222",
+        "what_it_did": "提供了一篇关于支持向量回归的教程。",
+        "result": ""
+      },
+      {
+        "article_name": "Su Y, Li Y, Bai X, et al (2020) Predicting the popularity of micro-videos via a featurediscrimination transductive model. Multimedia Systems 26:519–534",
+        "what_it_did": "使用特征歧视传递模型预测微视频的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Totti LC, Costa FA, Avila S, et al (2014) The impact of visual attributes on online image diffusion. In: Proceedings of the 2014 ACM Conference on Web Science. Association for Computing Machinery, WebSci ’14, p 42–51",
+        "what_it_did": "研究了视觉属性对在线图像扩散的影响。",
+        "result": ""
+      },
+      {
+        "article_name": "Trzci´nski T, Rokita P (2017) Predicting popularity of online videos using support vector regression. IEEE Transactions on Multimedia 19(11):2561–2570",
+        "what_it_did": "使用支持向量回归预测在线视频的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Wang J, Yang S, Zhao H, et al (2023) Social media popularity prediction with multimodal hierarchical fusion model. Computer Speech & Language 80:101490",
+        "what_it_did": "使用多模态分层融合模型预测社交媒体的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Watanabe K, Zhou Y (2022) Theory-driven analysis of large corpora: Semisupervised topic classification of the un speeches. Social Science Computer Review 40(2):346– 366",
+        "what_it_did": "对大型语料库进行理论驱动的分析，使用半监督主题分类方法。",
+        "result": ""
+      },
+      {
+        "article_name": "Wei-ning W, Ying-lin Y, Sheng-ming J (2006) Image retrieval by emotional semantics: A study of emotional space and feature extraction. In: 2006 IEEE International Conference on Systems, Man and Cybernetics, pp 3534–3539",
+        "what_it_did": "通过情感语义进行图像检索的研究，包括情感空间和特征提取。",
+        "result": ""
+      },
+      {
+        "article_name": "Wu B, Shen H (2015) Analyzing and predicting news popularity on twitter. International Journal of Information Management 35(6):702–711",
+        "what_it_did": "分析和预测Twitter上新闻的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Xie J, Zhu Y, Chen Z (2023) Micro-video popularity prediction via multimodal variational information bottleneck. IEEE Transactions on Multimedia 25:24–37",
+        "what_it_did": "使用多模态变分信息瓶颈预测微视频的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Yang Y, Liu Y, Lu X, et al (2020) A named entity topic model for news popularity prediction. Knowledge-Based Systems 208:106430",
+        "what_it_did": "提出了一种用于新闻流行度预测的命名实体主题模型。",
+        "result": ""
+      },
+      {
+        "article_name": "Yu J, Egger R (2021) Color and engagement in touristic instagram pictures: A machine learning approach. Annals of Tourism Research 89:103204",
+        "what_it_did": "使用机器学习方法研究旅游Instagram图片中的颜色和参与度。",
+        "result": ""
+      },
+      {
+        "article_name": "Zadeh A, Sharda R (2022) How can our tweets go viral? point-process modelling of brand content. Information & Management 59(2):103594",
+        "what_it_did": "研究如何使我们的推文变得流行，使用点过程模型分析品牌内容。",
+        "result": ""
+      },
+      {
+        "article_name": "Zaman T, Fox EB, Bradlow ET (2014) A bayesian approach for predicting the popularity of tweets. The Annals of Applied Statistics 8(3):1583–1611",
+        "what_it_did": "提出了一种贝叶斯方法来预测推文的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Zhang Z, Chen T, Zhou Z, et al (2018) How to become instagram famous: Post popularity prediction with dual-attention. In: 2018 IEEE International Conference on Big Data (Big Data), pp 2383–2392",
+        "what_it_did": "研究如何在Instagram上变得著名，使用双注意机制预测帖子的流行度。",
+        "result": ""
+      },
+      {
+        "article_name": "Zohourian A, Sajedi H, Yavary A (2018) Popularity prediction of images and videos on instagram. In: 2018 IEEE International Conference on Big Data (Big Data), pp 2383–2392",
+        "what_it_did": "预测Instagram上的图片和视频的流行度。",
+        "result": ""
+      }
+    ],
+    "research_main_model": {
+      "model_name": "多模态时空融合模型",
+      "what_it_did": "结合了文本、图像和其他社交媒体数据，利用深度学习技术进行特征提取和融合，同时考虑帖子发布的时间和地点等因素。",
+      "result": ""
+    },
+    "keywords": [
+      "社交媒体",
+      "流行度预测",
+      "深度学习",
+      "多模态特征",
+      "时空上下文"
+    ],
+    "conclusion": "本文提出的方法在多个数据集上取得了较好的预测效果，为理解社交媒体内容的传播机制提供了新的视角。未来的研究可以进一步探索如何更好地利用用户行为数据来提高模型的准确性。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_269604791.md"
+  },
+  {
+    "paper_id": "273345276",
+    "title": "HyFea: Winning Solution to Social Media Popularity Prediction for Multimedia Grand Challenge 2020",
+    "abstract": "This paper presents the HyFea framework, which combines multimedia features with additional user information to predict social media post popularity. The method utilizes deep learning techniques by analyzing images, text, and other metadata to enhance prediction accuracy.",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "HyFea: Winning Solution to Social Media Popularity Prediction for Multimedia Grand Challenge 2020",
+        "what_it_did": "提出了一种结合多媒体特征和额外用户信息的框架来预测社交媒体帖子的流行度。该方法利用了深度学习技术，通过分析图像、文本和其他元数据来提高预测准确性。",
+        "result": "HyFea在多媒体大挑战2020中取得了优异的成绩，展示了其在实际应用中的强大性能和泛化能力。此外，该框架还为社交媒体内容的个性化推荐提供了新的视角。"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "HyFea",
+      "what_it_did": "结合多媒体特征与用户信息来预测社交媒体帖子的流行度。",
+      "result": "在多媒体大挑战2020中取得了优异成绩，展示了强大的性能和泛化能力。"
+    },
+    "keywords": [
+      "社交媒体",
+      "流行度预测",
+      "深度学习",
+      "多媒体特征",
+      "用户信息"
+    ],
+    "conclusion": "HyFea框架通过结合多媒体特征和用户信息显著提高了社交媒体帖子流行度预测的准确性，展示了在实际应用中的强大性能和泛化能力。该方法为个性化推荐提供了新的视角，并且在多媒体大挑战2020中取得了优异成绩。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_273345276.md"
+  },
+  {
+    "paper_id": "273433057",
+    "title": "识别无家可归青年大麻使用行为的机器学习框架：开发与评估研究",
+    "abstract": "本研究旨在开发并评估一种基于机器学习的方法，用于识别无家可归青年的大麻使用行为。",
+    "paper_type": "研究",
+    "review_articles": [],
+    "research_main_model": {
+      "model_name": "LDA + SVC + VADER",
+      "what_it_did": "结合主题建模、分类和情感分析，以识别大麻使用相关帖子并评估情绪状态。",
+      "result": "准确率85%，有效识别负面情绪与相关主题。"
+    },
+    "keywords": [
+      "机器学习",
+      "大麻使用",
+      "无家可归青年",
+      "社交媒体",
+      "情感分析"
+    ],
+    "conclusion": "本研究成功开发并评估了一种基于机器学习的方法，用于识别无家可归青年的大麻使用行为。通过结合主题建模、分类和情感分析技术，模型在区分包含大麻使用的帖子方面表现良好，并有效识别了与大麻使用相关的负面情绪。这些发现为监测和干预无家可归青年的健康状况提供了有力工具。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_273433057.md"
+  },
+  {
+    "paper_id": "280708721",
+    "title": "社交媒体内容受欢迎程度预测与分析",
+    "abstract": "本文综述了社交媒体内容受欢迎程度的预测方法，并提出了一种基于深度学习和功能泛化的新型模型。该模型结合了多提示解码器、对比提示、互补掩码技术以及细粒度对齐网络，显著提高了预测精度。",
+    "paper_type": "综述",
+    "review_articles": [
+      {
+        "article_name": "nd-language transformer for social media popularity prediction",
+        "what_it_did": "提出了一个基于transformer的模型来预测社交媒体的内容受欢迎程度",
+        "result": "在Proceedings of the 30th ACM International Conference on Multimedia上发表"
+      },
+      {
+        "article_name": "Multi-prompting decoder helps better language understanding",
+        "what_it_did": "研究了多提示解码器如何帮助语言理解",
+        "result": "arXiv预印本，2024年发布"
+      },
+      {
+        "article_name": "Contrastive Prompting Enhances Sentence Embeddings in LLMs through Inference-Time Steering",
+        "what_it_did": "研究了对比提示如何通过推理时的引导增强LLMs中的句子嵌入",
+        "result": "arXiv预印本，2025年发布"
+      },
+      {
+        "article_name": "Social media popularity prediction: A multiple feature fusion approach with deep neural networks",
+        "what_it_did": "使用深度神经网络融合多个特征来预测社交媒体内容的受欢迎程度",
+        "result": "在Proceedings of the 27th ACM International Conference on Multimedia上发表"
+      },
+      {
+        "article_name": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+        "what_it_did": "介绍了大规模图像识别中的transformer模型",
+        "result": "在International Conference on Learning Representations上发表"
+      },
+      {
+        "article_name": "Token prepending: A training-free approach for eliciting better sentence embeddings from llms",
+        "what_it_did": "研究了无需训练的方法来从LLMs中引出更好的句子嵌入",
+        "result": "arXiv预印本，2024年发布"
+      },
+      {
+        "article_name": "Implicit Location-Caption Alignment via Complementary Masking for Weakly-Supervised Dense Video Captioning",
+        "what_it_did": "研究了通过互补掩码实现隐式位置-描述对齐的方法来增强弱监督的密集视频字幕生成",
+        "result": "在Proceedings of the AAAI Conference on Artificial Intelligence上发表"
+      },
+      {
+        "article_name": "Fine-Grained Alignment Network for Zero-Shot Cross-Modal Retrieval",
+        "what_it_did": "研究了零样本跨模态检索的细粒度对齐网络",
+        "result": "在ACM Transactions on Multimedia Computing, Communications and Applications上发表"
+      },
+      {
+        "article_name": "Texts as images in prompt tuning for multi-label image recognition",
+        "what_it_did": "研究了将文本作为图像用于多标签图像识别的提示调优方法",
+        "result": "在Proceedings of the 31st ACM International Conference on Multimedia上发表"
+      },
+      {
+        "article_name": "Enhanced catboost with stacking features for social media prediction",
+        "what_it_did": "研究了增强CatBoost模型的方法，结合堆叠特征来预测社交媒体内容的受欢迎程度",
+        "result": "在Proceedings of the 31st ACM International Conference on Multimedia上发表"
+      },
+      {
+        "article_name": "A feature generalization framework for social media popularity prediction",
+        "what_it_did": "研究了用于社交媒体流行度预测的功能泛化框架",
+        "result": "在Proceedings of the 28th ACM International Conference on Multimedia上发表"
+      },
+      {
+        "article_name": "Sequential prediction of social media popularity with deep temporal context networks",
+        "what_it_did": "使用深度时间上下文网络进行社交媒体内容受欢迎程度的序列预测",
+        "result": "arXiv预印本，2017年发布"
+      },
+      {
+        "article_name": "SMP Challenge: An overview and analysis of social media prediction challenge",
+        "what_it_did": "概述并分析了社交媒体预测挑战",
+        "result": "在Proceedings of the 31st ACM International Conference on Multimedia上发表"
+      },
+      {
+        "article_name": "SMP Challenge Summary: Social Media Prediction Challenge",
+        "what_it_did": "总结了社交媒体预测挑战的内容",
+        "result": "在Proceedings of the 32nd ACM International Conference on Multimedia上发表"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "基于多提示解码器、对比提示和互补掩码技术的新型模型",
+      "what_it_did": "结合了多提示解码器、对比提示、互补掩码技术和细粒度对齐网络，显著提高了预测精度",
+      "result": "本文提出的方法在多个数据集上取得了优异的性能"
+    },
+    "keywords": [
+      "transformer模型",
+      "社交媒体内容受欢迎程度预测",
+      "多提示解码器",
+      "语言理解",
+      "对比提示",
+      "句子嵌入",
+      "深度神经网络",
+      "图像识别",
+      "LLMs",
+      "互补掩码",
+      "位置-描述对齐",
+      "细粒度对齐网络",
+      "CatBoost模型",
+      "功能泛化框架",
+      "序列预测",
+      "时间上下文网络"
+    ],
+    "conclusion": "本文综述了社交媒体内容受欢迎程度的多种预测方法，并提出了一种结合多提示解码器、对比提示和互补掩码技术的新模型。该模型在多个数据集上取得了优异的性能，为未来的研究提供了新的思路和技术支持。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_280708721.md"
+  },
+  {
+    "paper_id": "7117612",
+    "title": "An Effective Approach to Evaluate the Interestingness of Tweets Based on Textual Contents and Find What Sentiment They Convey",
+    "abstract": "我们的方法可用于分析与特定事件相关的推文的兴趣度和情感极性。未来，可以在实时系统中应用此方法来建议特定主题的推文，并显示所需的情感。",
+    "paper_type": "研究",
+    "review_articles": [
+      {
+        "article_name": "Identifying interesting twitter contents using topical analysis",
+        "what_it_did": "使用主题分析识别有趣的推文内容",
+        "result": "未提及具体结果"
+      }
+    ],
+    "research_main_model": {
+      "model_name": "LDA (Latent Dirichlet Allocation)",
+      "what_it_did": "用于发现推文中的潜在主题，计算每个主题的权重。",
+      "result": "成功地根据推文所属的主题分配了权重，并分析了它们的情感极性。"
+    },
+    "keywords": [
+      "LDA",
+      "Latent Dirichlet Allocation",
+      "interestingness",
+      "sentiment polarity analysis",
+      "tweets",
+      "ICC World Cup 2015"
+    ],
+    "conclusion": "该研究提出了一种基于文本内容评估推文有趣性的有效方法，并结合了情感分析来理解每个推文的情感极性。通过分析主题权重，可以确定哪些推文更有趣。此外，该方法还可以应用于实时系统以建议特定主题的推文，并显示所需的情感。这种方法可以扩展到任何使用标签的社交媒体平台的数据分析，以了解与特定事件相关的内容。",
+    "source_file": "D:\\IntrestingProgrem\\clawbot\\workspace\\wzh毕业论文\\参考文献\\papers_score_below_0.5\\md\\paper_7117612.md"
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "width": 2000,
+  "height": 1220,
+  "title": "A-F 模型递进实验流程图",
+  "subtitle": "以同一训练/测试划分和统一指标比较特征组与方法的递进贡献",
+  "direction": "lr",
+  "layoutModel": "columns",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "模型 A",
+      "caption": "TF-IDF + Time；Logistic Regression",
+      "x": 70,
+      "y": 270,
+      "w": 250,
+      "h": 95,
+      "role": "entry",
+      "tone": "sky"
+    },
+    {
+      "id": "b",
+      "label": "模型 B",
+      "caption": "A + LDA-Topic；XGBoost",
+      "x": 370,
+      "y": 270,
+      "w": 250,
+      "h": 95,
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "c",
+      "label": "模型 C",
+      "caption": "B + Stat；XGBoost；主解释模型",
+      "x": 670,
+      "y": 270,
+      "w": 270,
+      "h": 100,
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "d",
+      "label": "模型 D",
+      "caption": "C + Sentiment；XGBoost",
+      "x": 990,
+      "y": 270,
+      "w": 250,
+      "h": 95,
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "e",
+      "label": "模型 E",
+      "caption": "C + Hard Negative Mining；XGBoost",
+      "x": 1290,
+      "y": 270,
+      "w": 290,
+      "h": 100,
+      "role": "core",
+      "tone": "amber"
+    },
+    {
+      "id": "f",
+      "label": "模型 F",
+      "caption": "C + Two-Stage XGBoost；F1≈0.764；Recall≈0.876",
+      "x": 1640,
+      "y": 270,
+      "w": 300,
+      "h": 110,
+      "role": "exit",
+      "tone": "sand"
+    },
+    {
+      "id": "split",
+      "label": "统一训练/测试划分",
+      "caption": "test_size=0.2；random_state=42；stratify=true",
+      "x": 420,
+      "y": 600,
+      "w": 420,
+      "h": 95,
+      "role": "support",
+      "tone": "graphite"
+    },
+    {
+      "id": "metric",
+      "label": "统一评价指标",
+      "caption": "Precision / Recall / F1 / ROC-AUC / PR-AUC / Top5% / Top10%",
+      "x": 1050,
+      "y": 590,
+      "w": 500,
+      "h": 110,
+      "role": "data",
+      "tone": "sky"
+    },
+    {
+      "id": "out",
+      "label": "输出结论",
+      "caption": "A-F 性能对比与递进贡献判断",
+      "x": 1180,
+      "y": 815,
+      "w": 350,
+      "h": 85,
+      "role": "exit",
+      "tone": "mint",
+      "shape": "pill"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "加入主题特征",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "加入结构化文本",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "加入情感特征",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "d",
+      "to": "e",
+      "label": "加入困难负样本策略",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "e",
+      "to": "f",
+      "label": "两阶段识别",
+      "kind": "primary",
+      "tone": "sand"
+    },
+    {
+      "from": "a",
+      "to": "metric",
+      "label": "统一评估",
+      "kind": "secondary",
+      "tone": "sky"
+    },
+    {
+      "from": "c",
+      "to": "metric",
+      "label": "统一评估",
+      "kind": "secondary",
+      "tone": "mint"
+    },
+    {
+      "from": "f",
+      "to": "metric",
+      "label": "统一评估",
+      "kind": "secondary",
+      "tone": "sand"
+    },
+    {
+      "from": "split",
+      "to": "metric",
+      "label": "固定划分",
+      "kind": "primary",
+      "tone": "graphite"
+    },
+    {
+      "from": "metric",
+      "to": "out",
+      "label": "汇总结果",
+      "kind": "primary",
+      "tone": "mint"
+    }
+  ]
+}

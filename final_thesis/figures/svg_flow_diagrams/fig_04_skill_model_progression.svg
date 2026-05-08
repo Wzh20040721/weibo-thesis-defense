@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2586" height="1220" viewBox="0 0 2586 1220" role="img" aria-labelledby="diagram-title diagram-subtitle">
+  <title id="diagram-title">A-F 模型递进实验流程图</title>
+  <desc id="diagram-subtitle">以同一训练/测试划分和统一指标比较特征组与方法的递进贡献</desc>
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="var(--grid)" opacity="0.45" />
+      <circle cx="16" cy="12" r="0.8" fill="var(--grid)" opacity="0.28" />
+      <circle cx="10" cy="22" r="0.9" fill="var(--grid)" opacity="0.22" />
+    </pattern>
+    <marker id="pipe-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <style>
+    :root {
+      --bg-paper: #FCFBF7;
+      --ink: #2D2926;
+      --muted: #7A6F66;
+      --grid: #E8E1D7;
+      --sand: #FFF0CF;
+      --mint: #DFF7E8;
+      --sky: #DCEBFF;
+      --coral: #FFE0D7;
+      --amber: #FFE8B5;
+      --graphite: #EAE6E1;
+      --flow-mint: #24B36B;
+      --flow-sky: #2F7CF6;
+      --flow-coral: #F36B3C;
+      --flow-amber: #D79210;
+      --font-hand: Virgil, "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+      --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+    }
+
+    .canvas-bg {
+      fill: var(--bg-paper);
+    }
+
+    .canvas-grain {
+      fill: url(#paper-dots);
+    }
+
+    .title {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .subtitle {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .group-frame {
+      fill: none;
+      stroke: var(--grid);
+      stroke-width: 2;
+      stroke-dasharray: 10 12;
+    }
+
+    .group-title {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .node-fill {
+      stroke: none;
+    }
+
+    .node-stroke {
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .node-stroke.ghost {
+      opacity: 0.38;
+    }
+
+    .node-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 18px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    .node-caption {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-anchor: middle;
+      text-transform: uppercase;
+    }
+
+    .pipe-flow {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      marker-end: url(#pipe-arrow);
+      animation: flow linear infinite;
+    }
+
+    .edge-label-bg {
+      fill: rgba(252, 251, 247, 0.96);
+      stroke: rgba(45, 41, 38, 0.12);
+      stroke-width: 1;
+    }
+
+    .edge-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    @keyframes flow {
+      from {
+        stroke-dashoffset: 0;
+      }
+      to {
+        stroke-dashoffset: -44;
+      }
+    }
+  </style>
+  <rect class="canvas-bg" x="0" y="0" width="2586" height="1220" />
+  <rect class="canvas-grain" x="0" y="0" width="2586" height="1220" />
+  <g class="header">
+<text class="title" x="72" y="82">A-F 模型递进实验流程图</text>
+<text class="subtitle" x="72" y="112">以同一训练/测试划分和统一指标比较特征组与方法的递进贡献</text>
+</g>
+  <g class="edges">
+    <g class="edge edge-0">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.66; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 149 241 C 149 295, 213.71 392.95, 213.71 446.95" />
+<rect class="edge-label-bg" x="45.6" y="358.89" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="104.07" y="379.69">
+<tspan x="104.07" dy="0">加入主题特征</tspan>
+</text>
+</g>
+<g class="edge edge-1">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.66; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 338.71 494.45 C 465.54 494.45, 496.35 320, 623.19 320" />
+<rect class="edge-label-bg" x="353.74" y="332.91" width="129.77" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="418.62" y="353.71">
+<tspan x="418.62" dy="0">加入结构化文本</tspan>
+</text>
+</g>
+<g class="edge edge-2">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.66; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 893.19 320 C 986.72 320, 1058.49 317.5, 1152.03 317.5" />
+<rect class="edge-label-bg" x="963.68" y="270.75" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1022.15" y="291.55">
+<tspan x="1022.15" dy="0">加入情感特征</tspan>
+</text>
+</g>
+<g class="edge edge-3">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.66; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1402.03 317.5 C 1523.27 317.5, 1616.6 320, 1737.85 320" />
+<rect class="edge-label-bg" x="1491.88" y="330.75" width="155.43" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1569.59" y="351.55">
+<tspan x="1569.59" dy="0">加入困难负样本策略</tspan>
+</text>
+</g>
+<g class="edge edge-4">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 2027.85 320 C 2112.52 320, 2176.43 325, 2261.1 325" />
+<rect class="edge-label-bg" x="2091.4" y="334.48" width="104.12" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="2143.46" y="355.28">
+<tspan x="2143.46" dy="0">两阶段识别</tspan>
+</text>
+</g>
+<g class="edge edge-5">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.66; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 149 241 C 149 421, 924.25 598, 1104.25 598" />
+<rect class="edge-label-bg" x="500.15" y="511.04" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="546.15" y="531.84">
+<tspan x="546.15" dy="0">统一评估</tspan>
+</text>
+</g>
+<g class="edge edge-6">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.8; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 893.19 320 C 1008.09 320, 989.35 598, 1104.25 598" />
+<rect class="edge-label-bg" x="896.01" y="460.61" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="942.01" y="481.41">
+<tspan x="942.01" dy="0">统一评估</tspan>
+</text>
+</g>
+<g class="edge edge-7">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 3.08; stroke-dasharray: 6.16 7.39; animation-duration: 2.2s;" d="M 2411.1 380 C 2411.1 560, 1784.25 598, 1604.25 598" />
+<rect class="edge-label-bg" x="2021.44" y="495.19" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="2067.44" y="515.99">
+<tspan x="2067.44" dy="0">统一评估</tspan>
+</text>
+</g>
+<g class="edge edge-8">
+<path class="pipe-flow" style="stroke: var(--ink); stroke-width: 2.66; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 840 647.5 C 942.06 647.5, 1002.19 598, 1104.25 598" />
+<rect class="edge-label-bg" x="938.97" y="646.83" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="984.97" y="667.63">
+<tspan x="984.97" dy="0">固定划分</tspan>
+</text>
+</g>
+<g class="edge edge-9">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.38; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1354.25 653 C 1354.25 707, 1355 808, 1355 862" />
+<rect class="edge-label-bg" x="1248.62" y="739.79" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1294.62" y="760.59">
+<tspan x="1294.62" dy="0">汇总结果</tspan>
+</text>
+</g>
+  </g>
+  <g class="groups">
+    
+  </g>
+  <g class="nodes">
+    <g class="node" id="node-a">
+<path class="node-fill" style="fill: var(--sky);" d="M 43.95 145.96 H 253.95 A 20 20 0 0 1 273.95 165.96 V 220.96 A 20 20 0 0 1 253.95 240.96 H 43.95 A 20 20 0 0 1 23.95 220.96 V 165.96 A 20 20 0 0 1 43.95 145.96 Z" />
+<path class="node-stroke" d="M 43.95 145.96 H 253.95 A 20 20 0 0 1 273.95 165.96 V 220.96 A 20 20 0 0 1 253.95 240.96 H 43.95 A 20 20 0 0 1 23.95 220.96 V 165.96 A 20 20 0 0 1 43.95 145.96 Z" />
+<path class="node-stroke ghost" d="M 43.96 145.97 H 253.96 A 20 20 0 0 1 273.96 165.97 V 220.97 A 20 20 0 0 1 253.96 240.97 H 43.96 A 20 20 0 0 1 23.96 220.97 V 165.97 A 20 20 0 0 1 43.96 145.97 Z" />
+<text class="node-label" style="font-size: 19px;" x="149" y="184.67">
+<tspan x="149" dy="0">模型 A</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="149" y="224.59">TF-IDF + Time；Logistic Regress…</text>
+</g>
+<g class="node" id="node-b">
+<path class="node-fill" style="fill: var(--sky);" d="M 108.66 446.91 H 318.66 A 20 20 0 0 1 338.66 466.91 V 521.91 A 20 20 0 0 1 318.66 541.91 H 108.66 A 20 20 0 0 1 88.66 521.91 V 466.91 A 20 20 0 0 1 108.66 446.91 Z" />
+<path class="node-stroke" d="M 108.66 446.91 H 318.66 A 20 20 0 0 1 338.66 466.91 V 521.91 A 20 20 0 0 1 318.66 541.91 H 108.66 A 20 20 0 0 1 88.66 521.91 V 466.91 A 20 20 0 0 1 108.66 446.91 Z" />
+<path class="node-stroke ghost" d="M 108.67 446.92 H 318.67 A 20 20 0 0 1 338.67 466.92 V 521.92 A 20 20 0 0 1 318.67 541.92 H 108.67 A 20 20 0 0 1 88.67 521.92 V 466.92 A 20 20 0 0 1 108.67 446.92 Z" />
+<text class="node-label" style="font-size: 19px;" x="213.71" y="485.62">
+<tspan x="213.71" dy="0">模型 B</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="213.71" y="525.54">A + LDA-Topic；XGBoost</text>
+</g>
+<g class="node" id="node-c">
+<path class="node-fill" style="fill: var(--mint);" d="M 643.14 269.96 H 873.14 A 20 20 0 0 1 893.14 289.96 V 349.96 A 20 20 0 0 1 873.14 369.96 H 643.14 A 20 20 0 0 1 623.14 349.96 V 289.96 A 20 20 0 0 1 643.14 269.96 Z" />
+<path class="node-stroke" d="M 643.14 269.96 H 873.14 A 20 20 0 0 1 893.14 289.96 V 349.96 A 20 20 0 0 1 873.14 369.96 H 643.14 A 20 20 0 0 1 623.14 349.96 V 289.96 A 20 20 0 0 1 643.14 269.96 Z" />
+<path class="node-stroke ghost" d="M 643.14 269.97 H 873.14 A 20 20 0 0 1 893.14 289.97 V 349.97 A 20 20 0 0 1 873.14 369.97 H 643.14 A 20 20 0 0 1 623.14 349.97 V 289.97 A 20 20 0 0 1 643.14 269.97 Z" />
+<text class="node-label" style="font-size: 20px;" x="758.19" y="311.36">
+<tspan x="758.19" dy="0">模型 C</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="758.19" y="352.46">B + Stat；XGBoost；主解释模型</text>
+</g>
+<g class="node" id="node-d">
+<path class="node-fill" style="fill: var(--mint);" d="M 1171.98 269.96 H 1381.98 A 20 20 0 0 1 1401.98 289.96 V 344.96 A 20 20 0 0 1 1381.98 364.96 H 1171.98 A 20 20 0 0 1 1151.98 344.96 V 289.96 A 20 20 0 0 1 1171.98 269.96 Z" />
+<path class="node-stroke" d="M 1171.98 269.96 H 1381.98 A 20 20 0 0 1 1401.98 289.96 V 344.96 A 20 20 0 0 1 1381.98 364.96 H 1171.98 A 20 20 0 0 1 1151.98 344.96 V 289.96 A 20 20 0 0 1 1171.98 269.96 Z" />
+<path class="node-stroke ghost" d="M 1171.99 269.97 H 1381.99 A 20 20 0 0 1 1401.99 289.97 V 344.97 A 20 20 0 0 1 1381.99 364.97 H 1171.99 A 20 20 0 0 1 1151.99 344.97 V 289.97 A 20 20 0 0 1 1171.99 269.97 Z" />
+<text class="node-label" style="font-size: 19px;" x="1277.03" y="308.67">
+<tspan x="1277.03" dy="0">模型 D</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1277.03" y="348.59">C + Sentiment；XGBoost</text>
+</g>
+<g class="node" id="node-e">
+<path class="node-fill" style="fill: var(--amber);" d="M 1757.8 269.96 H 2007.8 A 20 20 0 0 1 2027.8 289.96 V 349.96 A 20 20 0 0 1 2007.8 369.96 H 1757.8 A 20 20 0 0 1 1737.8 349.96 V 289.96 A 20 20 0 0 1 1757.8 269.96 Z" />
+<path class="node-stroke" d="M 1757.8 269.96 H 2007.8 A 20 20 0 0 1 2027.8 289.96 V 349.96 A 20 20 0 0 1 2007.8 369.96 H 1757.8 A 20 20 0 0 1 1737.8 349.96 V 289.96 A 20 20 0 0 1 1757.8 269.96 Z" />
+<path class="node-stroke ghost" d="M 1757.81 269.97 H 2007.81 A 20 20 0 0 1 2027.81 289.97 V 349.97 A 20 20 0 0 1 2007.81 369.97 H 1757.81 A 20 20 0 0 1 1737.81 349.97 V 289.97 A 20 20 0 0 1 1757.81 269.97 Z" />
+<text class="node-label" style="font-size: 20px;" x="1882.85" y="311.36">
+<tspan x="1882.85" dy="0">模型 E</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1882.85" y="352.46">C + Hard Negative Mining；XGBoost</text>
+</g>
+<g class="node" id="node-f">
+<path class="node-fill" style="fill: var(--sand);" d="M 2281.05 269.97 H 2541.05 A 20 20 0 0 1 2561.05 289.97 V 359.97 A 20 20 0 0 1 2541.05 379.97 H 2281.05 A 20 20 0 0 1 2261.05 359.97 V 289.97 A 20 20 0 0 1 2281.05 269.97 Z" />
+<path class="node-stroke" d="M 2281.05 269.97 H 2541.05 A 20 20 0 0 1 2561.05 289.97 V 359.97 A 20 20 0 0 1 2541.05 379.97 H 2281.05 A 20 20 0 0 1 2261.05 359.97 V 289.97 A 20 20 0 0 1 2281.05 269.97 Z" />
+<path class="node-stroke ghost" d="M 2281.06 269.97 H 2541.06 A 20 20 0 0 1 2561.06 289.97 V 359.97 A 20 20 0 0 1 2541.06 379.97 H 2281.06 A 20 20 0 0 1 2261.06 359.97 V 289.97 A 20 20 0 0 1 2281.06 269.97 Z" />
+<text class="node-label" style="font-size: 20px;" x="2411.1" y="316.36">
+<tspan x="2411.1" dy="0">模型 F</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="2411.1" y="357.46">C + Two-Stage XGBoost；F1≈0.764；Recal…</text>
+</g>
+<g class="node" id="node-split">
+<path class="node-fill" style="fill: var(--graphite);" d="M 440.91 600.8 H 820.91 A 20 20 0 0 1 840.91 620.8 V 675.8 A 20 20 0 0 1 820.91 695.8 H 440.91 A 20 20 0 0 1 420.91 675.8 V 620.8 A 20 20 0 0 1 440.91 600.8 Z" />
+<path class="node-stroke" d="M 440.91 600.8 H 820.91 A 20 20 0 0 1 840.91 620.8 V 675.8 A 20 20 0 0 1 820.91 695.8 H 440.91 A 20 20 0 0 1 420.91 675.8 V 620.8 A 20 20 0 0 1 440.91 600.8 Z" />
+<path class="node-stroke ghost" d="M 440.92 600.81 H 820.92 A 20 20 0 0 1 840.92 620.81 V 675.81 A 20 20 0 0 1 820.92 695.81 H 440.92 A 20 20 0 0 1 420.92 675.81 V 620.81 A 20 20 0 0 1 440.92 600.81 Z" />
+<text class="node-label" style="font-size: 19px;" x="630" y="638.67">
+<tspan x="630" dy="0">统一训练/测试划分</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="630" y="678.59">test_size=0.2；random_state=42；stratify=true</text>
+</g>
+<g class="node" id="node-metric">
+<path class="node-fill" style="fill: var(--sky);" d="M 1123.28 542.16 H 1583.28 A 20 20 0 0 1 1603.28 562.16 V 632.16 A 20 20 0 0 1 1583.28 652.16 H 1123.28 A 20 20 0 0 1 1103.28 632.16 V 562.16 A 20 20 0 0 1 1123.28 542.16 Z" />
+<path class="node-stroke" d="M 1123.28 542.16 H 1583.28 A 20 20 0 0 1 1603.28 562.16 V 632.16 A 20 20 0 0 1 1583.28 652.16 H 1123.28 A 20 20 0 0 1 1103.28 632.16 V 562.16 A 20 20 0 0 1 1123.28 542.16 Z" />
+<path class="node-stroke ghost" d="M 1123.3 542.18 H 1583.3 A 20 20 0 0 1 1603.3 562.18 V 632.18 A 20 20 0 0 1 1583.3 652.18 H 1123.3 A 20 20 0 0 1 1103.3 632.18 V 562.18 A 20 20 0 0 1 1123.3 542.18 Z" />
+<text class="node-label" style="font-size: 20px;" x="1354.25" y="589.36">
+<tspan x="1354.25" dy="0">统一评价指标</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1354.25" y="630.46">Precision / Recall / F1 / ROC-AUC / PR-AUC / Top5% / Top10%</text>
+</g>
+<g class="node" id="node-out">
+<path class="node-fill" style="fill: var(--mint);" d="M 1221.03 860.72 H 1486.03 A 42.5 42.5 0 0 1 1528.53 903.22 V 903.22 A 42.5 42.5 0 0 1 1486.03 945.72 H 1221.03 A 42.5 42.5 0 0 1 1178.53 903.22 V 903.22 A 42.5 42.5 0 0 1 1221.03 860.72 Z" />
+<path class="node-stroke" d="M 1221.03 860.72 H 1486.03 A 42.5 42.5 0 0 1 1528.53 903.22 V 903.22 A 42.5 42.5 0 0 1 1486.03 945.72 H 1221.03 A 42.5 42.5 0 0 1 1178.53 903.22 V 903.22 A 42.5 42.5 0 0 1 1221.03 860.72 Z" />
+<path class="node-stroke ghost" d="M 1221.04 860.73 H 1486.04 A 42.5 42.5 0 0 1 1528.54 903.23 V 903.23 A 42.5 42.5 0 0 1 1486.04 945.73 H 1221.04 A 42.5 42.5 0 0 1 1178.54 903.23 V 903.23 A 42.5 42.5 0 0 1 1221.04 860.73 Z" />
+<text class="node-label" style="font-size: 17px;" x="1355" y="895.93">
+<tspan x="1355" dy="0">输出结论</tspan>
+</text>
+<text class="node-caption" style="font-size: 11.56px;" x="1355" y="932.77">A-F 性能对比与递进贡献判断</text>
+</g>
+  </g>
+</svg>

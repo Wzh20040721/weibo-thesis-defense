@@ -1,0 +1,204 @@
+{
+  "width": 1900,
+  "height": 980,
+  "title": "论文总技术路线图",
+  "subtitle": "基于文本内容特征的微博高关注帖子预测研究",
+  "direction": "lr",
+  "layoutModel": "columns",
+  "groups": [
+    {
+      "id": "main_flow",
+      "title": "主流程",
+      "x": 60,
+      "y": 180,
+      "w": 1740,
+      "h": 240,
+      "align": "row",
+      "gap": 70
+    }
+  ],
+  "nodes": [
+    {
+      "id": "raw",
+      "label": "原始微博数据",
+      "caption": "AI 话题相关帖子",
+      "x": 80,
+      "y": 250,
+      "w": 200,
+      "h": 86,
+      "group": "main_flow",
+      "role": "entry",
+      "tone": "sky"
+    },
+    {
+      "id": "screen",
+      "label": "样本筛选",
+      "caption": "发帖数 > 50；黄 V 个人认证",
+      "x": 330,
+      "y": 250,
+      "w": 220,
+      "h": 96,
+      "group": "main_flow",
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "label",
+      "label": "关注度标签构建",
+      "caption": "评论 / 点赞 / 转发 → 熵权热度",
+      "x": 600,
+      "y": 250,
+      "w": 245,
+      "h": 96,
+      "group": "main_flow",
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "feature",
+      "label": "文本内容特征工程",
+      "caption": "TF-IDF / LDA / Stat / Time / Sentiment",
+      "x": 900,
+      "y": 250,
+      "w": 265,
+      "h": 100,
+      "group": "main_flow",
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "model",
+      "label": "A-F 递进模型实验",
+      "caption": "Logistic Regression、XGBoost 与 Two-Stage",
+      "x": 1220,
+      "y": 250,
+      "w": 260,
+      "h": 100,
+      "group": "main_flow",
+      "role": "core",
+      "tone": "amber"
+    },
+    {
+      "id": "explain",
+      "label": "模型解释与消融",
+      "caption": "SHAP、局部样本、特征组消融",
+      "x": 1530,
+      "y": 250,
+      "w": 250,
+      "h": 100,
+      "group": "main_flow",
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "conclusion",
+      "label": "研究结论",
+      "caption": "总结高关注预测机制",
+      "x": 1530,
+      "y": 650,
+      "w": 250,
+      "h": 90,
+      "role": "exit",
+      "tone": "sand",
+      "shape": "pill"
+    },
+    {
+      "id": "sample_note",
+      "label": "最终样本",
+      "caption": "19640 条黄 V 微博帖子；183 个用户；2013-2025",
+      "x": 325,
+      "y": 550,
+      "w": 310,
+      "h": 96,
+      "role": "support",
+      "tone": "graphite"
+    },
+    {
+      "id": "hot_note",
+      "label": "二分类标签",
+      "caption": "高关注 / 低关注；样本比例约 50%",
+      "x": 600,
+      "y": 550,
+      "w": 270,
+      "h": 90,
+      "role": "support",
+      "tone": "mint"
+    },
+    {
+      "id": "feat_note",
+      "label": "五类特征组",
+      "caption": "词项、主题、结构、时间、情绪",
+      "x": 930,
+      "y": 550,
+      "w": 280,
+      "h": 90,
+      "role": "support",
+      "tone": "graphite"
+    }
+  ],
+  "edges": [
+    {
+      "from": "raw",
+      "to": "screen",
+      "label": "筛选 AI 话题",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "screen",
+      "to": "label",
+      "label": "保留有效样本",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "label",
+      "to": "feature",
+      "label": "生成监督标签",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "feature",
+      "to": "model",
+      "label": "构建模型输入矩阵",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "model",
+      "to": "explain",
+      "label": "评估并解释",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "explain",
+      "to": "conclusion",
+      "label": "归纳机制",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "screen",
+      "to": "sample_note",
+      "label": "形成样本集",
+      "kind": "secondary",
+      "tone": "graphite"
+    },
+    {
+      "from": "label",
+      "to": "hot_note",
+      "label": "按前 50% 划分",
+      "kind": "secondary",
+      "tone": "mint"
+    },
+    {
+      "from": "feature",
+      "to": "feat_note",
+      "label": "并行提取",
+      "kind": "secondary",
+      "tone": "sky"
+    }
+  ]
+}

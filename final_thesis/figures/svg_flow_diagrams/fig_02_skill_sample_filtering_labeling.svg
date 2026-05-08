@@ -1,0 +1,356 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1350" viewBox="0 0 1800 1350" role="img" aria-labelledby="diagram-title diagram-subtitle">
+  <title id="diagram-title">样本筛选与关注度标签构建流程图</title>
+  <desc id="diagram-subtitle">标签由评论数、点赞数、转发数的熵权综合热度得分生成</desc>
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="var(--grid)" opacity="0.45" />
+      <circle cx="16" cy="12" r="0.8" fill="var(--grid)" opacity="0.28" />
+      <circle cx="10" cy="22" r="0.9" fill="var(--grid)" opacity="0.22" />
+    </pattern>
+    <marker id="pipe-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <style>
+    :root {
+      --bg-paper: #FCFBF7;
+      --ink: #2D2926;
+      --muted: #7A6F66;
+      --grid: #E8E1D7;
+      --sand: #FFF0CF;
+      --mint: #DFF7E8;
+      --sky: #DCEBFF;
+      --coral: #FFE0D7;
+      --amber: #FFE8B5;
+      --graphite: #EAE6E1;
+      --flow-mint: #24B36B;
+      --flow-sky: #2F7CF6;
+      --flow-coral: #F36B3C;
+      --flow-amber: #D79210;
+      --font-hand: Virgil, "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+      --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+    }
+
+    .canvas-bg {
+      fill: var(--bg-paper);
+    }
+
+    .canvas-grain {
+      fill: url(#paper-dots);
+    }
+
+    .title {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .subtitle {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .group-frame {
+      fill: none;
+      stroke: var(--grid);
+      stroke-width: 2;
+      stroke-dasharray: 10 12;
+    }
+
+    .group-title {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .node-fill {
+      stroke: none;
+    }
+
+    .node-stroke {
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .node-stroke.ghost {
+      opacity: 0.38;
+    }
+
+    .node-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 18px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    .node-caption {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-anchor: middle;
+      text-transform: uppercase;
+    }
+
+    .pipe-flow {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      marker-end: url(#pipe-arrow);
+      animation: flow linear infinite;
+    }
+
+    .edge-label-bg {
+      fill: rgba(252, 251, 247, 0.96);
+      stroke: rgba(45, 41, 38, 0.12);
+      stroke-width: 1;
+    }
+
+    .edge-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    @keyframes flow {
+      from {
+        stroke-dashoffset: 0;
+      }
+      to {
+        stroke-dashoffset: -44;
+      }
+    }
+  </style>
+  <rect class="canvas-bg" x="0" y="0" width="1800" height="1350" />
+  <rect class="canvas-grain" x="0" y="0" width="1800" height="1350" />
+  <g class="header">
+<text class="title" x="72" y="82">样本筛选与关注度标签构建流程图</text>
+<text class="subtitle" x="72" y="112">标签由评论数、点赞数、转发数的熵权综合热度得分生成</text>
+</g>
+  <g class="edges">
+    <g class="edge edge-0">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 361 397 C 361 451, 361 387, 361 441" />
+<rect class="edge-label-bg" x="573" y="451" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="619" y="471.8">
+<tspan x="619" dy="0">清洗字段</tspan>
+</text>
+</g>
+<g class="edge edge-1">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 361 531 C 361 585, 361 521, 361 575" />
+<rect class="edge-label-bg" x="573" y="585" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="619" y="605.8">
+<tspan x="619" dy="0">整理数据</tspan>
+</text>
+</g>
+<g class="edge edge-2">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.2; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 211 620 C 157 620, 167 882, 221 882" />
+<rect class="edge-label-bg" x="26.67" y="736.2" width="129.77" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="91.56" y="757">
+<tspan x="91.56" dy="0">筛除低活跃用户</tspan>
+</text>
+</g>
+<g class="edge edge-3">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.2; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 361 843 C 361 789, 361 853, 361 799" />
+<rect class="edge-label-bg" x="315" y="975" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="361" y="995.8">
+<tspan x="361" dy="0">满足条件</tspan>
+</text>
+</g>
+<g class="edge edge-4">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 511 754 C 601.58 754, 617.2 895, 707.78 895" />
+<rect class="edge-label-bg" x="597.72" y="752.62" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="643.72" y="773.42">
+<tspan x="643.72" dy="0">形成样本</tspan>
+</text>
+</g>
+<g class="edge edge-5">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.46; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 872.78 850 C 872.78 718.5, 912.5 351, 1044 351" />
+<rect class="edge-label-bg" x="768.99" y="513.32" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="827.46" y="534.12">
+<tspan x="827.46" dy="0">提取互动指标</tspan>
+</text>
+</g>
+<g class="edge edge-6">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.46; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1364 351 C 1418 351, 1418 615, 1364 615" />
+<rect class="edge-label-bg" x="1418.5" y="465" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1464.5" y="485.8">
+<tspan x="1464.5" dy="0">统一量纲</tspan>
+</text>
+</g>
+<g class="edge edge-7">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.46; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1364 615 C 1418 615, 1418 881, 1364 881" />
+<rect class="edge-label-bg" x="1430.03" y="730" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1488.5" y="750.8">
+<tspan x="1488.5" dy="0">计算信息权重</tspan>
+</text>
+</g>
+<g class="edge edge-8">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.46; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1044 881 C 988.28 881, 988.28 483, 1044 483" />
+<rect class="edge-label-bg" x="878.46" y="714.11" width="129.77" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="943.34" y="734.91">
+<tspan x="943.34" dy="0">合成为热度得分</tspan>
+</text>
+</g>
+<g class="edge edge-9">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.46; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1044 483 C 990 483, 1010 748, 1064 748" />
+<rect class="edge-label-bg" x="877.68" y="603.82" width="104.12" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="929.74" y="624.62">
+<tspan x="929.74" dy="0">按阈值划分</tspan>
+</text>
+</g>
+<g class="edge edge-10">
+<path class="pipe-flow" style="stroke: var(--ink); stroke-width: 2.2; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1204 703 C 1204 575.11, 1015 1258.39, 1015 1130.5" />
+<rect class="edge-label-bg" x="1085.44" y="1194.51" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1131.44" y="1215.31">
+<tspan x="1131.44" dy="0">否</tspan>
+</text>
+</g>
+<g class="edge edge-11">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.2; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1344 748 C 1436.77 748, 1562.77 1086.61, 1470 1086.61" />
+<rect class="edge-label-bg" x="1486.81" y="878.38" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1532.81" y="899.18">
+<tspan x="1532.81" dy="0">是</tspan>
+</text>
+</g>
+  </g>
+  <g class="groups">
+    <g class="group" id="group-sample">
+<path class="group-frame" d="M 197 245 H 525 A 28 28 0 0 1 553 273 V 927 A 28 28 0 0 1 525 955 H 197 A 28 28 0 0 1 169 927 V 273 A 28 28 0 0 1 197 245 Z" />
+<text class="group-title" x="191" y="279">样本筛选</text>
+<g class="group-nodes">
+<g class="node" id="node-raw">
+<path class="node-fill" style="fill: var(--sky);" d="M 229.48 305.68 H 489.48 A 20 20 0 0 1 509.48 325.68 V 375.68 A 20 20 0 0 1 489.48 395.68 H 229.48 A 20 20 0 0 1 209.48 375.68 V 325.68 A 20 20 0 0 1 229.48 305.68 Z" />
+<path class="node-stroke" d="M 229.48 305.68 H 489.48 A 20 20 0 0 1 509.48 325.68 V 375.68 A 20 20 0 0 1 489.48 395.68 H 229.48 A 20 20 0 0 1 209.48 375.68 V 325.68 A 20 20 0 0 1 229.48 305.68 Z" />
+<path class="node-stroke ghost" d="M 229.49 305.69 H 489.49 A 20 20 0 0 1 509.49 325.69 V 375.69 A 20 20 0 0 1 489.49 395.69 H 229.49 A 20 20 0 0 1 209.49 375.69 V 325.69 A 20 20 0 0 1 229.49 305.69 Z" />
+<text class="node-label" style="font-size: 18px;" x="361" y="355.42">
+<tspan x="361" dy="0">原始 AI 话题微博数据</tspan>
+</text>
+</g>
+<g class="node" id="node-clean">
+<path class="node-fill" style="fill: var(--sky);" d="M 231.73 441.65 H 491.73 A 20 20 0 0 1 511.73 461.65 V 511.65 A 20 20 0 0 1 491.73 531.65 H 231.73 A 20 20 0 0 1 211.73 511.65 V 461.65 A 20 20 0 0 1 231.73 441.65 Z" />
+<path class="node-stroke" d="M 231.73 441.65 H 491.73 A 20 20 0 0 1 511.73 461.65 V 511.65 A 20 20 0 0 1 491.73 531.65 H 231.73 A 20 20 0 0 1 211.73 511.65 V 461.65 A 20 20 0 0 1 231.73 441.65 Z" />
+<path class="node-stroke ghost" d="M 231.75 441.66 H 491.75 A 20 20 0 0 1 511.75 461.66 V 511.66 A 20 20 0 0 1 491.75 531.66 H 231.75 A 20 20 0 0 1 211.75 511.66 V 461.66 A 20 20 0 0 1 231.75 441.66 Z" />
+<text class="node-label" style="font-size: 18px;" x="361" y="489.42">
+<tspan x="361" dy="0">数据清洗</tspan>
+</text>
+</g>
+<g class="node" id="node-fields">
+<path class="node-fill" style="fill: var(--sky);" d="M 230.04 574.17 H 490.04 A 20 20 0 0 1 510.04 594.17 V 644.17 A 20 20 0 0 1 490.04 664.17 H 230.04 A 20 20 0 0 1 210.04 644.17 V 594.17 A 20 20 0 0 1 230.04 574.17 Z" />
+<path class="node-stroke" d="M 230.04 574.17 H 490.04 A 20 20 0 0 1 510.04 594.17 V 644.17 A 20 20 0 0 1 490.04 664.17 H 230.04 A 20 20 0 0 1 210.04 644.17 V 594.17 A 20 20 0 0 1 230.04 574.17 Z" />
+<path class="node-stroke ghost" d="M 230.05 574.18 H 490.05 A 20 20 0 0 1 510.05 594.18 V 644.18 A 20 20 0 0 1 490.05 664.18 H 230.05 A 20 20 0 0 1 210.05 644.18 V 594.18 A 20 20 0 0 1 230.05 574.18 Z" />
+<text class="node-label" style="font-size: 18px;" x="361" y="611.16">
+<tspan x="361" dy="0">保留关键字段</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.24px;" x="361" y="649.7">正文、时间、互动、认证、发帖数</text>
+</g>
+<g class="node" id="node-active">
+<path class="node-fill" style="fill: var(--amber);" d="M 360.07 842.2 L 500.07 881.2 L 360.07 920.2 L 220.07 881.2 Z" />
+<path class="node-stroke" d="M 360.07 842.2 L 500.07 881.2 L 360.07 920.2 L 220.07 881.2 Z" />
+<path class="node-stroke ghost" d="M 360.09 842.21 L 500.09 881.21 L 360.09 920.21 L 220.09 881.21 Z" />
+<text class="node-label" style="font-size: 16px;" x="361" y="885.04">
+<tspan x="361" dy="0">用户发帖数 &gt; 50</tspan>
+</text>
+</g>
+<g class="node" id="node-verified">
+<path class="node-fill" style="fill: var(--mint);" d="M 230.05 708.18 H 490.05 A 20 20 0 0 1 510.05 728.18 V 778.18 A 20 20 0 0 1 490.05 798.18 H 230.05 A 20 20 0 0 1 210.05 778.18 V 728.18 A 20 20 0 0 1 230.05 708.18 Z" />
+<path class="node-stroke" d="M 230.05 708.18 H 490.05 A 20 20 0 0 1 510.05 728.18 V 778.18 A 20 20 0 0 1 490.05 798.18 H 230.05 A 20 20 0 0 1 210.05 778.18 V 728.18 A 20 20 0 0 1 230.05 708.18 Z" />
+<path class="node-stroke ghost" d="M 230.07 708.2 H 490.07 A 20 20 0 0 1 510.07 728.2 V 778.2 A 20 20 0 0 1 490.07 798.2 H 230.07 A 20 20 0 0 1 210.07 778.2 V 728.2 A 20 20 0 0 1 230.07 708.2 Z" />
+<text class="node-label" style="font-size: 18px;" x="361" y="757.42">
+<tspan x="361" dy="0">黄 V 个人认证筛选</tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="group" id="group-labeling">
+<path class="group-frame" d="M 1030 245 H 1378 A 28 28 0 0 1 1406 273 V 931 A 28 28 0 0 1 1378 959 H 1030 A 28 28 0 0 1 1002 931 V 273 A 28 28 0 0 1 1030 245 Z" />
+<text class="group-title" x="1024" y="279">标签生成</text>
+<g class="group-nodes">
+<g class="node" id="node-metrics">
+<path class="node-fill" style="fill: var(--sky);" d="M 1064.73 307.65 H 1344.73 A 20 20 0 0 1 1364.73 327.65 V 375.65 A 20 20 0 0 1 1344.73 395.65 H 1064.73 A 20 20 0 0 1 1044.73 375.65 V 327.65 A 20 20 0 0 1 1064.73 307.65 Z" />
+<path class="node-stroke" d="M 1064.73 307.65 H 1344.73 A 20 20 0 0 1 1364.73 327.65 V 375.65 A 20 20 0 0 1 1344.73 395.65 H 1064.73 A 20 20 0 0 1 1044.73 375.65 V 327.65 A 20 20 0 0 1 1064.73 307.65 Z" />
+<path class="node-stroke ghost" d="M 1064.75 307.67 H 1344.75 A 20 20 0 0 1 1364.75 327.67 V 375.67 A 20 20 0 0 1 1344.75 395.67 H 1064.75 A 20 20 0 0 1 1044.75 375.67 V 327.67 A 20 20 0 0 1 1064.75 307.67 Z" />
+<text class="node-label" style="font-size: 18px;" x="1204" y="342.16">
+<tspan x="1204" dy="0">三类互动指标</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.24px;" x="1204" y="380.7">评论数 / 点赞数 / 转发数</text>
+</g>
+<g class="node" id="node-normalize">
+<path class="node-fill" style="fill: var(--sky);" d="M 1065.28 572.13 H 1345.28 A 20 20 0 0 1 1365.28 592.13 V 640.13 A 20 20 0 0 1 1345.28 660.13 H 1065.28 A 20 20 0 0 1 1045.28 640.13 V 592.13 A 20 20 0 0 1 1065.28 572.13 Z" />
+<path class="node-stroke" d="M 1065.28 572.13 H 1345.28 A 20 20 0 0 1 1365.28 592.13 V 640.13 A 20 20 0 0 1 1345.28 660.13 H 1065.28 A 20 20 0 0 1 1045.28 640.13 V 592.13 A 20 20 0 0 1 1065.28 572.13 Z" />
+<path class="node-stroke ghost" d="M 1065.3 572.15 H 1345.3 A 20 20 0 0 1 1365.3 592.15 V 640.15 A 20 20 0 0 1 1345.3 660.15 H 1065.3 A 20 20 0 0 1 1045.3 640.15 V 592.15 A 20 20 0 0 1 1065.3 572.15 Z" />
+<text class="node-label" style="font-size: 18px;" x="1204" y="618.42">
+<tspan x="1204" dy="0">归一化或标准化处理</tspan>
+</text>
+</g>
+<g class="node" id="node-entropy">
+<path class="node-fill" style="fill: var(--mint);" d="M 1064.99 837.88 H 1344.99 A 20 20 0 0 1 1364.99 857.88 V 905.88 A 20 20 0 0 1 1344.99 925.88 H 1064.99 A 20 20 0 0 1 1044.99 905.88 V 857.88 A 20 20 0 0 1 1064.99 837.88 Z" />
+<path class="node-stroke" d="M 1064.99 837.88 H 1344.99 A 20 20 0 0 1 1364.99 857.88 V 905.88 A 20 20 0 0 1 1344.99 925.88 H 1064.99 A 20 20 0 0 1 1044.99 905.88 V 857.88 A 20 20 0 0 1 1064.99 837.88 Z" />
+<path class="node-stroke ghost" d="M 1065.01 837.89 H 1345.01 A 20 20 0 0 1 1365.01 857.89 V 905.89 A 20 20 0 0 1 1345.01 925.89 H 1065.01 A 20 20 0 0 1 1045.01 905.89 V 857.89 A 20 20 0 0 1 1065.01 837.89 Z" />
+<text class="node-label" style="font-size: 18px;" x="1204" y="884.42">
+<tspan x="1204" dy="0">熵权法计算权重</tspan>
+</text>
+</g>
+<g class="node" id="node-score">
+<path class="node-fill" style="fill: var(--mint);" d="M 1064.82 439.72 H 1344.82 A 20 20 0 0 1 1364.82 459.72 V 507.72 A 20 20 0 0 1 1344.82 527.72 H 1064.82 A 20 20 0 0 1 1044.82 507.72 V 459.72 A 20 20 0 0 1 1064.82 439.72 Z" />
+<path class="node-stroke" d="M 1064.82 439.72 H 1344.82 A 20 20 0 0 1 1364.82 459.72 V 507.72 A 20 20 0 0 1 1344.82 527.72 H 1064.82 A 20 20 0 0 1 1044.82 507.72 V 459.72 A 20 20 0 0 1 1064.82 439.72 Z" />
+<path class="node-stroke ghost" d="M 1064.83 439.74 H 1344.83 A 20 20 0 0 1 1364.83 459.74 V 507.74 A 20 20 0 0 1 1344.83 527.74 H 1064.83 A 20 20 0 0 1 1044.83 507.74 V 459.74 A 20 20 0 0 1 1064.83 439.74 Z" />
+<text class="node-label" style="font-size: 18px;" x="1204" y="486.42">
+<tspan x="1204" dy="0">熵权综合热度得分</tspan>
+</text>
+</g>
+<g class="node" id="node-threshold">
+<path class="node-fill" style="fill: var(--amber);" d="M 1205.19 704.06 L 1345.19 749.06 L 1205.19 794.06 L 1065.19 749.06 Z" />
+<path class="node-stroke" d="M 1205.19 704.06 L 1345.19 749.06 L 1205.19 794.06 L 1065.19 749.06 Z" />
+<path class="node-stroke ghost" d="M 1205.21 704.08 L 1345.21 749.08 L 1205.21 794.08 L 1065.21 749.08 Z" />
+<text class="node-label" style="font-size: 18px;" x="1204" y="739.16">
+<tspan x="1204" dy="0">是否位于前 50%</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.24px;" x="1204" y="777.7">中位数阈值</text>
+</g>
+</g>
+</g>
+  </g>
+  <g class="nodes">
+    <g class="node" id="node-sample_out">
+<path class="node-fill" style="fill: var(--graphite);" d="M 728.08 850.28 H 1018.08 A 20 20 0 0 1 1038.08 870.28 V 920.28 A 20 20 0 0 1 1018.08 940.28 H 728.08 A 20 20 0 0 1 708.08 920.28 V 870.28 A 20 20 0 0 1 728.08 850.28 Z" />
+<path class="node-stroke" d="M 728.08 850.28 H 1018.08 A 20 20 0 0 1 1038.08 870.28 V 920.28 A 20 20 0 0 1 1018.08 940.28 H 728.08 A 20 20 0 0 1 708.08 920.28 V 870.28 A 20 20 0 0 1 728.08 850.28 Z" />
+<path class="node-stroke ghost" d="M 728.11 850.3 H 1018.11 A 20 20 0 0 1 1038.11 870.3 V 920.3 A 20 20 0 0 1 1018.11 940.3 H 728.11 A 20 20 0 0 1 708.11 920.3 V 870.3 A 20 20 0 0 1 728.11 850.3 Z" />
+<text class="node-label" style="font-size: 18px;" x="872.78" y="886.16">
+<tspan x="872.78" dy="0">最终分析样本</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.24px;" x="872.78" y="924.7">19640 条帖子；183 个用户；2013-2025</text>
+</g>
+<g class="node" id="node-low">
+<path class="node-fill" style="fill: var(--graphite);" d="M 935.52 1055.21 H 1091.52 A 37 37 0 0 1 1128.52 1092.21 V 1092.21 A 37 37 0 0 1 1091.52 1129.21 H 935.52 A 37 37 0 0 1 898.52 1092.21 V 1092.21 A 37 37 0 0 1 935.52 1055.21 Z" />
+<path class="node-stroke" d="M 935.52 1055.21 H 1091.52 A 37 37 0 0 1 1128.52 1092.21 V 1092.21 A 37 37 0 0 1 1091.52 1129.21 H 935.52 A 37 37 0 0 1 898.52 1092.21 V 1092.21 A 37 37 0 0 1 935.52 1055.21 Z" />
+<path class="node-stroke ghost" d="M 935.53 1055.22 H 1091.53 A 37 37 0 0 1 1128.53 1092.22 V 1092.22 A 37 37 0 0 1 1091.53 1129.22 H 935.53 A 37 37 0 0 1 898.53 1092.22 V 1092.22 A 37 37 0 0 1 935.53 1055.22 Z" />
+<text class="node-label" style="font-size: 15px;" x="1015" y="1096.35">
+<tspan x="1015" dy="0">低关注标签</tspan>
+</text>
+</g>
+<g class="node" id="node-high">
+<path class="node-fill" style="fill: var(--sand);" d="M 1276.49 1049.17 H 1432.49 A 37 37 0 0 1 1469.49 1086.17 V 1086.17 A 37 37 0 0 1 1432.49 1123.17 H 1276.49 A 37 37 0 0 1 1239.49 1086.17 V 1086.17 A 37 37 0 0 1 1276.49 1049.17 Z" />
+<path class="node-stroke" d="M 1276.49 1049.17 H 1432.49 A 37 37 0 0 1 1469.49 1086.17 V 1086.17 A 37 37 0 0 1 1432.49 1123.17 H 1276.49 A 37 37 0 0 1 1239.49 1086.17 V 1086.17 A 37 37 0 0 1 1276.49 1049.17 Z" />
+<path class="node-stroke ghost" d="M 1276.51 1049.19 H 1432.51 A 37 37 0 0 1 1469.51 1086.19 V 1086.19 A 37 37 0 0 1 1432.51 1123.19 H 1276.51 A 37 37 0 0 1 1239.51 1086.19 V 1086.19 A 37 37 0 0 1 1276.51 1049.19 Z" />
+<text class="node-label" style="font-size: 15px;" x="1355" y="1089.46">
+<tspan x="1355" dy="0">高关注标签</tspan>
+</text>
+</g>
+  </g>
+</svg>

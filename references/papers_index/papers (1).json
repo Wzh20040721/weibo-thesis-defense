@@ -1,0 +1,1358 @@
+{
+  "papers": [
+    {
+      "title": "Sentiment and hashtag-aware attentive deep neural network for multimodal post popularity prediction",
+      "authors": [
+        {
+          "name": "Shubhi Bansal",
+          "id": "2056930723"
+        },
+        {
+          "name": "Mohit Kumar",
+          "id": "2264954176"
+        },
+        {
+          "name": "Chandravardhan Singh Raghaw",
+          "id": "2310260213"
+        },
+        {
+          "name": "Nagendra Kumar",
+          "id": "2158180651"
+        }
+      ],
+      "year": 2024,
+      "venue": "Neural computing & applications (Print)",
+      "score": 0.9739485472924512,
+      "abstract": "Social media users articulate their opinions on a broad spectrum of subjects and share their experiences through posts comprising multiple modes of expression, leading to a notable surge in such multimodal content on social media platforms. Nonetheless, accurately forecasting the popularity of these posts presents a considerable challenge. Prevailing methodologies primarily center on the content itself, thereby overlooking the wealth of information encapsulated within alternative modalities such as visual demographics, sentiments conveyed through hashtags and adequately modeling the intricate relationships among hashtags, texts, and accompanying images. This oversight limits the ability to capture emotional connection and audience relevance, significantly influencing post popularity. To address these limitations, we propose a seNtiment and hAshtag-aware attentive deep neuRal netwoRk for multimodAl posT pOpularity pRediction, herein referred to as NARRATOR that extracts visual demographics from faces appearing in images and discerns sentiment from hashtag usage, providing a more comprehensive understanding of the factors influencing post popularity Moreover, we introduce a hashtag-guided attention mechanism that leverages hashtags as navigational cues, guiding the models focus toward the most pertinent features of textual and visual modalities, thus aligning with target audience interests and broader social media context. Experimental results demonstrate that NARRATOR outperforms existing methods by a significant margin on two real-world datasets. Furthermore, ablation studies underscore the efficacy of integrating visual demographics, sentiment analysis of hashtags, and hashtag-guided attention mechanisms in enhancing the performance of post popularity prediction, thereby facilitating increased audience relevance, emotional engagement, and aesthetic appeal.",
+      "corpusId": 274627215,
+      "url": "https://api.semanticscholar.org/CorpusId:274627215"
+    },
+    {
+      "title": "Predicting Social Media Popularity With Large Language Models: Transforming Metadata Into Semantic-Enriched and Contextualized Text",
+      "authors": [
+        {
+          "name": "Tianjian Chen",
+          "id": "2328269760"
+        },
+        {
+          "name": "Jiang Huang",
+          "id": "2338654531"
+        },
+        {
+          "name": "Xuetong Wu",
+          "id": "2319683319"
+        },
+        {
+          "name": "Changcheng Shao",
+          "id": "2327442930"
+        }
+      ],
+      "year": 2024,
+      "venue": "IEEE Access",
+      "score": 0.9733977219596956,
+      "abstract": "Accurate prediction of social media content popularity remains a significant challenge due to the limitations of traditional machine learning and deep learning approaches. These methods often rely on manually engineered features that fail to capture the full complexity and nuances of social media data. A pervasive oversight is the neglect of the crucial relationship between field names (labels or identifiers) and their corresponding field values within social media data structures. Disregarding this relationship leads to issues such as loss of context, incomplete feature representation, difficulty in feature engineering, and lack of domain knowledge integration. To address these limitations, we propose a novel approach that transforms social media metadata into semantic-enriched and contextualized text representations tailored for the context of social media posts. This semantic enrichment process expands field names and values into coherent textual descriptions, effectively conveying implicit meanings and linking disparate metadata elements. We leverage these enriched semantic representations to adapt large pre-trained language models using Low-Rank Adaptation (LoRA). By integrating LoRA, the language models gain proficiency in interpreting and learning from the transformed semantic-rich social media text, facilitating a deeper understanding compared to conventional metadata-based approaches. Our principal innovation lies in substantially elevating the precision of social media popularity predictions by incorporating comprehensive semantic data descriptions into the modeling process. The LoRA-based approach enables efficient task-specific optimization while preserving the extensive knowledge base of the pre-trained models. Extensive experiments on the SMPD dataset demonstrate state-of-the-art performance, validating our method’s theoretical novelty and practical effectiveness.",
+      "corpusId": 273569481,
+      "url": "https://api.semanticscholar.org/CorpusId:273569481"
+    },
+    {
+      "title": "Transformer-based Prediction of Emotional Reactions to Online Social Network Posts",
+      "authors": [
+        {
+          "name": "Irene Benedetto",
+          "id": "2181131869"
+        },
+        {
+          "name": "Moreno La Quatra",
+          "id": "2220099062"
+        },
+        {
+          "name": "Luca Cagliero",
+          "id": "1692878"
+        },
+        {
+          "name": "Luca Vassio",
+          "id": "2822483"
+        },
+        {
+          "name": "Martino Trevisan",
+          "id": "153875144"
+        }
+      ],
+      "year": 2023,
+      "venue": "Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis",
+      "score": 0.9689296852092335,
+      "abstract": "Emotional reactions to Online Social Network posts have recently gained importance in the study of the online ecosystem. Prior to post publication, the number of received reactions can be predicted based on either the textual content of the post or the related metadata. However, existing approaches suffer from both the lack of semantic-aware language understanding models and the limited explainability of the prediction models. To overcome these issues, we present a new transformer-based method to predict the number of emotional reactions of different types to social posts. It leverages the attention mechanism to capture arbitrary semantic textual relations neglected by prior works. Furthermore, it also provides end-users with textual explanations of the predictions. The results achieved on a large collection of Facebook posts confirm the applicability of the presented methodology.",
+      "corpusId": 260063129,
+      "url": "https://api.semanticscholar.org/CorpusId:260063129"
+    },
+    {
+      "title": "Feature Construction for Posts and Users Combined with LightGBM for Social Media Popularity Prediction",
+      "authors": [
+        {
+          "name": "Ziliang He",
+          "id": "80340726"
+        },
+        {
+          "name": "Zijian He",
+          "id": "2207057103"
+        },
+        {
+          "name": "Jiahong Wu",
+          "id": "151485379"
+        },
+        {
+          "name": "Zhenguo Yang",
+          "id": "48598633"
+        }
+      ],
+      "year": 2019,
+      "venue": "ACM Multimedia",
+      "score": 0.963660626420613,
+      "abstract": "",
+      "corpusId": 204836968,
+      "url": "http://dl.acm.org/citation.cfm?id=3356054"
+    },
+    {
+      "title": "Judging a book by its cover: Predicting the marginal impact of title on Reddit post popularity",
+      "authors": [
+        {
+          "name": "Evan Weissburg",
+          "id": "79941093"
+        },
+        {
+          "name": "Arya Kumar",
+          "id": "116782295"
+        },
+        {
+          "name": "Paramveer S. Dhillon",
+          "id": "34249774"
+        }
+      ],
+      "year": 2021,
+      "venue": "International Conference on Web and Social Media",
+      "score": 0.9615331398183445,
+      "abstract": "Several factors influence the popularity of content on social media, including the what, when, and who of a post. Of these factors, the what and when of content are easiest to customize in order to maximize viewership and reach. Further, the title of a post (part of the what) is the easiest to tailor, compared to the post's body, which is often fixed. So, in this paper, we assess the impact of a post's title on its popularity while controlling for the time of posting (the when) by proposing an interpretable attention-based model. Our approach achieves state-of-the-art performance on predicting the popularity of posts on multiple online communities of various sizes, topics, and formats while still being parsimonious. Interpretation of our model's attention weights sheds light on the heterogeneous patterns in how the specific words in a post's title shape its popularity across different communities. Our results highlight the power of sentiment alignment, personal storytelling, and even personality politics in propelling content to virality.",
+      "corpusId": 245425160,
+      "url": "https://arxiv.org/pdf/2112.12191.pdf"
+    },
+    {
+      "title": "How to Generate Popular Post Headlines on Social Media?",
+      "authors": [
+        {
+          "name": "Zhouxiang Fang",
+          "id": "2358197388"
+        },
+        {
+          "name": "Min Yu",
+          "id": "2243098106"
+        },
+        {
+          "name": "Z. Fu",
+          "id": "2329139986"
+        },
+        {
+          "name": "Boning Zhang",
+          "id": "2243445801"
+        },
+        {
+          "name": "Xuanwen Huang",
+          "id": "1490490227"
+        },
+        {
+          "name": "Xiaoqi Tang",
+          "id": "2366435686"
+        },
+        {
+          "name": "Yang Yang",
+          "id": "2242793602"
+        }
+      ],
+      "year": 2023,
+      "venue": "AI Open",
+      "score": 0.9596929094079739,
+      "abstract": "Posts, as important containers of user-generated-content pieces on social media, are of tremendous social influence and commercial value. As an integral components of a post, the headline has a decisive contribution to the post's popularity. However, current mainstream method for headline generation is still manually writing, which is unstable and requires extensive human effort. This drives us to explore a novel research question: Can we automate the generation of popular headlines on social media? We collect more than 1 million posts of 42,447 celebrities from public data of Xiaohongshu, which is a well-known social media platform in China. We then conduct careful observations on the headlines of these posts. Observation results demonstrate that trends and personal styles are widespread in headlines on social medias and have significant contribution to posts's popularity. Motivated by these insights, we present MEBART, which combines Multiple preference-Extractors with Bidirectional and Auto-Regressive Transformers (BART), capturing trends and personal styles to generate popular headlines on social medias. We perform extensive experiments on real-world datasets and achieve state-of-the-art performance compared with several advanced baselines. In addition, ablation and case studies demonstrate that MEBART advances in capturing trends and personal styles.",
+      "corpusId": 262046377,
+      "url": "https://arxiv.org/pdf/2309.09949.pdf"
+    },
+    {
+      "title": "Forecasting the Buzz: Enriching Hashtag Popularity Prediction with LLM Reasoning",
+      "authors": [
+        {
+          "name": "Yifei Xu",
+          "id": "2297808682"
+        },
+        {
+          "name": "Jiaying Wu",
+          "id": "2326124755"
+        },
+        {
+          "name": "Herun Wan",
+          "id": "2114831715"
+        },
+        {
+          "name": "Yang Li",
+          "id": "2367447542"
+        },
+        {
+          "name": "Zhen Hou",
+          "id": "2384836257"
+        },
+        {
+          "name": "Min-Yen Kan",
+          "id": "2384771027"
+        }
+      ],
+      "year": 2025,
+      "venue": "International Conference on Information and Knowledge Management",
+      "score": 0.958571557835631,
+      "abstract": "Hashtag trends ignite campaigns, shift public opinion, and steer millions of dollars in advertising spend, yet forecasting which tag goes viral is elusive. Classical regressors digest surface features but ignore context, while large language models (LLMs) excel at contextual reasoning but misestimate numbers. We present BuzzProphet, a reasoning-augmented hashtag popularity prediction framework that (1) instructs an LLM to articulate a hashtag's topical virality, audience reach, and timing advantage; (2) utilizes these popularity-oriented rationales to enrich the input features; and (3) regresses on these inputs. To facilitate evaluation, we release HashView, a 7,532-hashtag benchmark curated from social media. Across diverse regressor-LLM combinations, BuzzProphet reduces RMSE by up to 2.8% and boosts correlation by 30% over baselines, while producing human-readable rationales. Results demonstrate that using LLMs as context reasoners rather than numeric predictors injects domain insight into tabular models, yielding an interpretable and deployable solution for social media trend forecasting.",
+      "corpusId": 281951454,
+      "url": "https://api.semanticscholar.org/CorpusId:281951454"
+    },
+    {
+      "title": "Shallow Reading with Deep Learning: Predicting Popularity of Online Content Using only Its Title",
+      "authors": [
+        {
+          "name": "Wojciech Stokowiec",
+          "id": "2355439143"
+        },
+        {
+          "name": "Tomasz Trzcinski",
+          "id": "144432036"
+        },
+        {
+          "name": "K. Wołk",
+          "id": "2233574"
+        },
+        {
+          "name": "K. Marasek",
+          "id": "1704672"
+        },
+        {
+          "name": "Przemyslaw Rokita",
+          "id": "2264069148"
+        }
+      ],
+      "year": 2017,
+      "venue": "International Syposium on Methodologies for Intelligent Systems",
+      "score": 0.9577117272563438,
+      "abstract": "With the ever decreasing attention span of contemporary Internet users, the title of online content (such as a news article or video) can be a major factor in determining its popularity. To take advantage of this phenomenon, we propose a new method based on a bidirectional Long Short-Term Memory (LSTM) neural network designed to predict the popularity of online content using only its title. We evaluate the proposed architecture on two distinct datasets of news articles and news videos distributed in social media that contain over 40,000 samples in total. On those datasets, our approach improves the performance over traditional shallow approaches by a margin of 15%. Additionally, we show that using pre-trained word vectors in the embedding layer improves the results of LSTM models, especially when the training set is small. To our knowledge, this is the first attempt of applying popularity prediction using only textual information from the title.",
+      "corpusId": 8099262,
+      "url": "https://arxiv.org/pdf/1707.06806.pdf"
+    },
+    {
+      "title": "Event-aware analysis of cross-city visitor flows using large language models and social media data",
+      "authors": [
+        {
+          "name": "Xiaohan Wang",
+          "id": "2268712917"
+        },
+        {
+          "name": "Zhan Zhao",
+          "id": "2258083397"
+        },
+        {
+          "name": "Ruiyu Wang",
+          "id": "2394925856"
+        },
+        {
+          "name": "Yang Xu",
+          "id": "2359474137"
+        }
+      ],
+      "year": 2025,
+      "venue": "arXiv.org",
+      "score": 0.9566366664624476,
+      "abstract": "Public events, such as music concerts and fireworks displays, can cause irregular surges in cross-city travel demand, leading to potential overcrowding, travel delays, and public safety concerns. To better anticipate and accommodate such demand surges, it is essential to estimate cross-city visitor flows with awareness of public events. Although prior studies typically focused on the effects of a single mega event or disruptions around a single venue, this study introduces a generalizable framework to analyze visitor flows under diverse and concurrent events. We propose to leverage large language models (LLMs) to extract event features from multi-source online information and massive user-generated content on social media platforms. Specifically, social media popularity metrics are designed to capture the effects of online promotion and word-of-mouth in attracting visitors. An event-aware machine learning model is then adopted to uncover the specific impacts of different event features and ultimately predict visitor flows for upcoming events. Using Hong Kong as a case study, the framework is applied to predict daily flows of mainland Chinese visitors arriving at the city, achieving a testing R-squared of over 85%. We further investigate the heterogeneous event impacts on visitor numbers across different event types and major travel modes. Both promotional popularity and word-of-mouth popularity are found to be associated with increased visitor flows, but the specific effects vary by the event type. This association is more pronounced among visitors arriving by metro and high-speed rail, while it has less effect on air travelers. The findings can facilitate coordinated measures across government agencies and guide specialized transport policies, such as shuttle transit services to event venues, and comprehensive on-site traffic management strategies.",
+      "corpusId": 278368101,
+      "url": "https://api.semanticscholar.org/CorpusId:278368101"
+    },
+    {
+      "title": "Comparative analysis on Facebook post interaction using DNN, ELM and LSTM",
+      "authors": [
+        {
+          "name": "S. Khan",
+          "id": "2111178309"
+        },
+        {
+          "name": "Hsien-Tsung Chang",
+          "id": "1793693"
+        }
+      ],
+      "year": 2019,
+      "venue": "PLoS ONE",
+      "score": 0.951400467299271,
+      "abstract": "This study presents a novel research approach to predict user interaction for social media post using machine learning algorithms. The posts are converted to vector form using word2vec and doc2vec model. These two methods are used to analyse the best approach for generating word embeddings. The generated word embeddings of post combined with other attributes like post published time, type of post and total interactions are used to train machine learning algorithms. Deep neural network (DNN), Extreme Learning Machine (ELM) and Long Short-Term Memory (LSTM) are used to compare the prediction of total interaction for a particular post. For word2vec, the word vectors are created using both continuous bag-of-words (CBOW) and skip-gram models. Also the pre-trained word vectors provided by google is used for the analysis. For doc2vec, the word embeddings are created using both the Distributed Memory model of Paragraph Vectors (PV-DM) and Distributed Bag of Words model of Paragraph Vectors (PV-DBOW). A word embedding is also created using PV-DBOW combined with skip-gram.",
+      "corpusId": 207944274,
+      "url": "https://api.semanticscholar.org/CorpusId:207944274"
+    },
+    {
+      "title": "SENTI2POP: Sentiment-Aware Topic Popularity Prediction on Social Media",
+      "authors": [
+        {
+          "name": "Jinning Li",
+          "id": "2109377974"
+        },
+        {
+          "name": "Y. Gao",
+          "id": "150347835"
+        },
+        {
+          "name": "Xiaofeng Gao",
+          "id": "11732258"
+        },
+        {
+          "name": "Yan Shi",
+          "id": "2119036857"
+        },
+        {
+          "name": "Guihai Chen",
+          "id": "2116378888"
+        }
+      ],
+      "year": 2019,
+      "venue": "Industrial Conference on Data Mining",
+      "score": 0.944459623519448,
+      "abstract": "",
+      "corpusId": 210992060,
+      "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8970741"
+    },
+    {
+      "title": "Feedback Matters! Predicting the Appreciation of Online Articles A Data-Driven Approach",
+      "authors": [
+        {
+          "name": "Catherine Sotirakou",
+          "id": "3409728"
+        },
+        {
+          "name": "Panagiotis Germanakos",
+          "id": "1732759"
+        },
+        {
+          "name": "Andreas Holzinger",
+          "id": "1749801"
+        },
+        {
+          "name": "C. Mourlas",
+          "id": "1692048"
+        }
+      ],
+      "year": 2018,
+      "venue": "International Cross-Domain Conference on Machine Learning and Knowledge Extraction",
+      "score": 0.9380479391793441,
+      "abstract": "The current era of advanced computational mobile systems, continuous connectivity and multi-variate data has led to the deployment of rich information settings that generate constant and close to real-time feedback. Journalists and authors of articles in the area of Data Journalism have only recently acknowledged the influence that the audience reactions and opinions can bring to effective writing, so to be widely appreciated. Such feedback may be obtained using specific metrics that describe the user behavior during the interaction process like shares, comments, likes, claps, recommendations, or even with the use of specialized mechanisms like mood meters that display certain emotions of readers they experience while reading a story. However, which characteristics can reveal an article’s character or type in relation to the collected data and the audience reflection to the benefit of the author? In this paper, we investigate the relationships between the characteristics of an article like structure, style of speech, sentiment, author’s popularity, and its success (number of claps) by employing natural language processing techniques. We highlight the emotions and polarity communicated by an article liable to increase the prediction regarding its acceptability by the audience.",
+      "corpusId": 52078965,
+      "url": "https://api.semanticscholar.org/CorpusId:52078965"
+    },
+    {
+      "title": "Popularity Prediction of Instagram Posts",
+      "authors": [
+        {
+          "name": "S. Carta",
+          "id": "33773039"
+        },
+        {
+          "name": "Alessandro Sebastian Podda",
+          "id": "2308276"
+        },
+        {
+          "name": "D. Recupero",
+          "id": "3349721"
+        },
+        {
+          "name": "Roberto Saia",
+          "id": "2232924"
+        },
+        {
+          "name": "Giovanni Usai",
+          "id": "1965885534"
+        }
+      ],
+      "year": 2020,
+      "venue": "Inf.",
+      "score": 0.6324803019042188,
+      "abstract": "Predicting the popularity of posts on social networks has taken on significant importance in recent years, and several social media management tools now offer solutions to improve and optimize the quality of published content and to enhance the attractiveness of companies and organizations. Scientific research has recently moved in this direction, with the aim of exploiting advanced techniques such as machine learning, deep learning, natural language processing, etc., to support such tools. In light of the above, in this work we aim to address the challenge of predicting the popularity of a future post on Instagram, by defining the problem as a classification task and by proposing an original approach based on Gradient Boosting and feature engineering, which led us to promising experimental results. The proposed approach exploits big data technologies for scalability and efficiency, and it is general enough to be applied to other social media as well.",
+      "corpusId": 221910946,
+      "url": "https://api.semanticscholar.org/CorpusId:221910946"
+    },
+    {
+      "title": "The Pulse of News in Social Media: Forecasting Popularity",
+      "authors": [
+        {
+          "name": "Roja Bandari",
+          "id": "1795611"
+        },
+        {
+          "name": "S. Asur",
+          "id": "1806968"
+        },
+        {
+          "name": "B. Huberman",
+          "id": "1794321"
+        }
+      ],
+      "year": 2012,
+      "venue": "International Conference on Web and Social Media",
+      "score": 0.6314716708894185,
+      "abstract": "\n \n News articles are extremely time sensitive by nature. There is also intense competition among news items to propagate as widely as possible. Hence, the task of predicting the popularity of news items on the social web is both interesting and challenging. Prior research has dealt with predicting eventual online popularity based on early popularity. It is most desirable, however, to predict the popularity of items prior to their release, fostering the possibility of appropriate decision making to modify an article and the manner of its publication. In this paper, we construct a multi-dimensional feature space derived from properties of an article and evaluate the efficacy of these features to serve as predictors of online popularity. We examine both regression and classification algorithms and demonstrate that despite randomness in human behavior, it is possible to predict ranges of popularity on twitter with an overall 84% accuracy. Our study also serves to illustrate the differences between traditionally prominent sources and those immensely popular on the social web.\n \n",
+      "corpusId": 1476450,
+      "url": "https://arxiv.org/pdf/1202.0332.pdf"
+    },
+    {
+      "title": "NLPOP: a Dataset for Popularity Prediction of Promoted NLP Research on Twitter",
+      "authors": [
+        {
+          "name": "Leo Obadic",
+          "id": "2165227428"
+        },
+        {
+          "name": "Martin Tutek",
+          "id": "3466460"
+        },
+        {
+          "name": "J. Šnajder",
+          "id": "143809437"
+        }
+      ],
+      "year": 2022,
+      "venue": "Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis",
+      "score": 0.6278434197090949,
+      "abstract": "Twitter has slowly but surely established itself as a forum for disseminating, analysing and promoting NLP research. The trend of researchers promoting work not yet peer-reviewed (preprints) by posting concise summaries presented itself as an opportunity to collect and combine multiple modalities of data. In scope of this paper, we (1) construct a dataset of Twitter threads in which researchers promote NLP preprints and (2) evaluate whether it is possible to predict the popularity of a thread based on the content of the Twitter thread, paper content and user metadata. We experimentally show that it is possible to predict popularity of threads promoting research based on their content, and that predictive performance depends on modelling textual input, indicating that the dataset could present value for related areas of NLP research such as citation recommendation and abstractive summarization.",
+      "corpusId": 248780198,
+      "url": "https://api.semanticscholar.org/CorpusId:248780198"
+    },
+    {
+      "title": "Predicting Popularity of Video Streaming Services with Representation Learning: A Survey and a Real-World Case Study",
+      "authors": [
+        {
+          "name": "Sidney Loyola de Sá",
+          "id": "2138309334"
+        },
+        {
+          "name": "A. A. D. A. Rocha",
+          "id": "47430815"
+        },
+        {
+          "name": "Aline Paes",
+          "id": "144707454"
+        }
+      ],
+      "year": 2021,
+      "venue": "Italian National Conference on Sensors",
+      "score": 0.6276554637281399,
+      "abstract": "The Internet’s popularization has increased the amount of content produced and consumed on the web. To take advantage of this new market, major content producers such as Netflix and Amazon Prime have emerged, focusing on video streaming services. However, despite the large number and diversity of videos made available by these content providers, few of them attract the attention of most users. For example, in the data explored in this article, only 6% of the most popular videos account for 85% of total views. Finding out in advance which videos will be popular is not trivial, especially given many influencing variables. Nevertheless, a tool with this ability would be of great value to help dimension network infrastructure and properly recommend new content to users. In this way, this manuscript examines the machine learning-based approaches that have been proposed to solve the prediction of web content popularity. To this end, we first survey the literature and elaborate a taxonomy that classifies models according to predictive features and describes state-of-the-art features and techniques used to solve this task. While analyzing previous works, we saw an opportunity to use textual features for video prediction. Thus, additionally, we propose a case study that combines features acquired through attribute engineering and word embedding to predict the popularity of a video. The first approach is based on predictive attributes defined by resource engineering. The second takes advantage of word embeddings from video descriptions and titles. We experimented with the proposed techniques in a set of videos from GloboPlay, the largest provider of video streaming services in Latin America. A combination of engineering features and embeddings using the Random Forest algorithm achieved the best result, with an accuracy of 87%.",
+      "corpusId": 243778958,
+      "url": "https://api.semanticscholar.org/CorpusId:243778958"
+    },
+    {
+      "title": "RT to Win! Predicting Message Propagation in Twitter",
+      "authors": [
+        {
+          "name": "S. Petrovic",
+          "id": "39243740"
+        },
+        {
+          "name": "M. Osborne",
+          "id": "2057788"
+        },
+        {
+          "name": "V. Lavrenko",
+          "id": "1757708"
+        }
+      ],
+      "year": 2011,
+      "venue": "International Conference on Web and Social Media",
+      "score": 0.6251188605413313,
+      "abstract": "",
+      "corpusId": 6194301,
+      "url": "https://doi.org/10.1609/icwsm.v5i1.14149"
+    },
+    {
+      "title": "Sentiment analysis of twitter audiences: Measuring the positive or negative influence of popular twitterers",
+      "authors": [
+        {
+          "name": "Younggue Bae",
+          "id": "2937251"
+        },
+        {
+          "name": "Hongchul Lee",
+          "id": "8385753"
+        }
+      ],
+      "year": 2012,
+      "venue": "J. Assoc. Inf. Sci. Technol.",
+      "score": 0.6249537220588329,
+      "abstract": "",
+      "corpusId": 27246910,
+      "url": "https://doi.org/10.1002/asi.22768"
+    },
+    {
+      "title": "Social media metrics and sentiment analysis to evaluate the effectiveness of social media posts",
+      "authors": [
+        {
+          "name": "Flora Poecze",
+          "id": "51986224"
+        },
+        {
+          "name": "Claus Ebster",
+          "id": "5018667"
+        },
+        {
+          "name": "C. Strauss",
+          "id": "49827934"
+        }
+      ],
+      "year": 2018,
+      "venue": "ANT/SEIT",
+      "score": 0.621355581856508,
+      "abstract": "Abstract The present paper presents the results of an analysis of indicators underlying successful self-marketing techniques on social media. The participants included YouTube gamers. We focus on the content of their communication on Facebook to identify significant differences in terms of their user-generated Facebook metrics and commentary sentiments. Methodologically, ANOVA and sentiment analysis were applied. ANOVA of the classified post categories revealed that re-posted YouTube videos gained significantly fewer likes, comments, and shares from the audience. On the other hand, photos tended to show significantly more follower-generated actions compared to other post types in the sample. Sentiment analysis revealed underlying follower negativity when user-generated activity tended to be relatively low, offering valuable complementary results to the mere analysis of other post indicators, such as the number of likes, comments, and shares. The results indicated the necessity to utilize natural language processing techniques to optimize brand communication on social media and highlighted the importance of considering the opinion of the masses for better understanding of consumer feedback.",
+      "corpusId": 53875525,
+      "url": "https://doi.org/10.1016/J.PROCS.2018.04.117"
+    },
+    {
+      "title": "Aggregating Twitter Text through Generalized Linear Regression Models for Tweet Popularity Prediction and Automatic Topic Classification",
+      "authors": [
+        {
+          "name": "C. Mo",
+          "id": "46661882"
+        },
+        {
+          "name": "Jingjing Yin",
+          "id": "48330414"
+        },
+        {
+          "name": "I. C. Fung",
+          "id": "1841704"
+        },
+        {
+          "name": "Z. Tse",
+          "id": "35087379"
+        }
+      ],
+      "year": 2021,
+      "venue": "European Journal of Investigation in Health, Psychology and Education",
+      "score": 0.6180385668909453,
+      "abstract": "Social media platforms have become accessible resources for health data analysis. However, the advanced computational techniques involved in big data text mining and analysis are challenging for public health data analysts to apply. This study proposes and explores the feasibility of a novel yet straightforward method by regressing the outcome of interest on the aggregated influence scores for association and/or classification analyses based on generalized linear models. The method reduces the document term matrix by transforming text data into a continuous summary score, thereby reducing the data dimension substantially and easing the data sparsity issue of the term matrix. To illustrate the proposed method in detailed steps, we used three Twitter datasets on various topics: autism spectrum disorder, influenza, and violence against women. We found that our results were generally consistent with the critical factors associated with the specific public health topic in the existing literature. The proposed method could also classify tweets into different topic groups appropriately with consistent performance compared with existing text mining methods for automatic classification based on tweet contents.",
+      "corpusId": 244822648,
+      "url": "https://api.semanticscholar.org/CorpusId:244822648"
+    },
+    {
+      "title": "A Multimodal Approach to Predict Social Media Popularity",
+      "authors": [
+        {
+          "name": "Mayank Meghawat",
+          "id": "51022097"
+        },
+        {
+          "name": "S. Yadav",
+          "id": "32198234"
+        },
+        {
+          "name": "Debanjan Mahata",
+          "id": "2712224"
+        },
+        {
+          "name": "Yifang Yin",
+          "id": "144221742"
+        },
+        {
+          "name": "R. Shah",
+          "id": "1753278"
+        },
+        {
+          "name": "Roger Zimmermann",
+          "id": "144809527"
+        }
+      ],
+      "year": 2018,
+      "venue": "Conference on Multimedia Information Processing and Retrieval",
+      "score": 0.6172627594148931,
+      "abstract": "Multiple modalities represent different aspects by which information is conveyed by a data source. Modern day social media platforms are one of the primary sources of multimodal data, where users use different modes of expression by posting textual as well as multimedia content such as images and videos for sharing information. Multimodal information embedded in such posts could be useful in predicting their popularity. To the best of our knowledge, no such multimodal dataset exists for the prediction of social media photos. In this work, we propose a multimodal dataset consisiting of content, context, and social information for popularity prediction. Speci?cally, we augment the SMPT1 dataset for social media prediction in ACM Multimedia grand challenge 2017 with image content, titles, descriptions, and tags. Next, in this paper, we propose a multimodal approach which exploits visual features (i.e., content information), textual features (i.e., contextual information), and social features (e.g., average views and group counts) to predict popularity of social media photos in terms of view counts. Experimental results con?rm that despite our multimodal approach uses the half of the training dataset from SMP-T1, it achieves comparable performance with that of state-of-the-art.",
+      "corpusId": 49535445,
+      "url": "https://api.semanticscholar.org/CorpusId:49535445"
+    },
+    {
+      "title": "From Twitter to Aso-Rock: A sentiment analysis framework for understanding Nigeria 2023 presidential election",
+      "authors": [
+        {
+          "name": "O. Olabanjo",
+          "id": "2088728712"
+        },
+        {
+          "name": "A. Wusu",
+          "id": "103049822"
+        },
+        {
+          "name": "Oseni Taiwo Afisi",
+          "id": "52120693"
+        },
+        {
+          "name": "Mauton Asokere",
+          "id": "2217121677"
+        },
+        {
+          "name": "Rebecca Padonu",
+          "id": "2217126505"
+        },
+        {
+          "name": "O. Olabanjo",
+          "id": "2218492592"
+        },
+        {
+          "name": "O. Ojo",
+          "id": "46825218"
+        },
+        {
+          "name": "O. Folorunso",
+          "id": "144455470"
+        },
+        {
+          "name": "B. Aribisala",
+          "id": "2205947248"
+        },
+        {
+          "name": "Manuel Mazzara",
+          "id": "2166929604"
+        }
+      ],
+      "year": 2023,
+      "venue": "Heliyon",
+      "score": 0.6168724955650882,
+      "abstract": "Introduction Social media platforms such as Facebook, LinkedIn, Twitter, among others have been used as tools for staging protests, opinion polls, campaign strategy, medium of agitation and a place of interest expression especially during elections. Aim In this work, a Natural Language Processing framework is designed to understand Nigeria 2023 presidential election based on public opinion using Twitter dataset. Methods Two million tweets with 18 features were collected from Twitter containing public and personal tweets of the three top contestants – Atiku Abubakar, Peter Obi and Bola Tinubu – in the forthcoming 2023 Presidential election. Sentiment analysis was performed on the preprocessed dataset using three machine learning models namely: Long Short-Term Memory (LSTM) Recurrent Neural Network, Bidirectional Encoder Representations from Transformers (BERT) and Linear Support Vector Classifier (LSVC) models. This study spanned ten weeks starting from the candidates’ declaration of intent to run for Presidency. Results The sentiment models gave an accuracy, precision, recall, AUC and f-measure of 88%, 82.7%, 87.2%, 87.6% and 82.9% respectively for LSTM; 94%, 88.5%, 92.5%, 94.7% and 91.7% respectively for BERT and 73%, 81.4%, 76.4%, 81.2% and 79.2% respectively for LSVC. Result also showed that Peter Obi has the highest total impressions the highest positive sentiments, Tinubu has the highest network of active friends while Atiku has the highest number of followers. Conclusion Sentiment analysis and other Natural Language Understanding tasks can aid in the understanding of the social media space in terms of public opinion mining. We conclude that opinion mining from Twitter can form a general basis for generating insights for election as well as modeling election outcomes.",
+      "corpusId": 258666107,
+      "url": "https://api.semanticscholar.org/CorpusId:258666107"
+    },
+    {
+      "title": "Predicting the Popularity of Reddit Posts with AI",
+      "authors": [
+        {
+          "name": "JunOh Kim",
+          "id": "2109160229"
+        }
+      ],
+      "year": 2021,
+      "venue": "arXiv.org",
+      "score": 0.6165251741140709,
+      "abstract": "Social media creates crucial mass changes, as popular posts and opinions cast a significant influence on users' decisions and thought processes. For example, the recent Reddit uprising inspired by r/wallstreetbets which had remarkable economic impact was started with a series of posts on the thread. The prediction of posts that may have a notable impact will allow for the preparation of possible following trends. This study aims to develop a machine learning model capable of accurately predicting the popularity of a Reddit post. Specifically, the model is predicting the number of upvotes a post will receive based on its textual content. I experimented with three different models: a baseline linear regression model, a random forest regression model, and a neural network. I collected Reddit post data from an online data set and analyzed the model's performance when trained on a single subreddit and a collection of subreddits. The results showed that the neural network model performed the best when the loss of the models were compared. With the use of a machine learning model to predict social trends through the reaction users have to post, a better picture of the near future can be envisioned.",
+      "corpusId": 235422421,
+      "url": "https://api.semanticscholar.org/CorpusId:235422421"
+    },
+    {
+      "title": "Celebrity profiling through linguistic analysis of digital social networks",
+      "authors": [
+        {
+          "name": "L. G. Moreno-Sandoval",
+          "id": "1411094555"
+        },
+        {
+          "name": "Alexandra Pomares-Quimbaya",
+          "id": "2354856613"
+        },
+        {
+          "name": "J. A. Alvarado-Valencia",
+          "id": "1402953187"
+        }
+      ],
+      "year": 2021,
+      "venue": "Computational Social Networks",
+      "score": 0.6144370332640708,
+      "abstract": "Digital social networks have become an essential source of information because celebrities use them to share their opinions, ideas, thoughts, and feelings. This makes digital social networks one of the preferred means for celebrities to promote themselves and attract new followers. This paper proposes a model of feature selection for the classification of celebrities profiles based on their use of a digital social network Twitter. The model includes the analysis of lexical, syntactic, symbolic, participation, and complementary information features of the posts of celebrities to estimate, based on these, their demographic and influence characteristics. The classification with these new features has an F1-score of 0.65 in Fame, 0.88 in Gender, 0.37 in Birth year, and 0.57 in Occupation. With these new features, the average accuracy improve up to 0.14 more. As a result, extracted features from linguistic cues improved the performance of predictive models of Fame and Gender and facilitate explanations of the model results. Particularly, the use of the third person singular was highly predictive in the model of Fame.",
+      "corpusId": 237333149,
+      "url": "https://api.semanticscholar.org/CorpusId:237333149"
+    },
+    {
+      "title": "Predicting the Brand Popularity from the Brand Metadata",
+      "authors": [
+        {
+          "name": "Konakanti Bhargavi",
+          "id": "11110502"
+        },
+        {
+          "name": "B. Sathishbabu",
+          "id": "82011005"
+        },
+        {
+          "name": "S. S. Iyengar",
+          "id": "144356993"
+        }
+      ],
+      "year": 2018,
+      "venue": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "score": 0.6109053973006978,
+      "abstract": "Social networks have become one of the primary sources of big data, where a variety of posts related to brands are liked, shared, and commented, which are collectively called as brand metadata. Due to the increased boom in E/M-commerce, buyers often refer the brand metadata as a valuable source of information to make their purchasing decision. From the literature study, we found that there are not many works on predicting the popularity of the brand based on the combination of brand metadata and comment’s thoughtfulness analysis. This paper proposes a novel framework to classify the comment’s as thoughtful favored or disfavored comment’s, and later combines them with the brand metadata to forecast the popularity of the brand in near future. The performance of the proposed framework is compared with some of the recent works w.r.t. thoughtful comment’s identification accuracy, execution time, prediction accuracy and prediction time, the results obtained are found to be very encouraging.",
+      "corpusId": 86534994,
+      "url": "https://api.semanticscholar.org/CorpusId:86534994"
+    },
+    {
+      "title": "Understanding Multimodal Popularity Prediction of Social Media Videos With Self-Attention",
+      "authors": [
+        {
+          "name": "Adam Bielski",
+          "id": "48657002"
+        },
+        {
+          "name": "Tomasz Trzcinski",
+          "id": "2265880564"
+        }
+      ],
+      "year": 2018,
+      "venue": "IEEE Access",
+      "score": 0.6098507705126756,
+      "abstract": "Predicting popularity of social media videos before they are published is a challenging task, mainly due to the complexity of content distribution network as well as the number of factors that play a part in this process. As solving this task provides tremendous help for media content creators, many successful methods were proposed to solve this problem with machine learning. In this work, we change the viewpoint and postulate that it is not only the predicted popularity that matters but also, maybe even more importantly, understanding of how individual parts influence the final popularity score. To that end, we propose to combine the Grad-CAM visualization method that allows to visualize spatial relevance to popularity with a soft self-attention mechanism to weight the relative importance of frames in time domain. Our preliminary results show that this approach allows for more intuitive interpretation of the content impact on video popularity while achieving competitive results in terms of prediction accuracy.",
+      "corpusId": 56597896,
+      "url": "https://api.semanticscholar.org/CorpusId:56597896"
+    },
+    {
+      "title": "User-Aware Folk Popularity Rank: User-Popularity-Based Tag Recommendation That Can Enhance Social Popularity",
+      "authors": [
+        {
+          "name": "Xueting Wang",
+          "id": "1524733293"
+        },
+        {
+          "name": "Yiwei Zhang",
+          "id": "1591133899"
+        },
+        {
+          "name": "T. Yamasaki",
+          "id": "145572097"
+        }
+      ],
+      "year": 2019,
+      "venue": "ACM Multimedia",
+      "score": 0.6007130140399543,
+      "abstract": "In this paper we propose a method that can enhance the social popularity of a post (i.e., the number of views or likes) by recommending appropriate hash tags considering both content popularity and user popularity. A previous approach called FolkPopularityRank (FP-Rank) considered only the relationship among images, tags, and their popularity. However, the popularity of an image/video is strongly affected by who uploaded it. Therefore, we develop an algorithm that can incorporate user popularity and users' tag usage tendency into the FP-Rank algorithm. The experimental results using 60,000 training images with their accompanying tags and 1,000 test data, which were actually uploaded to a real social network service (SNS), show that, in ten days, our proposed algorithm can achieve 1.2 times more views than the FP-Rank algorithm. This technology would be critical to individual users and companies/brands who want to promote themselves in SNSs.",
+      "corpusId": 204800916,
+      "url": "https://api.semanticscholar.org/CorpusId:204800916"
+    },
+    {
+      "title": "A comprehensive analysis of tweet content and its impact on popularity",
+      "authors": [
+        {
+          "name": "Mohammad Mahdavi",
+          "id": "2075280811"
+        },
+        {
+          "name": "M. Asadpour",
+          "id": "1771574"
+        },
+        {
+          "name": "S. Ghavami",
+          "id": "49979789"
+        }
+      ],
+      "year": 2016,
+      "venue": "International Symposium on Telecommunications",
+      "score": 0.5911663189528092,
+      "abstract": "",
+      "corpusId": 34396466,
+      "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7881883"
+    },
+    {
+      "title": "Applying explainable artificial intelligence methods to models for diagnosing personal traits and cognitive abilities by social network data",
+      "authors": [
+        {
+          "name": "Anastasia S. Panfilova",
+          "id": "2289928631"
+        },
+        {
+          "name": "D. Y. Turdakov",
+          "id": "2143086925"
+        }
+      ],
+      "year": 2024,
+      "venue": "Scientific Reports",
+      "score": 0.49238657471798714,
+      "abstract": "This study utilizes advanced artificial intelligence techniques to analyze the social media behavior of 1358 users on VK, the largest Russian online social networking service. The analysis comprises 753,252 posts and reposts, combined with Big Five personality traits test results, as well as assessments of verbal and fluid intelligence. The objective of this research is to understand the manifestation of psychological attributes in social media users' behavior and determine their implications on user-interaction models. We employ the integrated gradients method to identify the most influential feature groups. The partial dependence plot technique aids in understanding how these features function across varying severity degrees of the predicted trait. To evaluate feature stability within the models, we cluster calculated Shapley values. Our findings suggest that the emotional tone (joy, surprise, anger, fear) of posts significantly influences the prediction of three personality traits: Extraversion, Agreeableness, and Openness to Experience. Additionally, user social engagement metrics (such as friend count, subscribers, likes, views, and comments) correlate directly with the predicted level of Logical thinking. We also observe a trend towards provocative and socially reprehensible content among users with high Neuroticism levels. The theme of religion demonstrates a multidirectional relationship with Consciousness and Agreeableness. Further findings, including an analysis of post frequency and key text characteristics, are also discussed, contributing to our understanding of the complex interplay between social media behavior and psychological traits. The study proposes a transition from the analysis of correlations between psychological (cognitive) traits to the analysis of indicators of behavior in a social network that are significant for diagnostic models of the corresponding traits.",
+      "corpusId": 268239059,
+      "url": "https://api.semanticscholar.org/CorpusId:268239059"
+    },
+    {
+      "title": "Enhancing social media post popularity prediction with visual content",
+      "authors": [
+        {
+          "name": "Dahyun Jeong",
+          "id": "2300147204"
+        },
+        {
+          "name": "Hyelim Son",
+          "id": "2237259462"
+        },
+        {
+          "name": "Yunjin Choi",
+          "id": "2300138200"
+        },
+        {
+          "name": "Keunwoo Kim",
+          "id": "2110340204"
+        }
+      ],
+      "year": 2024,
+      "venue": "Journal of the Korean Statistical Society",
+      "score": 0.48756161156733147,
+      "abstract": "Our study presents a framework for predicting image-based social media content popularity that focuses on addressing complex image information and a hierarchical data structure. We utilize the Google Cloud Vision API to effectively extract key image and color information from users’ postings, achieving 6.8% higher accuracy compared to using non-image covariates alone. For prediction, we explore a wide range of prediction models, including Linear Mixed Model, Support Vector Regression, Multi-layer Perceptron, Random Forest, and XGBoost, with linear regression as the benchmark. Our comparative study demonstrates that models that are capable of capturing the underlying nonlinear interactions between covariates outperform other methods.",
+      "corpusId": 269604791,
+      "url": "https://api.semanticscholar.org/CorpusId:269604791"
+    },
+    {
+      "title": "Predicting popular messages in Twitter",
+      "authors": [
+        {
+          "name": "Liangjie Hong",
+          "id": "33888728"
+        },
+        {
+          "name": "Ovidiu Dan",
+          "id": "2738755"
+        },
+        {
+          "name": "Brian D. Davison",
+          "id": "1800527"
+        }
+      ],
+      "year": 2011,
+      "venue": "The Web Conference",
+      "score": 0.48732154463118915,
+      "abstract": "",
+      "corpusId": 1024550,
+      "url": "http://dl.acm.org/citation.cfm?id=1963222"
+    },
+    {
+      "title": "Contrastive Learning for Implicit Social Factors in Social Media Popularity Prediction",
+      "authors": [
+        {
+          "name": "Zhizhen Zhang",
+          "id": "2194219489"
+        },
+        {
+          "name": "Ruihong Qiu",
+          "id": "2311887248"
+        },
+        {
+          "name": "Xiao-Zhu Xie",
+          "id": "2216689797"
+        }
+      ],
+      "year": 2024,
+      "venue": "arXiv.org",
+      "score": 0.48538984377018785,
+      "abstract": "On social media sharing platforms, some posts are inherently destined for popularity. Therefore, understanding the reasons behind this phenomenon and predicting popularity before post publication holds significant practical value. The previous work predominantly focuses on enhancing post content extraction for better prediction results. However, certain factors introduced by social platforms also impact post popularity, which has not been extensively studied. For instance, users are more likely to engage with posts from individuals they follow, potentially influencing the popularity of these posts. We term these factors, unrelated to the explicit attractiveness of content, as implicit social factors. Through the analysis of users' post browsing behavior (also validated in public datasets), we propose three implicit social factors related to popularity, including content relevance, user influence similarity, and user identity. To model the proposed social factors, we introduce three supervised contrastive learning tasks. For different task objectives and data types, we assign them to different encoders and control their gradient flows to achieve joint optimization. We also design corresponding sampling and augmentation algorithms to improve the effectiveness of contrastive learning. Extensive experiments on the Social Media Popularity Dataset validate the superiority of our proposed method and also confirm the important role of implicit social factors in popularity prediction. We open source the code at https://github.com/Daisy-zzz/PPCL.git.",
+      "corpusId": 273345276,
+      "url": "https://api.semanticscholar.org/CorpusId:273345276"
+    },
+    {
+      "title": "Exploring the Power of Multimodal Features for Predicting the Popularity of Social Media Image in a Tourist Destination",
+      "authors": [
+        {
+          "name": "Vibhuti Gupta",
+          "id": "2110652795"
+        },
+        {
+          "name": "Kwanghee Jung",
+          "id": "46852772"
+        },
+        {
+          "name": "Seung-Chul Yoo",
+          "id": "32871678"
+        }
+      ],
+      "year": 2020,
+      "venue": "Multimodal Technologies and Interaction",
+      "score": 0.4816189523285162,
+      "abstract": "Social media platforms are widely used nowadays by various businesses to promote their products and services through multimedia content. Instagram is one of those platforms, which is used not only by companies to promote their products but also by local governments to promote tourist destinations. Predicting the popularity of the promotional tourist destination images helps marketers to plan strategically. However, given the abundance of images posted on Instagram daily, identifying the factors that determine the popularity of an image is a big challenge, due to informal and noisy visual content, frequent content evolution, a lack of explicit visual elements, and people's informal behavior in liking, commenting on, and viewing the images. We present an approach to identify the factors most responsible for the popularity of tourist destinations-related images on Instagram. Our approach provides a proof of concept for an artificial intelligence (AI)-based real-time content management system, which will help to promote a tourist destination. The experiments on a collection of posts crawled from the official Instagram account of Jeju Island, which is one of the most popular tourist destinations in Korea, show that the recency of the post is the most important predictor of the number of likes and comments it will receive. Moreover, the combination of visual content and context features is an excellent predictor of popularity. The number of likes and comments are found to be complementary to each other for predicting image popularity.",
+      "corpusId": 225339000,
+      "url": "https://api.semanticscholar.org/CorpusId:225339000"
+    },
+    {
+      "title": "Social Media Popularity Prediction: A Multiple Feature Fusion Approach with Deep Neural Networks",
+      "authors": [
+        {
+          "name": "Keyan Ding",
+          "id": "20611094"
+        },
+        {
+          "name": "Ronggang Wang",
+          "id": "1702330"
+        },
+        {
+          "name": "Shiqi Wang",
+          "id": "2136354271"
+        }
+      ],
+      "year": 2019,
+      "venue": "ACM Multimedia",
+      "score": 0.48118117837747587,
+      "abstract": "",
+      "corpusId": 204837589,
+      "url": "http://dl.acm.org/citation.cfm?id=3356062"
+    },
+    {
+      "title": "Cross-Modal Prototype Augmentation and Dual-Grained Prompt Learning for Social Media Popularity Prediction",
+      "authors": [
+        {
+          "name": "Ao Zhou",
+          "id": "2231944343"
+        },
+        {
+          "name": "Mingsheng Tu",
+          "id": "2323043549"
+        },
+        {
+          "name": "Luping Wang",
+          "id": "2249757257"
+        },
+        {
+          "name": "Tenghao Sun",
+          "id": "2376517696"
+        },
+        {
+          "name": "Zifeng Cheng",
+          "id": "79673584"
+        },
+        {
+          "name": "Yafeng Yin",
+          "id": "1784263"
+        },
+        {
+          "name": "Zhiwei Jiang",
+          "id": "3226550"
+        },
+        {
+          "name": "Qing Gu",
+          "id": "2054919499"
+        }
+      ],
+      "year": 2025,
+      "venue": "ACM Multimedia",
+      "score": 0.4786637804606444,
+      "abstract": "Social Media Popularity Prediction is a complex multimodal task that requires effective integration of images, text, and structured information. However, current approaches suffer from inadequate visual-textual alignment and fail to capture the inherent cross-content correlations and hierarchical patterns in social media data. To overcome these limitations, we establish a multi-class framework , introducing hierarchical prototypes for structural enhancement and contrastive learning for improved vision-text alignment. Furthermore, we propose a feature-enhanced framework integrating dual-grained prompt learning and cross-modal attention mechanisms, achieving precise multimodal representation through fine-grained category modeling. Experimental results demonstrate state-of-the-art performance on benchmark metrics, establishing new reference standards for multimodal social media analysis.",
+      "corpusId": 280708721,
+      "url": "https://api.semanticscholar.org/CorpusId:280708721"
+    },
+    {
+      "title": "Social Media Popularity Prediction Based on Multi-Modal Self-Attention Mechanisms",
+      "authors": [
+        {
+          "name": "Hung-Hsiang Lin",
+          "id": "2139428291"
+        },
+        {
+          "name": "Jiun-Da Lin",
+          "id": "2125097609"
+        },
+        {
+          "name": "Jose Jaena Mari Ople",
+          "id": "1596819304"
+        },
+        {
+          "name": "Jun-Cheng Chen",
+          "id": "2130586597"
+        },
+        {
+          "name": "K. Hua",
+          "id": "145525478"
+        }
+      ],
+      "year": 2022,
+      "venue": "IEEE Access",
+      "score": 0.4784976322531326,
+      "abstract": "Popularity prediction using social media is an important task because of its wide range of real-world applications such as advertisements, recommendation systems, and trend analysis. However, this task is challenging because social media is affected by multiple factors that cannot be easily modeled (e.g. quality of content, relevance to viewers, real-life events). Usually, other methods adopt the greedy approach to include as many modalities and factors as possible into their model but treat these features equally. To solve this phenomenon, our proposed method leverages the self-attention mechanism to effectively and automatically fuse different features to achieve better performance for the popularity prediction of a post, where the features used in our model can be mainly categorized into two modalities, semantic (text) and numeric features. With extensive experiments and ablation studies on the training and testing data of the challenging ACM Multimedia SMPD 2020 Challenge dataset, the evaluation results demonstrate the effectiveness of the proposed approach as compared with other methods.",
+      "corpusId": 245366373,
+      "url": "https://api.semanticscholar.org/CorpusId:245366373"
+    },
+    {
+      "title": "Improving Social Media Popularity Prediction with Multiple Post Dependencies",
+      "authors": [
+        {
+          "name": "Zhizhen Zhang",
+          "id": "2194219489"
+        },
+        {
+          "name": "Xiao-Zhu Xie",
+          "id": "2216689797"
+        },
+        {
+          "name": "Meng Yang",
+          "id": "50367201"
+        },
+        {
+          "name": "Ye Tian",
+          "id": "2143701786"
+        },
+        {
+          "name": "Yong Jiang",
+          "id": "50262192"
+        },
+        {
+          "name": "Yong Cui",
+          "id": "2219859132"
+        }
+      ],
+      "year": 2023,
+      "venue": "arXiv.org",
+      "score": 0.47767991049354813,
+      "abstract": "Social Media Popularity Prediction has drawn a lot of attention because of its profound impact on many different applications, such as recommendation systems and multimedia advertising. Despite recent efforts to leverage the content of social media posts to improve prediction accuracy, many existing models fail to fully exploit the multiple dependencies between posts, which are important to comprehensively extract content information from posts. To tackle this problem, we propose a novel prediction framework named Dependency-aware Sequence Network (DSN) that exploits both intra- and inter-post dependencies. For intra-post dependency, DSN adopts a multimodal feature extractor with an efficient fine-tuning strategy to obtain task-specific representations from images and textual information of posts. For inter-post dependency, DSN uses a hierarchical information propagation method to learn category representations that could better describe the difference between posts. DSN also exploits recurrent networks with a series of gating layers for more flexible local temporal processing abilities and multi-head attention for long-term dependencies. The experimental results on the Social Media Popularity Dataset demonstrate the superiority of our method compared to existing state-of-the-art models.",
+      "corpusId": 260315992,
+      "url": "https://api.semanticscholar.org/CorpusId:260315992"
+    },
+    {
+      "title": "Micro-Video Popularity Prediction Via Multimodal Variational Information Bottleneck",
+      "authors": [
+        {
+          "name": "Jiayi Xie",
+          "id": "1491234743"
+        },
+        {
+          "name": "Yaochen Zhu",
+          "id": "2153094361"
+        },
+        {
+          "name": "Zhenzhong Chen",
+          "id": "48354614"
+        }
+      ],
+      "year": 2020,
+      "venue": "IEEE transactions on multimedia",
+      "score": 0.47677485733335556,
+      "abstract": "In this paper, we propose a Hierarchical Multimodal Variational Encoder-Decoder (HMMVED) to predict the popularity of micro-videos by comprehensively leveraging the user information and the micro-video content in a hierarchical fashion. In particular, the multimodal variational encoder-decoder framework encodes the input modalities to a lower dimensional stochastic embedding, from which the popularity of micro-videos can be decoded. Considering the leading role of the user’s social influence in social media for information dissemination, a user encoder-decoder is designed to learn the prior Gaussian embedding of the micro-video from the user information, which is informative about the coarse-grained popularity. In order to incorporate the fluctuation around the coarse-grained popularity caused by the diverse multimodal content, in the micro-video encoder-decoder, the refined posterior distribution of the micro-video embedding is encoded from the content features while encouraged to be close to the learned prior distribution. The fine-grained popularity of each micro-video is decoded from the posterior embedding of the micro-video. Based on the multimodal extension of variational information bottleneck theory, we show that the learned latent embeddings of micro-videos are maximally expressive about the popularity whilst maximally compressing the information from input modalities. Extensive experiments conducted on two real-world datasets demonstrate the effectiveness of the proposed method. Codes and datasets are available at: https://github.com/JennyXieJiayi/HMMVED.",
+      "corpusId": 244576020,
+      "url": "https://api.semanticscholar.org/CorpusId:244576020"
+    },
+    {
+      "title": "Title-and-Tag Contrastive Vision-and-Language Transformer for Social Media Popularity Prediction",
+      "authors": [
+        {
+          "name": "Weilong Chen",
+          "id": "2000977008"
+        },
+        {
+          "name": "Chenghao Huang",
+          "id": "2460537"
+        },
+        {
+          "name": "Weimin Yuan",
+          "id": "2187312845"
+        },
+        {
+          "name": "Xiaolu Chen",
+          "id": "2109182345"
+        },
+        {
+          "name": "Wenhao Hu",
+          "id": "2187395398"
+        },
+        {
+          "name": "Xinran Zhang",
+          "id": "2108057259"
+        },
+        {
+          "name": "Yanru Zhang",
+          "id": "2108155798"
+        }
+      ],
+      "year": 2022,
+      "venue": "ACM Multimedia",
+      "score": 0.47510477600969114,
+      "abstract": "",
+      "corpusId": 252783048,
+      "url": "http://dl.acm.org/citation.cfm?id=3551568"
+    },
+    {
+      "title": "Harnessing Popularity in Social Media for Extractive Summarization of Online Conversations",
+      "authors": [
+        {
+          "name": "Ryuji Kano",
+          "id": "29012843"
+        },
+        {
+          "name": "Yasuhide Miura",
+          "id": "2965600"
+        },
+        {
+          "name": "Motoki Taniguchi",
+          "id": "22281965"
+        },
+        {
+          "name": "Yan-Ying Chen",
+          "id": "35081710"
+        },
+        {
+          "name": "Francine Chen",
+          "id": "27375808"
+        },
+        {
+          "name": "Tomoko Ohkuma",
+          "id": "35084305"
+        }
+      ],
+      "year": 2018,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "score": 0.47019940562933454,
+      "abstract": "We leverage a popularity measure in social media as a distant label for extractive summarization of online conversations. In social media, users can vote, share, or bookmark a post they prefer. The number of these actions is regarded as a measure of popularity. However, popularity is not determined solely by content of a post, e.g., a text or an image it contains, but is highly based on its contexts, e.g., timing, and authority. We propose Disjunctive model that computes the contribution of content and context separately. For evaluation, we build a dataset where the informativeness of comments is annotated. We evaluate the results with ranking metrics, and show that our model outperforms the baseline models which directly use popularity as a measure of informativeness.",
+      "corpusId": 53081553,
+      "url": "https://api.semanticscholar.org/CorpusId:53081553"
+    },
+    {
+      "title": "Text-Guided Image Editing Based on Post Score for Gaining Attention on Social Media",
+      "authors": [
+        {
+          "name": "Yuto Watanabe",
+          "id": "2150070097"
+        },
+        {
+          "name": "Ren Togo",
+          "id": "3470264"
+        },
+        {
+          "name": "Keisuke Maeda",
+          "id": "47761580"
+        },
+        {
+          "name": "Takahiro Ogawa",
+          "id": "144392699"
+        },
+        {
+          "name": "M. Haseyama",
+          "id": "144029207"
+        }
+      ],
+      "year": 2024,
+      "venue": "Italian National Conference on Sensors",
+      "score": 0.4689364940313225,
+      "abstract": "Text-guided image editing has been highlighted in the fields of computer vision and natural language processing in recent years. The approach takes an image and text prompt as input and aims to edit the image in accordance with the text prompt while preserving text-unrelated regions. The results of text-guided image editing differ depending on the way the text prompt is represented, even if it has the same meaning. It is up to the user to decide which result best matches the intended use of the edited image. This paper assumes a situation in which edited images are posted to social media and proposes a novel text-guided image editing method to help the edited images gain attention from a greater audience. In the proposed method, we apply the pre-trained text-guided image editing method and obtain multiple edited images from the multiple text prompts generated from a large language model. The proposed method leverages the novel model that predicts post scores representing engagement rates and selects one image that will gain the most attention from the audience on social media among these edited images. Subject experiments on a dataset of real Instagram posts demonstrate that the edited images of the proposed method accurately reflect the content of the text prompts and provide a positive impression to the audience on social media compared to those of previous text-guided image editing methods.",
+      "corpusId": 267483015,
+      "url": "https://api.semanticscholar.org/CorpusId:267483015"
+    },
+    {
+      "title": "Predictive Analysis on Twitter: Techniques and Applications",
+      "authors": [
+        {
+          "name": "Ugur Kursuncu",
+          "id": "2753547"
+        },
+        {
+          "name": "Manas Gaur",
+          "id": "3072757"
+        },
+        {
+          "name": "Usha Lokala",
+          "id": "2225429256"
+        },
+        {
+          "name": "K. Thirunarayan",
+          "id": "3195814"
+        },
+        {
+          "name": "A. Sheth",
+          "id": "144463965"
+        },
+        {
+          "name": "I. Arpinar",
+          "id": "1750148"
+        }
+      ],
+      "year": 2018,
+      "venue": "Lecture Notes in Social Networks",
+      "score": 0.46533514670570375,
+      "abstract": "Predictive analysis of social media data has attracted considerable attention from the research community as well as the business world because of the essential and actionable information it can provide. Over the years, extensive experimentation and analysis for insights have been carried out using Twitter data in various domains such as healthcare, public health, politics, social sciences, and demographics. In this chapter, we discuss techniques, approaches, and state-of-the-art applications of predictive analysis of Twitter data. Specifically, we present fine-grained analysis involving aspects such as sentiment, emotion, and the use of domain knowledge in the coarse-grained analysis of Twitter data for making decisions and taking actions, and relate a few success stories.",
+      "corpusId": 261494031,
+      "url": "https://api.semanticscholar.org/CorpusId:261494031"
+    },
+    {
+      "title": "PoPreRo: A New Dataset for Popularity Prediction of Romanian Reddit Posts",
+      "authors": [
+        {
+          "name": "Ana-Cristina Rogoz",
+          "id": "2091914188"
+        },
+        {
+          "name": "Maria Ilinca Nechita",
+          "id": "2310231557"
+        },
+        {
+          "name": "R. Ionescu",
+          "id": "2249763264"
+        }
+      ],
+      "year": 2024,
+      "venue": "International Conference on Pattern Recognition",
+      "score": 0.40713149704669227,
+      "abstract": "We introduce PoPreRo, the first dataset for Popularity Prediction of Romanian posts collected from Reddit. The PoPreRo dataset includes a varied compilation of post samples from five distinct subreddits of Romania, totaling 28,107 data samples. Along with our novel dataset, we introduce a set of competitive models to be used as baselines for future research. Interestingly, the top-scoring model achieves an accuracy of 61.35% and a macro F1 score of 60.60% on the test set, indicating that the popularity prediction task on PoPreRo is very challenging. Further investigations based on few-shot prompting the Falcon-7B Large Language Model also point in the same direction. We thus believe that PoPreRo is a valuable resource that can be used to evaluate models on predicting the popularity of social media posts in Romanian. We release our dataset at https://github.com/ana-rogoz/PoPreRo.",
+      "corpusId": 271039008,
+      "url": "https://api.semanticscholar.org/CorpusId:271039008"
+    },
+    {
+      "title": "Revisiting Vision-Language Features Adaptation and Inconsistency for Social Media Popularity Prediction",
+      "authors": [
+        {
+          "name": "Chih-Chung Hsu",
+          "id": "2253855917"
+        },
+        {
+          "name": "Chia-Ming Lee",
+          "id": "2211689302"
+        },
+        {
+          "name": "Yu-Fan Lin",
+          "id": "2309218820"
+        },
+        {
+          "name": "Yi-Shiuan Chou",
+          "id": "2292010887"
+        },
+        {
+          "name": "Chih-Yu Jian",
+          "id": "2253692734"
+        },
+        {
+          "name": "Chin-Han Tsai",
+          "id": "2110578998"
+        }
+      ],
+      "year": 2024,
+      "venue": "ACM Multimedia",
+      "score": 0.4068921670291351,
+      "abstract": "Social media popularity (SMP) prediction is a complex task involving multi-modal data integration. While pre-trained vision-language models (VLMs) like CLIP have been widely adopted for this task, their effectiveness in capturing the unique characteristics of social media content remains unexplored. This paper critically examines the applicability of CLIP-based features in SMP prediction, focusing on the overlooked phenomenon of semantic inconsistency between images and text in social media posts. Through extensive analysis, we demonstrate that this inconsistency increases with post popularity, challenging the conventional use of VLM features. We provide a comprehensive investigation of semantic inconsistency across different popularity intervals and analyze the impact of VLM feature adaptation on SMP tasks. Our experiments reveal that incorporating inconsistency measures and adapted text features significantly improves model performance, achieving an SRC of 0.729 and an MAE of 1.227. These findings not only enhance SMP prediction accuracy but also provide crucial insights for developing more targeted approaches in social media analysis.",
+      "corpusId": 270870514,
+      "url": "https://api.semanticscholar.org/CorpusId:270870514"
+    },
+    {
+      "title": "A Bibliometric Analysis of Text Mining: Exploring the Use of Natural Language Processing in Social Media Research",
+      "authors": [
+        {
+          "name": "Andra Sandu",
+          "id": "2274611969"
+        },
+        {
+          "name": "Liviu-Adrian Cotfas",
+          "id": "2805410"
+        },
+        {
+          "name": "Aurelia Stănescu",
+          "id": "2183905567"
+        },
+        {
+          "name": "Camelia Delcea",
+          "id": "2877513"
+        }
+      ],
+      "year": 2024,
+      "venue": "Applied Sciences",
+      "score": 0.403678941128626,
+      "abstract": "Natural language processing (NLP) plays a pivotal role in modern life by enabling computers to comprehend, analyze, and respond to human language meaningfully, thereby offering exciting new opportunities. As social media platforms experience a surge in global usage, the imperative to capture and better understand the messages disseminated within these networks becomes increasingly crucial. Moreover, the occurrence of adverse events, such as the emergence of a pandemic or conflicts in various parts of the world, heightens social media users’ inclinations towards these platforms. In this context, this paper aims to explore the scientific literature dedicated to the utilization of NLP in social media research, with the goal of highlighting trends, keywords, and collaborative networks within the authorship that contribute to the proliferation of papers in this field. To achieve this objective, we extracted and analyzed 1852 papers from the ISI Web of Science database. An initial observation reveals a remarkable annual growth rate of 62.18%, underscoring the heightened interest of the academic community in this domain. This paper includes an n-gram analysis and a review of the most cited papers in the extracted database, offering a comprehensive bibliometric analysis. The insights gained from these efforts provide essential perspectives and contribute to identifying pertinent issues in social media analysis addressed through the application of NLP.",
+      "corpusId": 269057690,
+      "url": "https://api.semanticscholar.org/CorpusId:269057690"
+    },
+    {
+      "title": "Predicting ratings of social media feeds: combining latent-factors and emotional aspects for improving performance of different classifiers",
+      "authors": [
+        {
+          "name": "Arghya Ray",
+          "id": "2023839601"
+        },
+        {
+          "name": "P. Bala",
+          "id": "3273519"
+        },
+        {
+          "name": "Nripendra P. Rana",
+          "id": "1688149"
+        },
+        {
+          "name": "Yogesh K. Dwivedi",
+          "id": "145800152"
+        }
+      ],
+      "year": 2022,
+      "venue": "Aslib Journal of Information Management",
+      "score": 0.3969183832095903,
+      "abstract": "PurposeThe widespread acceptance of various social platforms has increased the number of users posting about various services based on their experiences about the services. Finding out the intended ratings of social media (SM) posts is important for both organizations and prospective users since these posts can help in capturing the user’s perspectives. However, unlike merchant websites, the SM posts related to the service-experience cannot be rated unless explicitly mentioned in the comments. Additionally, predicting ratings can also help to build a database using recent comments for testing recommender algorithms in various scenarios.Design/methodology/approachIn this study, the authors have predicted the ratings of SM posts using linear (Naïve Bayes, max-entropy) and non-linear (k-nearest neighbor, k-NN) classifiers utilizing combinations of different features, sentiment scores and emotion scores.FindingsOverall, the results of this study reveal that the non-linear classifier (k-NN classifier) performed better than the linear classifiers (Naïve Bayes, Max-entropy classifier). Results also show an improvement of performance where the classifier was combined with sentiment and emotion scores. Introduction of the feature “factors of importance” or “the latent factors” also show an improvement of the classifier performance.Originality/valueThis study provides a new avenue of predicting ratings of SM feeds by the use of machine learning algorithms along with a combination of different features like emotional aspects and latent factors.",
+      "corpusId": 248709655,
+      "url": "https://api.semanticscholar.org/CorpusId:248709655"
+    },
+    {
+      "title": "Topic-Based Influence Computation in Social Networks Under Resource Constraints",
+      "authors": [
+        {
+          "name": "Kaan Bingöl",
+          "id": "14253819"
+        },
+        {
+          "name": "Bahaeddin Eravcı",
+          "id": "144947566"
+        },
+        {
+          "name": "Ç. Etemoglu",
+          "id": "2811817"
+        },
+        {
+          "name": "H. Ferhatosmanoğlu",
+          "id": "1787789"
+        },
+        {
+          "name": "B. Gedik",
+          "id": "1742813"
+        }
+      ],
+      "year": 2016,
+      "venue": "IEEE Transactions on Services Computing",
+      "score": 0.36905075111723495,
+      "abstract": "As social networks are constantly changing and evolving, methods to analyze dynamic social networks are becoming more important in understanding social trends. However, due to the restrictions imposed by the social network service providers, the resources available to fetch the entire contents of a social network are typically very limited. As a result, analysis of dynamic social network data requires maintaining an approximate copy of the social network for each time period, locally. In this paper, we study the problem of dynamic network and text fetching with limited probing capacities, for identifying and maintaining influential users as the social network evolves. We propose an algorithm to probe the relationships (required for global influence computation) as well as posts (required for topic-based influence computation) of a limited number of users during each probing period, based on the influence trends and activities of the users. We infer the current network based on the newly probed user data and the last known version of the network maintained locally. Additionally, we propose to use link prediction methods to further increase the accuracy of our network inference. We employ PageRank as the metric for influence computation. We illustrate how the proposed solution maintains accurate PageRank scores for computing global influence, and topic-sensitive weighted PageRank scores for topic-based influence. The latter relies on a topic-based network constructed via weights determined by semantic analysis of posts and their sharing statistics. We evaluate the effectiveness of our algorithms by comparing them with the true influence scores of the full and up-to-date version of the network, using data from the micro-blogging service Twitter. Results show that our techniques significantly outperform baseline methods (80 percent higher accuracy for network fetching and 77 percent for text fetching) and are superior to state-of-the-art techniques from the literature (21 percent higher accuracy).",
+      "corpusId": 608426,
+      "url": "https://api.semanticscholar.org/CorpusId:608426"
+    },
+    {
+      "title": "Is That Twitter Hashtag Worth Reading",
+      "authors": [
+        {
+          "name": "A. Anusha",
+          "id": "30611764"
+        },
+        {
+          "name": "Sanjay Singh",
+          "id": "2118414141"
+        }
+      ],
+      "year": 2015,
+      "venue": "International Symposium on Women in Computing and Informatics",
+      "score": 0.3632250217953907,
+      "abstract": "Online social media such as Twitter, Facebook, Wikis and Linkedin have made a great impact on the way we consume information in our day to day life. Now it has become increasingly important that we come across appropriate content from the social media to avoid information explosion. In case of Twitter, popular information can be tracked using hashtags. Studying the characteristics of tweets containing hashtags becomes important for a number of tasks, such as breaking news detection, personalized message recommendation, friends recommendation, and sentiment analysis among others. In this paper, we have analyzed Twitter data based on trending hashtags, which is widely used nowadays. We have used event based hashtags to know users' thoughts on those events and to decide whether the rest of the users might find it interesting or not. We have used topic modeling, which reveals the hidden thematic structure of the documents (tweets in this case) in addition to sentiment analysis in exploring and summarizing the content of the documents. A technique to find the interestingness of event based twitter hashtag and the associated sentiment has been proposed. The proposed technique helps twitter follower to read, relevant and interesting hashtag.",
+      "corpusId": 7117612,
+      "url": "https://api.semanticscholar.org/CorpusId:7117612"
+    },
+    {
+      "title": "Special Issue on Applied Machine Learning",
+      "authors": [
+        {
+          "name": "Grzegorz Dudek",
+          "id": "2154983258"
+        }
+      ],
+      "year": 2022,
+      "venue": "Applied Sciences",
+      "score": 0.34464027428558586,
+      "abstract": "Machine learning (ML) is one of the most exciting fields of computing today [...]",
+      "corpusId": 246951171,
+      "url": "https://api.semanticscholar.org/CorpusId:246951171"
+    },
+    {
+      "title": "Psychologically Motivated Text Mining",
+      "authors": [
+        {
+          "name": "Ekaterina Shutova",
+          "id": "2362276"
+        },
+        {
+          "name": "Patricia Lichtenstein",
+          "id": "3384603"
+        }
+      ],
+      "year": 2016,
+      "venue": "arXiv.org",
+      "score": 0.3236496416578665,
+      "abstract": "Natural language processing techniques are increasingly applied to identify social trends and predict behavior based on large text collections. Existing methods typically rely on surface lexical and syntactic information. Yet, research in psychology shows that patterns of human conceptualisation, such as metaphorical framing, are reliable predictors of human expectations and decisions. In this paper, we present a method to learn patterns of metaphorical framing from large text collections, using statistical techniques. We apply the method to data in three different languages and evaluate the identified patterns, demonstrating their psychological validity.",
+      "corpusId": 17901568,
+      "url": "https://api.semanticscholar.org/CorpusId:17901568"
+    }
+  ]
+}

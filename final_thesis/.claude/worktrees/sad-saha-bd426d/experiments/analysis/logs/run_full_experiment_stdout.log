@@ -1,0 +1,37 @@
+[2026-04-01 19:41:08] Loading dataset from C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\数据\清洗后数据\weibo_ai_cleaned.csv
+[2026-04-01 19:41:16] Loaded dataset: 434988 rows x 17 columns
+[2026-04-01 19:41:16] Building entropy-weighted labels
+[2026-04-01 19:41:16] Built labels with q80 threshold=-0.094590
+[2026-04-01 19:41:16] Splitting train/test dataset
+[2026-04-01 19:41:16] Train/test sizes: 347990/86998
+[2026-04-01 19:41:16] Building feature set A and A+B for training split
+[2026-04-01 19:48:08] Built training features: A=(347990, 54), A+B=(347990, 66)
+[2026-04-01 19:48:08] Transforming feature set A and A+B for test split
+[2026-04-01 19:49:30] Built test features: A=(86998, 54), A+B=(86998, 66)
+[2026-04-01 19:49:30] Training model suite: A/B/C + RF/LGBM
+[LightGBM] [Info] Number of positive: 69720, number of negative: 278270
+[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.101060 seconds.
+You can set `force_row_wise=true` to remove the overhead.
+And if memory is not enough, you can set `force_col_wise=true`.
+[LightGBM] [Info] Total Bins 12764
+[LightGBM] [Info] Number of data points in the train set: 347990, number of used features: 54
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=-0.000000
+[LightGBM] [Info] Start training from score -0.000000
+[2026-04-01 20:08:20] Finished training models: A, B, C, RF, LGBM
+[2026-04-01 20:08:20] Evaluating trained models
+[2026-04-01 20:08:48] Finished model evaluation
+[2026-04-01 20:08:48] Wrote metric and label summary tables
+[2026-04-01 20:08:48] Rendering result figures
+[2026-04-01 20:08:49] Rendered 4 core figures
+[2026-04-01 20:08:49] Running SHAP summary export
+[2026-04-01 20:08:50] Wrote SHAP summary figure: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\figures\shap_summary.png
+[2026-04-01 20:08:50] Wrote verification report: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\verification_report.md
+[2026-04-01 20:08:50] Wrote structured run log: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\logs\run_full_experiment_log.json
+loaded dataset: 434988 rows x 17 columns
+train/test split: 347990/86998
+wrote main metrics: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\tables\main_metrics.csv
+wrote supplement metrics: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\tables\supplement_metrics.csv
+wrote label summary: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\tables\label_summary.csv
+wrote verification report: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\verification_report.md
+wrote run log: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\logs\run_full_experiment_log.json
+wrote SHAP summary: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\analysis\figures\shap_summary.png

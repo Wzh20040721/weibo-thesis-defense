@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>布局预览 8 - Shadcn UI Light</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #fafafa; min-height: 100vh; }
+
+        /* Border */
+        .border { border: 1px solid #e5e5e5; }
+        .rounded-lg { border-radius: 8px; }
+        .rounded-xl { border-radius: 12px; }
+
+        /* Header */
+        .header {
+            background: white;
+            border-bottom: 1px solid #e5e5e5;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+        }
+        .header-left { display: flex; align-items: center; gap: 24px; }
+        .logo { font-size: 16px; font-weight: 600; color: #171717; }
+        .nav { display: flex; gap: 2px; }
+        .nav-item {
+            padding: 8px 12px;
+            border-radius: 6px;
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.15s;
+        }
+        .nav-item:hover { background: #f5f5f5; color: #171717; }
+        .nav-item.active { background: #f5f5f5; color: #171717; font-weight: 500; }
+
+        /* Main */
+        .main {
+            margin-top: 64px;
+            padding: 24px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Card */
+        .card {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+        }
+        .card-header {
+            padding: 16px 20px;
+            border-bottom: 1px solid #e5e5e5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .card-title { font-size: 14px; font-weight: 600; color: #171717; }
+        .card-body { padding: 20px; }
+
+        /* Stats */
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+        .stat-card {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .stat-label { font-size: 12px; color: #666; margin-bottom: 4px; }
+        .stat-value { font-size: 28px; font-weight: 600; color: #171717; }
+
+        /* List */
+        .list-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .list-item:last-child { border-bottom: none; }
+        .item-name { font-weight: 500; color: #171717; font-size: 14px; }
+        .item-desc { font-size: 12px; color: #999; margin-top: 2px; }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s;
+            font-family: inherit;
+            border: 1px solid transparent;
+        }
+        .btn-default { background: white; border-color: #e5e5e5; color: #171717; }
+        .btn-default:hover { background: #f5f5f5; }
+        .btn-primary { background: #171717; color: white; }
+        .btn-primary:hover { background: #404040; }
+        .btn-outline { border-color: #e5e5e5; color: #171717; background: transparent; }
+        .btn-outline:hover { background: #f5f5f5; }
+        .btn-sm { padding: 6px 12px; font-size: 12px; }
+
+        /* Grid */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+        /* Quick Actions */
+        .quick-actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+        .action-item {
+            padding: 16px;
+            background: #fafafa;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+        .action-item:hover { background: #f0f0f0; }
+        .action-icon { font-size: 20px; margin-bottom: 8px; }
+        .action-text { font-size: 12px; font-weight: 500; color: #171717; }
+
+        /* Progress */
+        .progress { width: 100px; height: 6px; background: #f0f0f0; border-radius: 3px; overflow: hidden; }
+        .progress-bar { height: 100%; background: #171717; border-radius: 3px; }
+
+        /* Badge */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+        .badge-success { background: #dcfce7; color: #166534; }
+        .badge-secondary { background: #f0f0f0; color: #666; }
+
+        /* Separator */
+        .separator { height: 1px; background: #e5e5e5; margin: 16px 0; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">实验控制系统</div>
+            <nav class="nav">
+                <a href="#" class="nav-item active">仪表盘</a>
+                <a href="#" class="nav-item">配置中心</a>
+                <a href="#" class="nav-item">实验运行</a>
+                <a href="#" class="nav-item">结果中心</a>
+                <a href="#" class="nav-item">缓存中心</a>
+            </nav>
+        </div>
+        <button class="btn btn-outline">刷新</button>
+    </header>
+
+    <main class="main">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">可用配置</div>
+                <div class="stat-value">12</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">运行中任务</div>
+                <div class="stat-value">2</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">历史实验</div>
+                <div class="stat-value">48</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">缓存占用</div>
+                <div class="stat-value">156 MB</div>
+            </div>
+        </div>
+
+        <div class="grid" style="margin-bottom: 16px;">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">可用配置</div>
+                    <button class="btn btn-outline btn-sm">查看全部</button>
+                </div>
+                <div class="card-body">
+                    <div class="list-item">
+                        <div>
+                            <div class="item-name">binary_hot_v1</div>
+                            <div class="item-desc">二分类热点内容识别</div>
+                        </div>
+                        <button class="btn btn-primary btn-sm">启动</button>
+                    </div>
+                    <div class="list-item">
+                        <div>
+                            <div class="item-name">multi_class_v2</div>
+                            <div class="item-desc">多分类内容分类</div>
+                        </div>
+                        <button class="btn btn-primary btn-sm">启动</button>
+                    </div>
+                    <div class="list-item">
+                        <div>
+                            <div class="item-name">regression_popularity</div>
+                            <div class="item-desc">热度回归预测</div>
+                        </div>
+                        <button class="btn btn-primary btn-sm">启动</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">运行中的任务</div>
+                </div>
+                <div class="card-body">
+                    <div class="list-item">
+                        <div>
+                            <div class="item-name">binary_hot_v1</div>
+                            <div class="item-desc">特征构建中...</div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div style="padding: 32px 0; text-align: center;">
+                        <div style="font-size: 32px; opacity: 0.15; margin-bottom: 8px;">◯</div>
+                        <div style="font-size: 13px; color: #999;">暂无其他运行中的任务</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">快捷操作</div>
+            </div>
+            <div class="card-body">
+                <div class="quick-actions">
+                    <div class="action-item">
+                        <div class="action-icon">⚙️</div>
+                        <div class="action-text">新建配置</div>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-icon">▶️</div>
+                        <div class="action-text">启动实验</div>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-icon">📊</div>
+                        <div class="action-text">查看结果</div>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-icon">💾</div>
+                        <div class="action-text">管理缓存</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

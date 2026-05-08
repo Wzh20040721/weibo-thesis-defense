@@ -1,0 +1,86 @@
+# Model F: CatBoost + PACK (Full features with SVD)
+# ==================================================
+# Description: CatBoost classifier with full feature set
+
+experiment_name: "model_F"
+experiment_version: "1000"
+description: "CatBoost + PACK (Full features with SVD) - max_features=1000"
+
+# Label configuration
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.8
+  label_quantile: 0.8
+
+# Feature configuration - PACK = Full features with SVD
+features:
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: true
+    svd_components: 20
+
+  text_features:
+    enabled: true
+    features:
+      text_length: true
+      question_count: true
+      exclaim_count: true
+      sentence_count: true
+      avg_sentence_length: true
+      punctuation_count: true
+      punctuation_density: true
+      has_link: true
+      mention_count: true
+      topic_count: true
+      digit_count: true
+      token_count: true
+      type_token_ratio: true
+      ai_term_count: true
+      positive_hint_count: true
+      negative_hint_count: true
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: true
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: true
+    features:
+      sentiment_score: true
+      sentiment_index_daily: true
+      sentiment_index_monthly_mean: true
+
+# Data split
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+# Model: CatBoost
+model:
+  model_id: "F"
+  name: "catboost"
+  task_type: "binary"
+  feature_set: "PACK"
+  catboost_iterations: 300
+  catboost_depth: 6
+  catboost_learning_rate: 0.05
+  early_stopping_rounds: 30
+
+# Output
+output_dir: "experiments/results"
+save_predictions: true
+save_model: true
+save_plots: true

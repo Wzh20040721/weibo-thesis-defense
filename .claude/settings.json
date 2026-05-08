@@ -1,0 +1,7 @@
+{
+  "enabledPlugins": {
+    "superpowers-dev@superpowers-marketplace": true,
+    "superpowers@superpowers-marketplace": true,
+    "figma@claude-plugins-official": true
+  }
+}

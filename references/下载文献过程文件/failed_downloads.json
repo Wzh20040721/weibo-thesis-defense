@@ -1,0 +1,350 @@
+[
+  {
+    "corpusId": 204836968,
+    "score": 0.963660626420613,
+    "title": "Feature Construction for Posts and Users Combined with LightGBM for Social Media Popularity Prediction",
+    "url": "http://dl.acm.org/citation.cfm?id=3356054"
+  },
+  {
+    "corpusId": 281951454,
+    "score": 0.958571557835631,
+    "title": "Forecasting the Buzz: Enriching Hashtag Popularity Prediction with LLM Reasoning",
+    "url": "https://api.semanticscholar.org/CorpusId:281951454"
+  },
+  {
+    "corpusId": 207944274,
+    "score": 0.951400467299271,
+    "title": "Comparative analysis on Facebook post interaction using DNN, ELM and LSTM",
+    "url": "https://api.semanticscholar.org/CorpusId:207944274"
+  },
+  {
+    "corpusId": 52078965,
+    "score": 0.9380479391793441,
+    "title": "Feedback Matters! Predicting the Appreciation of Online Articles A Data-Driven Approach",
+    "url": "https://api.semanticscholar.org/CorpusId:52078965"
+  },
+  {
+    "corpusId": 256813995,
+    "score": 0.9099245145945464,
+    "title": "Social media popularity prediction with multimodal hierarchical fusion model",
+    "url": "https://doi.org/10.1016/j.csl.2023.101490"
+  },
+  {
+    "corpusId": 270870514,
+    "score": 0.9000584313113605,
+    "title": "Revisiting Vision-Language Features Adaptation and Inconsistency for Social Media Popularity Prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:270870514"
+  },
+  {
+    "corpusId": 264492377,
+    "score": 0.898880036145967,
+    "title": "Double-Fine-Tuning Multi-Objective Vision-and-Language Transformer for Social Media Popularity Prediction",
+    "url": "http://dl.acm.org/citation.cfm?id=3612845"
+  },
+  {
+    "corpusId": 273345276,
+    "score": 0.897412377615493,
+    "title": "Contrastive Learning for Implicit Social Factors in Social Media Popularity Prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:273345276"
+  },
+  {
+    "corpusId": 273569481,
+    "score": 0.8967832170241258,
+    "title": "Predicting Social Media Popularity With Large Language Models: Transforming Metadata Into Semantic-Enriched and Contextualized Text",
+    "url": "https://api.semanticscholar.org/CorpusId:273569481"
+  },
+  {
+    "corpusId": 280708721,
+    "score": 0.8965378712108707,
+    "title": "Cross-Modal Prototype Augmentation and Dual-Grained Prompt Learning for Social Media Popularity Prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:280708721"
+  },
+  {
+    "corpusId": 269604791,
+    "score": 0.8960833772435834,
+    "title": "Enhancing social media post popularity prediction with visual content",
+    "url": "https://api.semanticscholar.org/CorpusId:269604791"
+  },
+  {
+    "corpusId": 260315992,
+    "score": 0.8949831950924859,
+    "title": "Improving Social Media Popularity Prediction with Multiple Post Dependencies",
+    "url": "https://api.semanticscholar.org/CorpusId:260315992"
+  },
+  {
+    "corpusId": 264707304,
+    "score": 0.8947596194235237,
+    "title": "Examining visual impact: predicting popularity and assessing social media visual strategies for NGOs",
+    "url": "https://api.semanticscholar.org/CorpusId:264707304"
+  },
+  {
+    "corpusId": 278368101,
+    "score": 0.8931879258604347,
+    "title": "Event-aware analysis of cross-city visitor flows using large language models and social media data",
+    "url": "https://api.semanticscholar.org/CorpusId:278368101"
+  },
+  {
+    "corpusId": 260063129,
+    "score": 0.8895640274398751,
+    "title": "Transformer-based Prediction of Emotional Reactions to Online Social Network Posts",
+    "url": "https://api.semanticscholar.org/CorpusId:260063129"
+  },
+  {
+    "corpusId": 282132040,
+    "score": 0.8890587791640762,
+    "title": "CasDacGCN: A Dynamic Attention-Calibrated Graph Convolutional Network for Information Popularity Prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:282132040"
+  },
+  {
+    "corpusId": 274503690,
+    "score": 0.8876686510582678,
+    "title": "Evidential Reasoning Approach for Predicting Popularity of Instagram Posts",
+    "url": "https://api.semanticscholar.org/CorpusId:274503690"
+  },
+  {
+    "corpusId": 255770117,
+    "score": 0.6874858991786009,
+    "title": "Hashtag recommendation for enhancing the popularity of social media posts",
+    "url": "https://api.semanticscholar.org/CorpusId:255770117"
+  },
+  {
+    "corpusId": 264492230,
+    "score": 0.6677701776319078,
+    "title": "Gradient Boost Tree Network based on Extensive Feature Analysis for Popularity Prediction of Social Posts",
+    "url": "http://dl.acm.org/citation.cfm?id=3612843"
+  },
+  {
+    "corpusId": 275753954,
+    "score": 0.6572494929053964,
+    "title": "Multi-branch LSTM encoded latent features with CNN-LSTM for Youtube popularity prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:275753954"
+  },
+  {
+    "corpusId": 280049539,
+    "score": 0.6491174185568096,
+    "title": "Predicting product information diffusion for sustainable quality management in industry 4.0: an improved Bass model approach",
+    "url": "https://api.semanticscholar.org/CorpusId:280049539"
+  },
+  {
+    "corpusId": 279710925,
+    "score": 0.648730680906863,
+    "title": "CST-Net: community-guided structural-temporal convolutional networks for popularity prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:279710925"
+  },
+  {
+    "corpusId": 276612851,
+    "score": 0.6486505135568096,
+    "title": "Fusing temporal and structural information via subgraph sampling and multi-head attention for information cascade prediction",
+    "url": "https://api.semanticscholar.org/CorpusId:276612851"
+  },
+  {
+    "corpusId": 264492673,
+    "score": 0.6482455979603889,
+    "title": "SMP Challenge: An Overview and Analysis of Social Media Prediction Challenge",
+    "url": "http://dl.acm.org/citation.cfm?id=3613853"
+  },
+  {
+    "corpusId": 221910946,
+    "score": 0.6324803019042188,
+    "title": "Popularity Prediction of Instagram Posts",
+    "url": "https://api.semanticscholar.org/CorpusId:221910946"
+  },
+  {
+    "corpusId": 248780198,
+    "score": 0.6278434197090949,
+    "title": "NLPOP: a Dataset for Popularity Prediction of Promoted NLP Research on Twitter",
+    "url": "https://api.semanticscholar.org/CorpusId:248780198"
+  },
+  {
+    "corpusId": 243778958,
+    "score": 0.6276554637281399,
+    "title": "Predicting Popularity of Video Streaming Services with Representation Learning: A Survey and a Real-World Case Study",
+    "url": "https://api.semanticscholar.org/CorpusId:243778958"
+  },
+  {
+    "corpusId": 27246910,
+    "score": 0.6249537220588329,
+    "title": "Sentiment analysis of twitter audiences: Measuring the positive or negative influence of popular twitterers",
+    "url": "https://doi.org/10.1002/asi.22768"
+  },
+  {
+    "corpusId": 53875525,
+    "score": 0.621355581856508,
+    "title": "Social media metrics and sentiment analysis to evaluate the effectiveness of social media posts",
+    "url": "https://doi.org/10.1016/J.PROCS.2018.04.117"
+  },
+  {
+    "corpusId": 244822648,
+    "score": 0.6180385668909453,
+    "title": "Aggregating Twitter Text through Generalized Linear Regression Models for Tweet Popularity Prediction and Automatic Topic Classification",
+    "url": "https://api.semanticscholar.org/CorpusId:244822648"
+  },
+  {
+    "corpusId": 49535445,
+    "score": 0.6172627594148931,
+    "title": "A Multimodal Approach to Predict Social Media Popularity",
+    "url": "https://api.semanticscholar.org/CorpusId:49535445"
+  },
+  {
+    "corpusId": 258666107,
+    "score": 0.6168724955650882,
+    "title": "From Twitter to Aso-Rock: A sentiment analysis framework for understanding Nigeria 2023 presidential election",
+    "url": "https://api.semanticscholar.org/CorpusId:258666107"
+  },
+  {
+    "corpusId": 235422421,
+    "score": 0.6165251741140709,
+    "title": "Predicting the Popularity of Reddit Posts with AI",
+    "url": "https://api.semanticscholar.org/CorpusId:235422421"
+  },
+  {
+    "corpusId": 237333149,
+    "score": 0.6144370332640708,
+    "title": "Celebrity profiling through linguistic analysis of digital social networks",
+    "url": "https://api.semanticscholar.org/CorpusId:237333149"
+  },
+  {
+    "corpusId": 86534994,
+    "score": 0.6109053973006978,
+    "title": "Predicting the Brand Popularity from the Brand Metadata",
+    "url": "https://api.semanticscholar.org/CorpusId:86534994"
+  },
+  {
+    "corpusId": 56597896,
+    "score": 0.6098507705126756,
+    "title": "Understanding Multimodal Popularity Prediction of Social Media Videos With Self-Attention",
+    "url": "https://api.semanticscholar.org/CorpusId:56597896"
+  },
+  {
+    "corpusId": 204800916,
+    "score": 0.6007130140399543,
+    "title": "User-Aware Folk Popularity Rank: User-Popularity-Based Tag Recommendation That Can Enhance Social Popularity",
+    "url": "https://api.semanticscholar.org/CorpusId:204800916"
+  },
+  {
+    "corpusId": 34396466,
+    "score": 0.5911663189528092,
+    "title": "A comprehensive analysis of tweet content and its impact on popularity",
+    "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7881883"
+  },
+  {
+    "corpusId": 268920024,
+    "score": 0.5321872717712417,
+    "title": "Predicting popularity trend in social media networks with multi-layer temporal graph neural networks",
+    "url": "https://api.semanticscholar.org/CorpusId:268920024"
+  },
+  {
+    "corpusId": 265286137,
+    "score": 0.5256352202842158,
+    "title": "Real-time Sentiment Analysis on Social Networks using Meta-model and Machine Learning Techniques",
+    "url": "https://api.semanticscholar.org/CorpusId:265286137"
+  },
+  {
+    "corpusId": 257819617,
+    "score": 0.5202156902842158,
+    "title": "Co-Evolving Popularity Prediction in Temporal Bipartite Networks: A Heuristics Based Model",
+    "url": "https://api.semanticscholar.org/CorpusId:257819617"
+  },
+  {
+    "corpusId": 260728987,
+    "score": 0.509962440308592,
+    "title": "InÉire: An Interpretable NLP Pipeline Summarizing Inclusive Policy Making Concerning Migrants in Ireland",
+    "url": "https://api.semanticscholar.org/CorpusId:260728987"
+  },
+  {
+    "corpusId": 268239059,
+    "score": 0.49238657471798714,
+    "title": "Applying explainable artificial intelligence methods to models for diagnosing personal traits and cognitive abilities by social network data",
+    "url": "https://api.semanticscholar.org/CorpusId:268239059"
+  },
+  {
+    "corpusId": 250036202,
+    "score": 0.4876433776905388,
+    "title": "A Hybrid Deep Neural Network for Multimodal Personalized Hashtag Recommendation",
+    "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9806458"
+  },
+  {
+    "corpusId": 1024550,
+    "score": 0.48732154463118915,
+    "title": "Predicting popular messages in Twitter",
+    "url": "http://dl.acm.org/citation.cfm?id=1963222"
+  },
+  {
+    "corpusId": 225339000,
+    "score": 0.4816189523285162,
+    "title": "Exploring the Power of Multimodal Features for Predicting the Popularity of Social Media Image in a Tourist Destination",
+    "url": "https://api.semanticscholar.org/CorpusId:225339000"
+  },
+  {
+    "corpusId": 204837589,
+    "score": 0.48118117837747587,
+    "title": "Social Media Popularity Prediction: A Multiple Feature Fusion Approach with Deep Neural Networks",
+    "url": "http://dl.acm.org/citation.cfm?id=3356062"
+  },
+  {
+    "corpusId": 245366373,
+    "score": 0.4784976322531326,
+    "title": "Social Media Popularity Prediction Based on Multi-Modal Self-Attention Mechanisms",
+    "url": "https://api.semanticscholar.org/CorpusId:245366373"
+  },
+  {
+    "corpusId": 252783048,
+    "score": 0.47510477600969114,
+    "title": "Title-and-Tag Contrastive Vision-and-Language Transformer for Social Media Popularity Prediction",
+    "url": "http://dl.acm.org/citation.cfm?id=3551568"
+  },
+  {
+    "corpusId": 53081553,
+    "score": 0.47019940562933454,
+    "title": "Harnessing Popularity in Social Media for Extractive Summarization of Online Conversations",
+    "url": "https://api.semanticscholar.org/CorpusId:53081553"
+  },
+  {
+    "corpusId": 267483015,
+    "score": 0.4689364940313225,
+    "title": "Text-Guided Image Editing Based on Post Score for Gaining Attention on Social Media",
+    "url": "https://api.semanticscholar.org/CorpusId:267483015"
+  },
+  {
+    "corpusId": 261494031,
+    "score": 0.46533514670570375,
+    "title": "Predictive Analysis on Twitter: Techniques and Applications",
+    "url": "https://api.semanticscholar.org/CorpusId:261494031"
+  },
+  {
+    "corpusId": 271039008,
+    "score": 0.40713149704669227,
+    "title": "PoPreRo: A New Dataset for Popularity Prediction of Romanian Reddit Posts",
+    "url": "https://api.semanticscholar.org/CorpusId:271039008"
+  },
+  {
+    "corpusId": 269057690,
+    "score": 0.403678941128626,
+    "title": "A Bibliometric Analysis of Text Mining: Exploring the Use of Natural Language Processing in Social Media Research",
+    "url": "https://api.semanticscholar.org/CorpusId:269057690"
+  },
+  {
+    "corpusId": 248709655,
+    "score": 0.3969183832095903,
+    "title": "Predicting ratings of social media feeds: combining latent-factors and emotional aspects for improving performance of different classifiers",
+    "url": "https://api.semanticscholar.org/CorpusId:248709655"
+  },
+  {
+    "corpusId": 608426,
+    "score": 0.36905075111723495,
+    "title": "Topic-Based Influence Computation in Social Networks Under Resource Constraints",
+    "url": "https://api.semanticscholar.org/CorpusId:608426"
+  },
+  {
+    "corpusId": 246951171,
+    "score": 0.34464027428558586,
+    "title": "Special Issue on Applied Machine Learning",
+    "url": "https://api.semanticscholar.org/CorpusId:246951171"
+  },
+  {
+    "corpusId": 17901568,
+    "score": 0.3236496416578665,
+    "title": "Psychologically Motivated Text Mining",
+    "url": "https://api.semanticscholar.org/CorpusId:17901568"
+  }
+]

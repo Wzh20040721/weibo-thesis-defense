@@ -1,0 +1,77 @@
+# Logistic Regression Baseline Configuration
+# ===========================================
+
+experiment_name: "logistic_baseline"
+experiment_version: "v1"
+description: "Logistic regression with basic TF-IDF features as baseline"
+
+data_version: "weibo_ai_cleaned"
+use_feature_cache: false
+
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.8
+  label_quantile: 0.8
+
+features:
+  text_features:
+    enabled: true
+    features:
+      text_length: true
+      question_count: true
+      exclaim_count: true
+      sentence_count: true
+      avg_sentence_length: true
+      punctuation_count: true
+      punctuation_density: true
+      has_link: true
+      mention_count: true
+      topic_count: true
+      digit_count: true
+      token_count: true
+      type_token_ratio: true
+      ai_term_count: true
+      positive_hint_count: true
+      negative_hint_count: true
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: true
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: false
+
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: false
+
+  build_sets: ["combined"]
+
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+model:
+  name: "logistic_regression"
+  task_type: "binary"
+  max_iter: 1000
+  solver: "liblinear"
+  class_weight: "balanced"
+
+output_dir: "experiments/results"
+save_predictions: true
+save_model: false
+save_plots: true

@@ -1,0 +1,94 @@
+# Model F: Two-Stage XGBoost + Feature AB + LDA Topic
+# ============ Yellow V (个人认证) Users Only — Top 50% Label ============
+
+experiment_name: "final_model"
+experiment_version: "F"
+description: "Two-Stage XGBoost + Feature AB + LDA Topic - Yellow V users, Top 50% label"
+
+data_version: "D:/LearningResources/毕业论文/data/clean/yellow_v_posts.csv"
+
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.5
+  label_quantile: 0.5
+
+features:
+  tfidf:
+    enabled: true
+    max_features: 5000
+    min_df: 5
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: false
+
+  text_features:
+    enabled: true
+    features:
+      text_length: true
+      question_count: true
+      exclaim_count: true
+      sentence_count: true
+      avg_sentence_length: true
+      punctuation_count: true
+      punctuation_density: true
+      has_link: true
+      mention_count: true
+      topic_count: true
+      digit_count: true
+      token_count: true
+      type_token_ratio: true
+      ai_term_count: true
+      positive_hint_count: true
+      negative_hint_count: true
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: false
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: false
+
+  topic_features:
+    enabled: true
+    n_topics: 15
+    max_features: 3000
+    min_df: 5
+    max_df: 0.85
+    exclude_ai_topics: true
+
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+model:
+  model_id: "F"
+  name: "xgboost_two_stage"
+  task_type: "binary"
+  feature_set: "AB_topic"
+  target_recall: 0.98
+  uncertain_lower_ratio: 0.5
+  uncertain_upper_ratio: 1.5
+  stage1_n_estimators: 150
+  stage1_max_depth: 4
+  stage1_learning_rate: 0.08
+  stage2_min_samples: 10
+  stage2_n_estimators: 75
+  stage2_max_depth: 3
+  stage2_learning_rate: 0.12
+  subsample: 0.9
+  colsample_bytree: 0.9
+  early_stopping_rounds: 25
+
+output_dir: "experiments/results"
+save_predictions: true
+save_model: true
+save_plots: true

@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2173" height="1120" viewBox="0 0 2173 1120" role="img" aria-labelledby="diagram-title diagram-subtitle">
+  <title id="diagram-title">文本内容特征工程总流程图</title>
+  <desc id="diagram-subtitle">微博帖子文本与基础字段被转化为统一模型输入矩阵</desc>
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="var(--grid)" opacity="0.45" />
+      <circle cx="16" cy="12" r="0.8" fill="var(--grid)" opacity="0.28" />
+      <circle cx="10" cy="22" r="0.9" fill="var(--grid)" opacity="0.22" />
+    </pattern>
+    <marker id="pipe-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10" fill="none" stroke="context-stroke" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <style>
+    :root {
+      --bg-paper: #FCFBF7;
+      --ink: #2D2926;
+      --muted: #7A6F66;
+      --grid: #E8E1D7;
+      --sand: #FFF0CF;
+      --mint: #DFF7E8;
+      --sky: #DCEBFF;
+      --coral: #FFE0D7;
+      --amber: #FFE8B5;
+      --graphite: #EAE6E1;
+      --flow-mint: #24B36B;
+      --flow-sky: #2F7CF6;
+      --flow-coral: #F36B3C;
+      --flow-amber: #D79210;
+      --font-hand: Virgil, "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+      --font-sans: "Avenir Next", "Segoe UI", sans-serif;
+    }
+
+    .canvas-bg {
+      fill: var(--bg-paper);
+    }
+
+    .canvas-grain {
+      fill: url(#paper-dots);
+    }
+
+    .title {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .subtitle {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .group-frame {
+      fill: none;
+      stroke: var(--grid);
+      stroke-width: 2;
+      stroke-dasharray: 10 12;
+    }
+
+    .group-title {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .node-fill {
+      stroke: none;
+    }
+
+    .node-stroke {
+      fill: none;
+      stroke: var(--ink);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .node-stroke.ghost {
+      opacity: 0.38;
+    }
+
+    .node-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 18px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    .node-caption {
+      fill: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-anchor: middle;
+      text-transform: uppercase;
+    }
+
+    .pipe-flow {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      marker-end: url(#pipe-arrow);
+      animation: flow linear infinite;
+    }
+
+    .edge-label-bg {
+      fill: rgba(252, 251, 247, 0.96);
+      stroke: rgba(45, 41, 38, 0.12);
+      stroke-width: 1;
+    }
+
+    .edge-label {
+      fill: var(--ink);
+      font-family: var(--font-hand);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    @keyframes flow {
+      from {
+        stroke-dashoffset: 0;
+      }
+      to {
+        stroke-dashoffset: -44;
+      }
+    }
+  </style>
+  <rect class="canvas-bg" x="0" y="0" width="2173" height="1120" />
+  <rect class="canvas-grain" x="0" y="0" width="2173" height="1120" />
+  <g class="header">
+<text class="title" x="72" y="82">文本内容特征工程总流程图</text>
+<text class="subtitle" x="72" y="112">微博帖子文本与基础字段被转化为统一模型输入矩阵</text>
+</g>
+  <g class="edges">
+    <g class="edge edge-0">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 284 545 C 338 545, 277.25 548, 331.25 548" />
+<rect class="edge-label-bg" x="234.4" y="418.04" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="280.4" y="438.84">
+<tspan x="280.4" dy="0">清理文本</tspan>
+</text>
+</g>
+<g class="edge edge-1">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 631.25 548 C 772.53 548, 756.79 225, 898.07 225" />
+<rect class="edge-label-bg" x="634.3" y="338.07" width="104.12" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="686.37" y="358.87">
+<tspan x="686.37" dy="0">词项向量化</tspan>
+</text>
+</g>
+<g class="edge edge-2">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.69; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 631.25 548 C 751.93 548, 783.58 388, 904.26 388" />
+<rect class="edge-label-bg" x="597.55" y="403.41" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="656.03" y="424.21">
+<tspan x="656.03" dy="0">抽取主题分布</tspan>
+</text>
+</g>
+<g class="edge edge-3">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.69; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 631.25 548 C 726.13 548, 795.26 560, 890.15 560" />
+<rect class="edge-label-bg" x="602.76" y="641.19" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="661.24" y="661.99">
+<tspan x="661.24" dy="0">计算文本结构</tspan>
+</text>
+</g>
+<g class="edge edge-4">
+<path class="pipe-flow" style="stroke: var(--ink); stroke-width: 2.69; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 631.25 548 C 750.36 548, 771.05 733, 890.15 733" />
+<rect class="edge-label-bg" x="631.2" y="713.91" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="689.67" y="734.71">
+<tspan x="689.67" dy="0">编码发布时间</tspan>
+</text>
+</g>
+<g class="edge edge-5">
+<path class="pipe-flow" style="stroke: var(--flow-coral); stroke-width: 2.69; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 631.25 548 C 773.46 548, 747.95 898, 890.15 898" />
+<rect class="edge-label-bg" x="654.33" y="819.06" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="712.81" y="839.86">
+<tspan x="712.81" dy="0">匹配情绪指标</tspan>
+</text>
+</g>
+<g class="edge edge-6">
+<path class="pipe-flow" style="stroke: var(--flow-sky); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1218.07 225 C 1342.45 225, 1314.75 545, 1439.14 545" />
+<rect class="edge-label-bg" x="1340.04" y="349.65" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1386.04" y="370.45">
+<tspan x="1386.04" dy="0">汇入矩阵</tspan>
+</text>
+</g>
+<g class="edge edge-7">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1224.26 388 C 1323.6 388, 1339.8 545, 1439.14 545" />
+<rect class="edge-label-bg" x="1366.23" y="415.96" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1412.23" y="436.76">
+<tspan x="1412.23" dy="0">汇入矩阵</tspan>
+</text>
+</g>
+<g class="edge edge-8">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1230.15 560 C 1307.48 560, 1361.8 545, 1439.14 545" />
+<rect class="edge-label-bg" x="1381.38" y="637.46" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1427.38" y="658.26">
+<tspan x="1427.38" dy="0">汇入矩阵</tspan>
+</text>
+</g>
+<g class="edge edge-9">
+<path class="pipe-flow" style="stroke: var(--ink); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1230.15 733 C 1331.71 733, 1337.58 545, 1439.14 545" />
+<rect class="edge-label-bg" x="1354.06" y="728.48" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1400.06" y="749.28">
+<tspan x="1400.06" dy="0">汇入矩阵</tspan>
+</text>
+</g>
+<g class="edge edge-10">
+<path class="pipe-flow" style="stroke: var(--flow-coral); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1230.15 898 C 1354.81 898, 1314.48 545, 1439.14 545" />
+<rect class="edge-label-bg" x="1324.21" y="803.59" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1370.21" y="824.39">
+<tspan x="1370.21" dy="0">汇入矩阵</tspan>
+</text>
+</g>
+<g class="edge edge-11">
+<path class="pipe-flow" style="stroke: var(--flow-mint); stroke-width: 2.52; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 1689.14 545 C 1784.95 545, 1802.33 398.05, 1898.14 398.05" />
+<rect class="edge-label-bg" x="1795.18" y="490.14" width="92" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1841.18" y="510.94">
+<tspan x="1841.18" dy="0">生成 X</tspan>
+</text>
+</g>
+<g class="edge edge-12">
+<path class="pipe-flow" style="stroke: var(--flow-amber); stroke-width: 2.35; stroke-dasharray: 6 7; animation-duration: 2.2s;" d="M 2023.14 443.05 C 2023.14 579.43, 1745 565.57, 1745 701.95" />
+<rect class="edge-label-bg" x="1849.78" y="609.41" width="116.95" height="36" rx="16" />
+<text class="edge-label" style="font-size: 13.5px;" x="1908.26" y="630.21">
+<tspan x="1908.26" dy="0">监督学习目标</tspan>
+</text>
+</g>
+  </g>
+  <g class="groups">
+    
+  </g>
+  <g class="nodes">
+    <g class="node" id="node-input">
+<path class="node-fill" style="fill: var(--sky);" d="M 44.98 500.87 H 264.98 A 20 20 0 0 1 284.98 520.87 V 570.87 A 20 20 0 0 1 264.98 590.87 H 44.98 A 20 20 0 0 1 24.98 570.87 V 520.87 A 20 20 0 0 1 44.98 500.87 Z" />
+<path class="node-stroke" d="M 44.98 500.87 H 264.98 A 20 20 0 0 1 284.98 520.87 V 570.87 A 20 20 0 0 1 264.98 590.87 H 44.98 A 20 20 0 0 1 24.98 570.87 V 520.87 A 20 20 0 0 1 44.98 500.87 Z" />
+<path class="node-stroke ghost" d="M 44.99 500.88 H 264.99 A 20 20 0 0 1 284.99 520.88 V 570.88 A 20 20 0 0 1 264.99 590.88 H 44.99 A 20 20 0 0 1 24.99 570.88 V 520.88 A 20 20 0 0 1 44.99 500.88 Z" />
+<text class="node-label" style="font-size: 18px;" x="154" y="548.42">
+<tspan x="154" dy="0">微博帖子正文与基础字段</tspan>
+</text>
+</g>
+<g class="node" id="node-pre">
+<path class="node-fill" style="fill: var(--sky);" d="M 349.7 498.65 H 609.7 A 20 20 0 0 1 629.7 518.65 V 574.65 A 20 20 0 0 1 609.7 594.65 H 349.7 A 20 20 0 0 1 329.7 574.65 V 518.65 A 20 20 0 0 1 349.7 498.65 Z" />
+<path class="node-stroke" d="M 349.7 498.65 H 609.7 A 20 20 0 0 1 629.7 518.65 V 574.65 A 20 20 0 0 1 609.7 594.65 H 349.7 A 20 20 0 0 1 329.7 574.65 V 518.65 A 20 20 0 0 1 349.7 498.65 Z" />
+<path class="node-stroke ghost" d="M 349.71 498.66 H 609.71 A 20 20 0 0 1 629.71 518.66 V 574.66 A 20 20 0 0 1 609.71 594.66 H 349.71 A 20 20 0 0 1 329.71 574.66 V 518.66 A 20 20 0 0 1 349.71 498.66 Z" />
+<text class="node-label" style="font-size: 20px;" x="481.25" y="539.36">
+<tspan x="481.25" dy="0">文本预处理</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="481.25" y="580.46">去噪、分词、停用词处理、字段整理</text>
+</g>
+<g class="node" id="node-tfidf">
+<path class="node-fill" style="fill: var(--sky);" d="M 918.78 180.64 H 1198.78 A 20 20 0 0 1 1218.78 200.64 V 250.64 A 20 20 0 0 1 1198.78 270.64 H 918.78 A 20 20 0 0 1 898.78 250.64 V 200.64 A 20 20 0 0 1 918.78 180.64 Z" />
+<path class="node-stroke" d="M 918.78 180.64 H 1198.78 A 20 20 0 0 1 1218.78 200.64 V 250.64 A 20 20 0 0 1 1198.78 270.64 H 918.78 A 20 20 0 0 1 898.78 250.64 V 200.64 A 20 20 0 0 1 918.78 180.64 Z" />
+<path class="node-stroke ghost" d="M 918.8 180.65 H 1198.8 A 20 20 0 0 1 1218.8 200.65 V 250.65 A 20 20 0 0 1 1198.8 270.65 H 918.8 A 20 20 0 0 1 898.8 250.65 V 200.65 A 20 20 0 0 1 918.8 180.65 Z" />
+<text class="node-label" style="font-size: 18px;" x="1058.07" y="216.16">
+<tspan x="1058.07" dy="0">TF-IDF 词项特征</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.24px;" x="1058.07" y="254.7">最多 5000 词项；1-2 gram</text>
+</g>
+<g class="node" id="node-topic">
+<path class="node-fill" style="fill: var(--mint);" d="M 925.05 340.7 H 1205.05 A 20 20 0 0 1 1225.05 360.7 V 416.7 A 20 20 0 0 1 1205.05 436.7 H 925.05 A 20 20 0 0 1 905.05 416.7 V 360.7 A 20 20 0 0 1 925.05 340.7 Z" />
+<path class="node-stroke" d="M 925.05 340.7 H 1205.05 A 20 20 0 0 1 1225.05 360.7 V 416.7 A 20 20 0 0 1 1205.05 436.7 H 925.05 A 20 20 0 0 1 905.05 416.7 V 360.7 A 20 20 0 0 1 925.05 340.7 Z" />
+<path class="node-stroke ghost" d="M 925.06 340.71 H 1205.06 A 20 20 0 0 1 1225.06 360.71 V 416.71 A 20 20 0 0 1 1205.06 436.71 H 925.06 A 20 20 0 0 1 905.06 416.71 V 360.71 A 20 20 0 0 1 925.06 340.71 Z" />
+<text class="node-label" style="font-size: 20px;" x="1064.26" y="379.36">
+<tspan x="1064.26" dy="0">LDA-Topic 主题特征</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1064.26" y="420.46">15 个主题概率；主导主题；分布熵</text>
+</g>
+<g class="node" id="node-stat">
+<path class="node-fill" style="fill: var(--amber);" d="M 909.74 509.65 H 1209.74 A 20 20 0 0 1 1229.74 529.65 V 589.65 A 20 20 0 0 1 1209.74 609.65 H 909.74 A 20 20 0 0 1 889.74 589.65 V 529.65 A 20 20 0 0 1 909.74 509.65 Z" />
+<path class="node-stroke" d="M 909.74 509.65 H 1209.74 A 20 20 0 0 1 1229.74 529.65 V 589.65 A 20 20 0 0 1 1209.74 609.65 H 909.74 A 20 20 0 0 1 889.74 589.65 V 529.65 A 20 20 0 0 1 909.74 509.65 Z" />
+<path class="node-stroke ghost" d="M 909.75 509.66 H 1209.75 A 20 20 0 0 1 1229.75 529.66 V 589.66 A 20 20 0 0 1 1209.75 609.66 H 909.75 A 20 20 0 0 1 889.75 589.66 V 529.66 A 20 20 0 0 1 909.75 509.66 Z" />
+<text class="node-label" style="font-size: 20px;" x="1060.15" y="551.36">
+<tspan x="1060.15" dy="0">Stat 结构化文本特征</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1060.15" y="592.46">长度、标点、话题、@、AI 术语等 16 项</text>
+</g>
+<g class="node" id="node-time">
+<path class="node-fill" style="fill: var(--graphite);" d="M 909.67 684.59 H 1209.67 A 20 20 0 0 1 1229.67 704.59 V 760.59 A 20 20 0 0 1 1209.67 780.59 H 909.67 A 20 20 0 0 1 889.67 760.59 V 704.59 A 20 20 0 0 1 909.67 684.59 Z" />
+<path class="node-stroke" d="M 909.67 684.59 H 1209.67 A 20 20 0 0 1 1229.67 704.59 V 760.59 A 20 20 0 0 1 1209.67 780.59 H 909.67 A 20 20 0 0 1 889.67 760.59 V 704.59 A 20 20 0 0 1 909.67 684.59 Z" />
+<path class="node-stroke ghost" d="M 909.69 684.6 H 1209.69 A 20 20 0 0 1 1229.69 704.6 V 760.6 A 20 20 0 0 1 1209.69 780.6 H 909.69 A 20 20 0 0 1 889.69 760.6 V 704.6 A 20 20 0 0 1 909.69 684.6 Z" />
+<text class="node-label" style="font-size: 20px;" x="1060.15" y="724.36">
+<tspan x="1060.15" dy="0">Time 发布时间特征</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1060.15" y="765.46">dayofweek / is_am / is_weekend / is_holiday</text>
+</g>
+<g class="node" id="node-sentiment">
+<path class="node-fill" style="fill: var(--coral);" d="M 911.52 851.21 H 1211.52 A 20 20 0 0 1 1231.52 871.21 V 927.21 A 20 20 0 0 1 1211.52 947.21 H 911.52 A 20 20 0 0 1 891.52 927.21 V 871.21 A 20 20 0 0 1 911.52 851.21 Z" />
+<path class="node-stroke" d="M 911.52 851.21 H 1211.52 A 20 20 0 0 1 1231.52 871.21 V 927.21 A 20 20 0 0 1 1211.52 947.21 H 911.52 A 20 20 0 0 1 891.52 927.21 V 871.21 A 20 20 0 0 1 911.52 851.21 Z" />
+<path class="node-stroke ghost" d="M 911.54 851.23 H 1211.54 A 20 20 0 0 1 1231.54 871.23 V 927.23 A 20 20 0 0 1 1211.54 947.23 H 911.54 A 20 20 0 0 1 891.54 927.23 V 871.23 A 20 20 0 0 1 911.54 851.23 Z" />
+<text class="node-label" style="font-size: 20px;" x="1060.15" y="889.36">
+<tspan x="1060.15" dy="0">Sentiment 情感特征</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.5px;" x="1060.15" y="930.46">sentiment_score / daily index / monthly mean</text>
+</g>
+<g class="node" id="node-concat">
+<path class="node-fill" style="fill: var(--mint);" d="M 1458.16 499.15 H 1668.16 A 20 20 0 0 1 1688.16 519.15 V 569.15 A 20 20 0 0 1 1668.16 589.15 H 1458.16 A 20 20 0 0 1 1438.16 569.15 V 519.15 A 20 20 0 0 1 1458.16 499.15 Z" />
+<path class="node-stroke" d="M 1458.16 499.15 H 1668.16 A 20 20 0 0 1 1688.16 519.15 V 569.15 A 20 20 0 0 1 1668.16 589.15 H 1458.16 A 20 20 0 0 1 1438.16 569.15 V 519.15 A 20 20 0 0 1 1458.16 499.15 Z" />
+<path class="node-stroke ghost" d="M 1458.18 499.17 H 1668.18 A 20 20 0 0 1 1688.18 519.17 V 569.17 A 20 20 0 0 1 1668.18 589.17 H 1458.18 A 20 20 0 0 1 1438.18 569.17 V 519.17 A 20 20 0 0 1 1458.18 499.17 Z" />
+<text class="node-label" style="font-size: 18px;" x="1564.14" y="548.42">
+<tspan x="1564.14" dy="0">特征拼接与组合</tspan>
+</text>
+</g>
+<g class="node" id="node-matrix">
+<path class="node-fill" style="fill: var(--sand);" d="M 1942.36 352.38 H 2102.36 A 45 45 0 0 1 2147.36 397.38 V 397.38 A 45 45 0 0 1 2102.36 442.38 H 1942.36 A 45 45 0 0 1 1897.36 397.38 V 397.38 A 45 45 0 0 1 1942.36 352.38 Z" />
+<path class="node-stroke" d="M 1942.36 352.38 H 2102.36 A 45 45 0 0 1 2147.36 397.38 V 397.38 A 45 45 0 0 1 2102.36 442.38 H 1942.36 A 45 45 0 0 1 1897.36 397.38 V 397.38 A 45 45 0 0 1 1942.36 352.38 Z" />
+<path class="node-stroke ghost" d="M 1942.38 352.39 H 2102.38 A 45 45 0 0 1 2147.38 397.39 V 397.39 A 45 45 0 0 1 2102.38 442.39 H 1942.38 A 45 45 0 0 1 1897.38 397.39 V 397.39 A 45 45 0 0 1 1942.38 352.39 Z" />
+<text class="node-label" style="font-size: 18px;" x="2023.14" y="389.21">
+<tspan x="2023.14" dy="0">模型输入矩阵 X</tspan>
+</text>
+<text class="node-caption" style="font-size: 12.24px;" x="2023.14" y="427.75">统一进入二分类预测模型</text>
+</g>
+<g class="node" id="node-target">
+<path class="node-fill" style="fill: var(--graphite);" d="M 1639.08 701.16 H 1849.08 A 20 20 0 0 1 1869.08 721.16 V 765.16 A 20 20 0 0 1 1849.08 785.16 H 1639.08 A 20 20 0 0 1 1619.08 765.16 V 721.16 A 20 20 0 0 1 1639.08 701.16 Z" />
+<path class="node-stroke" d="M 1639.08 701.16 H 1849.08 A 20 20 0 0 1 1869.08 721.16 V 765.16 A 20 20 0 0 1 1849.08 785.16 H 1639.08 A 20 20 0 0 1 1619.08 765.16 V 721.16 A 20 20 0 0 1 1639.08 701.16 Z" />
+<path class="node-stroke ghost" d="M 1639.1 701.17 H 1849.1 A 20 20 0 0 1 1869.1 721.17 V 765.17 A 20 20 0 0 1 1849.1 785.17 H 1639.1 A 20 20 0 0 1 1619.1 765.17 V 721.17 A 20 20 0 0 1 1639.1 701.17 Z" />
+<text class="node-label" style="font-size: 17px;" x="1745" y="735.38">
+<tspan x="1745" dy="0">目标变量 y</tspan>
+</text>
+<text class="node-caption" style="font-size: 11.56px;" x="1745" y="772.22">高关注 / 低关注</text>
+</g>
+  </g>
+</svg>

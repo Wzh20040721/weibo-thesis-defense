@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weibo-ai-thesis"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scikit-learn>=1.5",
+  "xgboost>=2.1",
+  "lightgbm>=4.5",
+  "catboost>=1.2.5",
+  "shap>=0.46",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+  "jieba>=0.42",
+  "snownlp>=0.12.3",
+  "chinese-calendar>=1.11.0",
+  "pytest>=8.3",
+]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["weibo_thesis*"]

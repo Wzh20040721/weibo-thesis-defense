@@ -1,0 +1,15 @@
+{
+  "experiment_name": "full_model_suite",
+  "experiment_version": "v1",
+  "run_id": "20260423_011354",
+  "run_directory": "experiments\\results\\full_model_suite_v1\\20260423_011354",
+  "elapsed_seconds": 390.2191185951233,
+  "log_entries_count": 16,
+  "summary": {
+    "elapsed_seconds": 390.2120807170868,
+    "num_models": 1,
+    "models": [
+      "A"
+    ]
+  }
+}

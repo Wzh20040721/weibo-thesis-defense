@@ -1,0 +1,140 @@
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\27159\AppData\Local\Temp\jieba.cache
+Loading model cost 0.749 seconds.
+Prefix dict has been built successfully.
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 38750 (\N{CJK UNIFIED IDEOGRAPH-975E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 28909 (\N{CJK UNIFIED IDEOGRAPH-70ED}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 38376 (\N{CJK UNIFIED IDEOGRAPH-95E8}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 24494 (\N{CJK UNIFIED IDEOGRAPH-5FAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 21338 (\N{CJK UNIFIED IDEOGRAPH-535A}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 25968 (\N{CJK UNIFIED IDEOGRAPH-6570}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 37327 (\N{CJK UNIFIED IDEOGRAPH-91CF}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 26631 (\N{CJK UNIFIED IDEOGRAPH-6807}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 31614 (\N{CJK UNIFIED IDEOGRAPH-7B7E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:77: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 24494 (\N{CJK UNIFIED IDEOGRAPH-5FAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 21338 (\N{CJK UNIFIED IDEOGRAPH-535A}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 25968 (\N{CJK UNIFIED IDEOGRAPH-6570}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 37327 (\N{CJK UNIFIED IDEOGRAPH-91CF}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 28909 (\N{CJK UNIFIED IDEOGRAPH-70ED}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 26631 (\N{CJK UNIFIED IDEOGRAPH-6807}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 31614 (\N{CJK UNIFIED IDEOGRAPH-7B7E}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 38750 (\N{CJK UNIFIED IDEOGRAPH-975E}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:78: UserWarning: Glyph 38376 (\N{CJK UNIFIED IDEOGRAPH-95E8}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:101: UserWarning: Glyph 21508 (\N{CJK UNIFIED IDEOGRAPH-5404}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:101: UserWarning: Glyph 27169 (\N{CJK UNIFIED IDEOGRAPH-6A21}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:101: UserWarning: Glyph 22411 (\N{CJK UNIFIED IDEOGRAPH-578B}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:101: UserWarning: Glyph 27979 (\N{CJK UNIFIED IDEOGRAPH-6D4B}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:101: UserWarning: Glyph 35797 (\N{CJK UNIFIED IDEOGRAPH-8BD5}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:101: UserWarning: Glyph 38598 (\N{CJK UNIFIED IDEOGRAPH-96C6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:102: UserWarning: Glyph 21508 (\N{CJK UNIFIED IDEOGRAPH-5404}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:102: UserWarning: Glyph 27169 (\N{CJK UNIFIED IDEOGRAPH-6A21}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:102: UserWarning: Glyph 22411 (\N{CJK UNIFIED IDEOGRAPH-578B}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:102: UserWarning: Glyph 27979 (\N{CJK UNIFIED IDEOGRAPH-6D4B}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:102: UserWarning: Glyph 35797 (\N{CJK UNIFIED IDEOGRAPH-8BD5}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:102: UserWarning: Glyph 38598 (\N{CJK UNIFIED IDEOGRAPH-96C6}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 24180 (\N{CJK UNIFIED IDEOGRAPH-5E74}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 20221 (\N{CJK UNIFIED IDEOGRAPH-4EFD}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 28909 (\N{CJK UNIFIED IDEOGRAPH-70ED}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 38376 (\N{CJK UNIFIED IDEOGRAPH-95E8}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 27604 (\N{CJK UNIFIED IDEOGRAPH-6BD4}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 20363 (\N{CJK UNIFIED IDEOGRAPH-4F8B}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 24494 (\N{CJK UNIFIED IDEOGRAPH-5FAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 21338 (\N{CJK UNIFIED IDEOGRAPH-535A}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 25968 (\N{CJK UNIFIED IDEOGRAPH-6570}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 37327 (\N{CJK UNIFIED IDEOGRAPH-91CF}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 19982 (\N{CJK UNIFIED IDEOGRAPH-4E0E}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 26679 (\N{CJK UNIFIED IDEOGRAPH-6837}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 26412 (\N{CJK UNIFIED IDEOGRAPH-672C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 35268 (\N{CJK UNIFIED IDEOGRAPH-89C4}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:135: UserWarning: Glyph 27169 (\N{CJK UNIFIED IDEOGRAPH-6A21}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 24180 (\N{CJK UNIFIED IDEOGRAPH-5E74}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 20221 (\N{CJK UNIFIED IDEOGRAPH-4EFD}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 28909 (\N{CJK UNIFIED IDEOGRAPH-70ED}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 38376 (\N{CJK UNIFIED IDEOGRAPH-95E8}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 27604 (\N{CJK UNIFIED IDEOGRAPH-6BD4}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 20363 (\N{CJK UNIFIED IDEOGRAPH-4F8B}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 24494 (\N{CJK UNIFIED IDEOGRAPH-5FAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 21338 (\N{CJK UNIFIED IDEOGRAPH-535A}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 25968 (\N{CJK UNIFIED IDEOGRAPH-6570}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 37327 (\N{CJK UNIFIED IDEOGRAPH-91CF}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 19982 (\N{CJK UNIFIED IDEOGRAPH-4E0E}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 26679 (\N{CJK UNIFIED IDEOGRAPH-6837}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 26412 (\N{CJK UNIFIED IDEOGRAPH-672C}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 35268 (\N{CJK UNIFIED IDEOGRAPH-89C4}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")
+C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\代码\scripts\run_full_experiment.py:136: UserWarning: Glyph 27169 (\N{CJK UNIFIED IDEOGRAPH-6A21}) missing from font(s) DejaVu Sans.
+  fig.savefig(output_png, dpi=300, bbox_inches="tight")

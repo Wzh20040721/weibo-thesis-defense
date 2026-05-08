@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>布局预览 1 - 经典仪表盘</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #f5f7fa; min-height: 100vh; }
+
+        /* Header */
+        .header {
+            background: white;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 32px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+        }
+        .header-left { display: flex; align-items: center; gap: 24px; }
+        .logo { font-size: 20px; font-weight: 700; color: #1a1a2e; }
+        .nav { display: flex; gap: 8px; }
+        .nav-item {
+            padding: 8px 16px;
+            border-radius: 8px;
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .nav-item:hover { background: #f5f7fa; color: #1a1a2e; }
+        .nav-item.active { background: #1a1a2e; color: white; }
+
+        /* Main Content */
+        .main {
+            margin-top: 64px;
+            padding: 32px;
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+        .stat-card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .stat-label { font-size: 13px; color: #888; font-weight: 500; margin-bottom: 8px; }
+        .stat-value { font-size: 32px; font-weight: 700; color: #1a1a2e; }
+
+        /* Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 24px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .card-title { font-size: 16px; font-weight: 600; color: #1a1a2e; }
+
+        /* List Items */
+        .list-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .list-item:last-child { border-bottom: none; }
+
+        /* Buttons */
+        .btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+        }
+        .btn-primary { background: #1a1a2e; color: white; }
+        .btn-primary:hover { background: #2d2d44; }
+        .btn-secondary { background: #f5f7fa; color: #666; }
+        .btn-secondary:hover { background: #e5e7eb; }
+        .btn-success { background: #10b981; color: white; }
+        .btn-success:hover { background: #059669; }
+
+        /* Quick Actions */
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .action-item {
+            padding: 20px;
+            background: #f5f7fa;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .action-item:hover { background: #e5e7eb; transform: translateY(-2px); }
+        .action-icon { font-size: 24px; margin-bottom: 8px; }
+        .action-text { font-size: 13px; font-weight: 600; color: #1a1a2e; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">实验控制系统</div>
+            <nav class="nav">
+                <a href="#" class="nav-item active">仪表盘</a>
+                <a href="#" class="nav-item">配置中心</a>
+                <a href="#" class="nav-item">实验运行</a>
+                <a href="#" class="nav-item">结果中心</a>
+                <a href="#" class="nav-item">缓存中心</a>
+            </nav>
+        </div>
+        <button class="btn btn-secondary">刷新</button>
+    </header>
+
+    <main class="main">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">可用配置</div>
+                <div class="stat-value">12</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">运行中任务</div>
+                <div class="stat-value">2</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">历史实验</div>
+                <div class="stat-value">48</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">缓存占用</div>
+                <div class="stat-value">156 MB</div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div>
+                <div class="card" style="margin-bottom: 24px;">
+                    <div class="card-header">
+                        <div class="card-title">可用配置</div>
+                        <button class="btn btn-secondary">查看全部</button>
+                    </div>
+                    <div class="list-item">
+                        <div>
+                            <div style="font-weight: 600; color: #1a1a2e;">binary_hot_v1</div>
+                            <div style="font-size: 13px; color: #888;">二分类热点内容识别</div>
+                        </div>
+                        <button class="btn btn-success">启动</button>
+                    </div>
+                    <div class="list-item">
+                        <div>
+                            <div style="font-weight: 600; color: #1a1a2e;">multi_class_v2</div>
+                            <div style="font-size: 13px; color: #888;">多分类内容分类</div>
+                        </div>
+                        <button class="btn btn-success">启动</button>
+                    </div>
+                    <div class="list-item">
+                        <div>
+                            <div style="font-weight: 600; color: #1a1a2e;">regression_popularity</div>
+                            <div style="font-size: 13px; color: #888;">热度回归预测</div>
+                        </div>
+                        <button class="btn btn-success">启动</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">最近实验结果</div>
+                        <button class="btn btn-secondary">查看全部</button>
+                    </div>
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="text-align: left; color: #888; font-size: 13px;">
+                                <th style="padding: 12px 0;">配置</th>
+                                <th style="padding: 12px 0;">Accuracy</th>
+                                <th style="padding: 12px 0;">F1</th>
+                                <th style="padding: 12px 0;">耗时</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-top: 1px solid #f0f0f0;">
+                                <td style="padding: 16px 0; font-weight: 500;">binary_hot_v1</td>
+                                <td style="padding: 16px 0;">0.8542</td>
+                                <td style="padding: 16px 0;">0.8421</td>
+                                <td style="padding: 16px 0; color: #888;">2m 30s</td>
+                            </tr>
+                            <tr style="border-top: 1px solid #f0f0f0;">
+                                <td style="padding: 16px 0; font-weight: 500;">multi_class_v2</td>
+                                <td style="padding: 16px 0;">0.7823</td>
+                                <td style="padding: 16px 0;">0.7756</td>
+                                <td style="padding: 16px 0; color: #888;">3m 15s</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div>
+                <div class="card" style="margin-bottom: 24px;">
+                    <div class="card-header">
+                        <div class="card-title">快捷操作</div>
+                    </div>
+                    <div class="quick-actions">
+                        <div class="action-item">
+                            <div class="action-icon">⚙️</div>
+                            <div class="action-text">新建配置</div>
+                        </div>
+                        <div class="action-item">
+                            <div class="action-icon">▶️</div>
+                            <div class="action-text">启动实验</div>
+                        </div>
+                        <div class="action-item">
+                            <div class="action-icon">📊</div>
+                            <div class="action-text">查看结果</div>
+                        </div>
+                        <div class="action-item">
+                            <div class="action-icon">💾</div>
+                            <div class="action-text">管理缓存</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">运行中的任务</div>
+                        <button class="btn btn-secondary">查看全部</button>
+                    </div>
+                    <div class="list-item">
+                        <div>
+                            <div style="font-weight: 600; color: #1a1a2e;">binary_hot_v1</div>
+                            <div style="font-size: 13px; color: #888;">特征构建中...</div>
+                        </div>
+                        <div style="width: 100px; height: 6px; background: #e5e7eb; border-radius: 3px;">
+                            <div style="width: 60%; height: 100%; background: #10b981; border-radius: 3px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

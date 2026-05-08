@@ -1,0 +1,33 @@
+{
+  "mode": "only_fig15",
+  "inputs": {
+    "cleaned_data_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\数据\\清洗后数据\\weibo_ai_cleaned.csv",
+    "whole_pipeline_md": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\whole_pipline.md",
+    "data_module": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\代码\\src\\weibo_thesis\\data.py",
+    "cleaning_module": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\代码\\src\\weibo_thesis\\cleaning.py",
+    "labeling_module": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\代码\\src\\weibo_thesis\\labeling.py",
+    "features_module": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\代码\\src\\weibo_thesis\\features.py",
+    "time_features_module": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\代码\\src\\weibo_thesis\\time_features.py",
+    "analysis_label_summary_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\tables\\label_summary.csv",
+    "analysis_run_log_json": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\analysis\\logs\\run_full_experiment_log.json",
+    "sentiment_non_daily_dir": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\数据\\中文微博情感分析结果\\中文微博情感分析结果（非日度）",
+    "sentiment_daily_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\数据\\中文微博情感分析结果\\中文微博日度情感分析结果\\日度情感分析_总体结果.csv"
+  },
+  "outputs": {
+    "chapter4_fig_15_feature_correlation_heatmap": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter4_analysis\\figures\\chapter4_fig_15_feature_correlation_heatmap.png"
+  },
+  "params": {
+    "fig15_vmin": -0.15,
+    "fig15_vmax": 0.15,
+    "heatmap_features": [
+      "heat_score",
+      "text_length",
+      "topic_count",
+      "ai_term_count",
+      "sentiment_score",
+      "token_count",
+      "punctuation_density"
+    ]
+  },
+  "runtime_seconds": 478.995
+}

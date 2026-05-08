@@ -1,0 +1,93 @@
+# Full Features Template - 所有特征组完整配置
+# 新建实验配置时可基于此模板
+
+experiment_name: full_features_experiment
+experiment_version: v1
+description: 完整特征实验配置，包含所有可用的特征组
+
+data_version: weibo_ai_cleaned
+
+# ==================== 标签配置 ====================
+labeling:
+  method: hot_binary_v1
+  selection_quantile: 0.8
+  label_quantile: 0.8
+
+# ==================== 特征配置 ====================
+features:
+  # 文本结构特征 - 长度、标点、URL等
+  text_features:
+    enabled: true
+    features:
+      text_length: true              # 字符数
+      question_count: true           # 问号数量
+      exclaim_count: true          # 感叹号数量
+      sentence_count: true         # 句子数量
+      avg_sentence_length: true    # 平均句长
+      punctuation_count: true      # 标点总数
+      punctuation_density: true     # 标点密度
+      has_link: true               # 是否含链接
+      mention_count: true          # @提及数
+      topic_count: true            # #话题# 数
+      digit_count: true            # 数字数量
+      token_count: true            # 分词数量
+      type_token_ratio: true       # 类符类符比
+      ai_term_count: true          # AI词汇数
+      positive_hint_count: true     # 正向暗示词数
+      negative_hint_count: true     # 负向暗示词数
+
+  # 时间特征 - 小时、星期、是否周末等
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true              # 星期几 (0-6)
+      is_am: true                 # 是否上午
+      is_weekend: true             # 是否周末
+      is_holiday: true             # 是否节假日
+
+  # 统计特征 - 互动量描述性统计
+  stat_features:
+    enabled: true
+    features:
+      comment_num: true           # 评论数
+      star_num: true              # 点赞数
+      retweet_num: true           # 转发数
+      log_comment: true            # 评论数对数
+      log_star: true              # 点赞数对数
+      log_retweet: true           # 转发数对数
+      total_engagement: true       # 总互动数
+      engagement_ratio_comment_star: true      # 评论/点赞比
+      engagement_ratio_retweet_comment: true   # 转发/评论比
+
+  # 情绪特征 - 需要 sentiment_dir
+  sentiment_features:
+    enabled: false
+    sentiment_dir: data/sentiment
+    features:
+      sentiment_score: true       # 单帖情感分数
+      sentiment_index_daily: true  # 日度情感指数
+      sentiment_index_monthly_mean: true  # 月度平均情感指数
+
+  # TF-IDF 特征
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]
+    svd_components: 20
+
+# ==================== 模型配置 ====================
+model:
+  name: xgboost
+  n_estimators: 300
+  max_depth: 4
+  learning_rate: 0.06
+  subsample: 0.9
+  colsample_bytree: 0.9
+
+# ==================== 输出配置 ====================
+output_dir: experiments/results
+save_predictions: true
+save_model: false
+save_plots: true

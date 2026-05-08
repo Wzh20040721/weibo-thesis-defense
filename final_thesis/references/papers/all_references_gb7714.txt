@@ -1,0 +1,65 @@
+[1] Hong L, Dan O, Davison B D. Predicting popular messages in twitter[C]// Proceedings of the 20th International Conference Companion on World Wide Web. New York: ACM, 2011: 57-58.
+
+[2] Bandari R, Asur S, Huberman B A. The Pulse of News in Social Media: Forecasting Popularity[C]// Proceedings of the International AAAI Conference on Web and Social Media. Palo Alto: AAAI Press, 2012, 6(1): 26-33.
+
+[3] Bao P, Shen H W, Huang J, et al. Popularity prediction in microblogging network: A case study on Sina Weibo[C]// Proceedings of the 22nd International Conference on World Wide Web. New York: ACM, 2013: 177-178.
+
+[4] He Z L, He Z J, Wu J H, et al. Feature construction for posts and users combined with LightGBM for social media popularity prediction[C]// Proceedings of the 27th ACM International Conference on Multimedia. New York: ACM, 2019: 2672-2676.
+
+[5] Toraman C, Sahinuc F, Yilmaz E H, et al. Understanding social engagements: A comparative analysis of user and text features in Twitter[J]. Social Network Analysis and Mining, 2022, 12(1).
+
+[6] Gao S, Ma J, Chen Z. Effective and effortless features for popularity prediction in microblogging network[C]// Proceedings of the 23rd International Conference on World Wide Web Companion. New York: ACM, 2014: 269-270.
+
+[7] Sun X, Zhou J, Liu L, et al. Explicit time embedding based cascade attention network for information popularity prediction[J]. Information Processing & Management, 2023, 60(3): 103278.
+
+[8] Zhou B, Feng X, Feng H. Structural-topic aware deep neural networks for information cascade prediction[J]. PeerJ Computer Science, 2024, 10.
+
+[9] Krstovski K, Ryu A S, Kogut B. Evons: A dataset for fake and real news virality analysis and prediction[C]// Proceedings of the 29th International Conference on Computational Linguistics. Gyeongju, Republic of Korea: International Committee on Computational Linguistics, 2022: 3589-3596.
+
+[10] Arazzi M, Cotogni M, Nocera A, et al. Predicting tweet engagement with graph neural networks[C]// Proceedings of the 2023 ACM International Conference on Multimedia Retrieval. New York: ACM, 2023.
+
+[11] Zhang F R, Liu J W, Zhang Q, et al. Hierarchical information enhancement network for cascade prediction in social networks[J]. ArXiv, 2024, abs/2403.15257.
+
+[12] Stokowiec W, Trzcinski T, Wolk K, et al. Shallow reading with deep learning: Predicting popularity of online content using only its title[J]. ArXiv, 2017.
+
+[13] Weissburg E, Kumar A, Dhillon P S. Judging a book by its cover: Predicting the marginal impact of title on Reddit post popularity[C]// Proceedings of the International AAAI Conference on Web and Social Media. Palo Alto: AAAI Press, 2022, 16(1): 1098-1108.
+
+[14] Wang W, Zhang W, Wang J, et al. Learning sequential correlation for user generated textual content popularity prediction[C]// Proceedings of the Twenty-Seventh International Joint Conference on Artificial Intelligence. San Francisco: IJCAI, 2018: 1625-1631.
+
+[15] Salton G, Buckley C. Term-weighting approaches in automatic text retrieval[J]. Information Processing & Management, 1988, 24(5): 513-523.
+
+[16] Tricomi P P, Chilese M, Conti M, et al. Follow us and become famous! Insights and guidelines from Instagram engagement mechanisms[C]// Proceedings of the 15th ACM Web Science Conference 2023. New York: ACM, 2023.
+
+[17] Morgan M B H, van Keulen M. Information extraction for social media[C]// Proceedings of the Third Workshop on Semantic Web and Information Extraction. Dublin, Ireland: ACL; Dublin City University, 2014: 9-16.
+
+[18] Sawhney R, Manchanda P, Singh R, et al. A computational approach to feature extraction for identification of suicidal ideation in tweets[C]// Proceedings of ACL 2018, Student Research Workshop. Melbourne, Australia: ACL, 2018: 91-98.
+
+[19] Kamruzzaman M, Kim G. Efficient sentiment analysis: A resource-aware evaluation of feature extraction techniques, ensembling, and deep learning models[C]// Proceedings of the 11th International Workshop on Natural Language Processing for Social Media. Stroudsburg: ACL, 2023: 9-20.
+
+[20] Deng J X, Jia L, Pang J, et al. Modeling the popularity of events on web by sparsity and mutual-excitation guided graph neural network[J]. ArXiv, 2024, abs/2409.17678.
+
+[21] Blei D M, Ng A Y, Jordan M I. Latent Dirichlet allocation[J]. Journal of Machine Learning Research, 2003, 3: 993-1022.
+
+[22] Chen T, Guestrin C. XGBoost: A scalable tree boosting system[C]// Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. New York: ACM, 2016: 785-794.
+
+[23] Lundberg S M, Lee S I. A unified approach to interpreting model predictions[C]// Advances in Neural Information Processing Systems 30. Red Hook: Curran Associates, 2017: 4765-4774.
+
+[24] 张林森, 包崇明, 周丽华, 孔兵. 基于混合特征和XGBoost算法的微博转发预测[J]. 云南大学学报(自然科学版), 2020, 42(05): 836-845.
+
+[25] 任敏捷, 靳国庆, 王晓雯, 等. 基于XGBoost的微博流行度预测算法[J]. 数据采集与处理, 2022, 37(02): 383-395. DOI: 10.16337/j.1004-9037.2022.02.011.
+
+[26] 徐月梅, 刘韫文, 蔡连侨. 基于深度融合特征的政务微博转发规模预测模型[J]. 数据分析与知识发现, 2020, 4(Z1): 18-28.
+
+[27] 张明杰, 肖奇荣, 朱烨行. 基于XGBoost模型的融合多特征微博信息传播预测方法[J]. 科学技术与工程, 2023, 23(10): 4279-4285.
+
+[28] 曾子明, 杨倩雯. 基于LDA和AdaBoost多特征组合的微博情感分析[J]. 数据分析与知识发现, 2018, 2(08): 51-59.
+
+[29] 李志清. 基于LDA主题特征的微博转发预测[J]. 情报杂志, 2015, 34(09): 158-162.
+
+[30] 黄发良, 冯时, 王大玲, 等. 基于多特征融合的微博主题情感挖掘[J]. 计算机学报, 2017, 40(04): 872-888.
+
+[31] 蒋建洪, 李梦欣. 融合LGBM和SHAP的企业负面事件下微博用户极端情感可解释模型[J]. 数据分析与知识发现, 2024, 8(07): 103-117.
+
+[32] 刘玮, 贺敏, 王丽宏, 等. 基于用户行为特征的微博转发预测研究[J]. 计算机学报, 2016, 39(10): 1992-2006.
+
+[33] 王春东, 张卉, 莫秀良, 等. 微博情感分析综述[J]. 计算机工程与科学, 2022, 44(01): 165-175.

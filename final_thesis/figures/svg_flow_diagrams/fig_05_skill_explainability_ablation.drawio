@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="svg-flow-diagram" name="模型解释与消融分析框架图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2080" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="模型解释与消融分析框架图" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=26;fontColor=#2D2926;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="54" width="1936" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="以模型 C 为主解释对象，结合 SHAP、局部样本和特征组消融" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#7A6F66;" vertex="1" parent="1">
+          <mxGeometry x="72" y="92" width="1936" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="node-model_c" value="主解释模型：模型 C&#10;XGBOOST；TF-IDF / LDA / STAT / TIME" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="24" y="430" width="330" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="node-model_f" value="对比预测模型：模型 F&#10;TWO-STAGE XGBOOST" style="whiteSpace=wrap;html=0;fillColor=#EAE6E1;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="80" y="700" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="node-global" value="SHAP 全局解释&#10;计算全局 SHAP 值；识别重要特征组" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="529.45" y="200" width="330" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="node-local" value="局部样本解释&#10;TP / TN / FP / FN；单条微博判别逻辑" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="515.25" y="450" width="330" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="node-ablation" value="特征组消融分析&#10;移除单一特征组；重新评估指标变化" style="whiteSpace=wrap;html=0;fillColor=#FFE8B5;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="517.98" y="730.13" width="330" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="node-features" value="重要特征组&#10;TF-IDF / LDA-TOPIC / 结构化文本 / 时间" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="1092.7" y="200" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-cases" value="典型样本类型&#10;高关注正确识别；低关注误判；高关注漏判" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="1104.15" y="433.34" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-marginal" value="特征组边际贡献&#10;比较 F1 / ROC-AUC / PR-AUC 变化" style="whiteSpace=wrap;html=0;fillColor=#FFE8B5;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="1106.88" y="700" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-conclusion" value="形成高关注预测机制解释&#10;主题语义、文本结构、发布时间与情绪因素" style="whiteSpace=wrap;html=0;fillColor=#FFF0CF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="1725.78" y="470" width="330" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0" value="解释全局规律" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-model_c" target="node-global">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="解释单条样本" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-model_c" target="node-local">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="评估特征贡献" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-model_c" target="node-ablation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="作为预测对照" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2D2926;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-model_f" target="node-conclusion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="识别重要性" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-global" target="node-features">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="归纳判别逻辑" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-local" target="node-cases">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="计算边际贡献" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-ablation" target="node-marginal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="汇入机制解释" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-features" target="node-conclusion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="汇入机制解释" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-cases" target="node-conclusion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="汇入机制解释" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-marginal" target="node-conclusion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

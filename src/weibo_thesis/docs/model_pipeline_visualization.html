@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模型流水线可视化 - Model A-H</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #e8e8e8;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container { max-width: 1600px; margin: 0 auto; }
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+        h2 {
+            color: #00d4ff;
+            margin: 20px 0 15px;
+            border-left: 4px solid #00d4ff;
+            padding-left: 10px;
+        }
+        .model-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .model-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            padding: 10px;
+            background: rgba(0,212,255,0.1);
+            border-radius: 10px;
+        }
+        .model-header:hover { background: rgba(0,212,255,0.2); }
+        .model-title { font-size: 1.3em; font-weight: bold; }
+        .model-desc { color: #888; font-size: 0.9em; margin-top: 5px; }
+        .toggle-icon {
+            font-size: 1.5em;
+            transition: transform 0.3s;
+        }
+        .model-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+            padding: 0 15px;
+        }
+        .model-content.expanded { max-height: 2000px; padding: 15px; }
+        .pipeline {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            align-items: center;
+        }
+        .pipeline-step {
+            background: linear-gradient(145deg, #1e3a5f, #0d2137);
+            border: 2px solid #00d4ff;
+            border-radius: 10px;
+            padding: 12px 25px;
+            min-width: 250px;
+            text-align: center;
+            position: relative;
+        }
+        .pipeline-step.highlight {
+            border-color: #ffd700;
+            background: linear-gradient(145deg, #3d2e1e, #2d1f0f);
+        }
+        .pipeline-step h4 { color: #00d4ff; margin-bottom: 5px; }
+        .pipeline-step p { color: #aaa; font-size: 0.85em; }
+        .arrow {
+            font-size: 1.5em;
+            color: #00d4ff;
+            animation: bounce 1s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(5px); }
+        }
+        .config-box {
+            background: #0d1117;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+            font-family: 'Consolas', monospace;
+            font-size: 0.85em;
+        }
+        .config-box pre {
+            white-space: pre-wrap;
+            color: #c9d1d9;
+        }
+        .formula {
+            background: #161b22;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-family: monospace;
+            color: #ffd700;
+        }
+        .highlight-box {
+            background: rgba(255,215,0,0.1);
+            border: 1px solid #ffd700;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .highlight-box h4 { color: #ffd700; margin-bottom: 10px; }
+        .legend {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+        }
+        .model-nav {
+            position: sticky;
+            top: 10px;
+            background: rgba(0,0,0,0.8);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            z-index: 100;
+        }
+        .nav-btn {
+            background: rgba(0,212,255,0.2);
+            border: 1px solid #00d4ff;
+            color: #00d4ff;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .nav-btn:hover, .nav-btn.active {
+            background: #00d4ff;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔬 模型流水线可视化</h1>
+        
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background:#00d4ff;"></div>
+                <span>标准处理步骤</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background:#ffd700;"></div>
+                <span>核心/特殊步骤</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background:#2ea043;"></div>
+                <span>模型输出</span>
+            </div>
+        </div>
+
+        <div class="model-nav">
+            <button class="nav-btn active" onclick="toggleModel('A')">Model A</button>
+            <button class="nav-btn" onclick="toggleModel('B')">Model B</button>
+            <button class="nav-btn" onclick="toggleModel('C')">Model C</button>
+            <button class="nav-btn" onclick="toggleModel('D')">Model D</button>
+            <button class="nav-btn" onclick="toggleModel('E')">Model E</button>
+            <button class="nav-btn" onclick="toggleModel('F')">Model F</button>
+            <button class="nav-btn" onclick="toggleModel('G')">Model G</button>
+            <button class="nav-btn" onclick="toggleModel('H')">Model H (两阶段)</button>
+        </div>
+
+        <!-- Model A -->
+        <div class="model-card" id="model-A">
+            <div class="model-header" onclick="toggleExpand('A')">
+                <div>
+                    <div class="model-title">Model A: Logistic Regression + TF-IDF</div>
+                    <div class="model-desc">基线模型，使用逻辑回归 + TF-IDF特征</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-A">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1: 上80%分位数标记为1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 TF-IDF特征<br><p>max_features=1000, ngram=(1,2)</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🤖 Logistic Regression<br><p>逻辑回归分类</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+                <div class="config-box">
+                    <pre>特征: TF-IDF (max_features=1000, min_df=2)
+模型: LogisticRegression(max_iter=1000, solver=liblinear)</pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model B -->
+        <div class="model-card" id="model-B">
+            <div class="model-header" onclick="toggleExpand('B')">
+                <div>
+                    <div class="model-title">Model B: XGBoost + TF-IDF + Text Features</div>
+                    <div class="model-desc">XGBoost模型，添加基础文本特征</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-B">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 TF-IDF + Text Features<br><p>max_features=1000 + 文本统计特征</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🚀 XGBoost<br><p>n_estimators=300, max_depth=4</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+                <div class="config-box">
+                    <pre>特征: TF-IDF (max_features=1000) + text_length, question_count, etc.
+模型: XGBClassifier(n_estimators=300, max_depth=4)</pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model C -->
+        <div class="model-card" id="model-C">
+            <div class="model-header" onclick="toggleExpand('C')">
+                <div>
+                    <div class="model-title">Model C: XGBoost + A+B + 阈值调优</div>
+                    <div class="model-desc">在Model B基础上添加情感特征，优化预测阈值</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-C">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 TF-IDF + Text + Time<br><p>全部特征组合</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🚀 XGBoost + 阈值调优<br><p>prediction_threshold=0.47</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+                <div class="highlight-box">
+                    <h4>🎯 阈值调优原理</h4>
+                    <div class="formula">threshold = 0.47 (从0.5调整为0.47)</div>
+                    <p>通过降低阈值提高召回率，减少漏检</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model D -->
+        <div class="model-card" id="model-D">
+            <div class="model-header" onclick="toggleExpand('D')">
+                <div>
+                    <div class="model-title">Model D: XGBoost + Feature D (情感+SVD)</div>
+                    <div class="model-desc">完整特征集 + SVD降维 + 情感特征</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-D">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 TF-IDF + SVD(20维)<br><p>降维减少过拟合</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">💗 情感特征<br><p>sentiment_score + daily_index + monthly_mean</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🚀 XGBoost<br><p>full feature set</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model E -->
+        <div class="model-card" id="model-E">
+            <div class="model-header" onclick="toggleExpand('E')">
+                <div>
+                    <div class="model-title">Model E: LightGBM + Feature D</div>
+                    <div class="model-desc">使用LightGBM替代XGBoost，更快更轻量</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-E">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 Feature D<br><p>TF-IDF + SVD + Text + Time + Sentiment</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🚀 LightGBM<br><p>n_estimators=300, max_depth=4</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+                <div class="config-box">
+                    <pre>模型: LGBMClassifier(n_estimators=300, max_depth=4, learning_rate=0.06)</pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model F -->
+        <div class="model-card" id="model-F">
+            <div class="model-header" onclick="toggleExpand('F')">
+                <div>
+                    <div class="model-title">Model F: CatBoost + Feature D</div>
+                    <div class="model-desc">使用CatBoost，自带类别特征处理</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-F">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 Feature D<br><p>TF-IDF + SVD + Text + Time + Sentiment</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🚀 CatBoost<br><p>iterations=300, depth=6</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model G -->
+        <div class="model-card" id="model-G">
+            <div class="model-header" onclick="toggleExpand('G')">
+                <div>
+                    <div class="model-title">Model G: Stacking Ensemble (C+F+H)</div>
+                    <div class="model-desc">堆叠集成，融合多模型预测结果</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-G">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🔄 基学习器训练<br><p>XGBoost + CatBoost + LightGBM</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">📊 元特征构建<br><p>各模型预测概率拼接</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🤖 元学习器<br><p>LogisticRegression</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+                <div class="highlight-box">
+                    <h4>🔗 Stacking 原理</h4>
+                    <div class="formula">
+Level 1: [XGBoost, CatBoost, LightGBM] → [p1, p2, p3]
+Level 2: [p1, p2, p3] → LogisticRegression → Final Prediction
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Model H -->
+        <div class="model-card" id="model-H">
+            <div class="model-header" onclick="toggleExpand('H')">
+                <div>
+                    <div class="model-title">Model H: Two-Stage XGBoost</div>
+                    <div class="model-desc">两阶段分类器，先高召回再提高准确率</div>
+                </div>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="model-content" id="content-H">
+                <div class="pipeline">
+                    <div class="pipeline-step">📊 数据加载<br><p>weibo_ai_cleaned.csv</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🏷️ 标签构建<br><p>hot_binary_v1</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">📐 数据划分<br><p>80%训练 / 20%测试</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step">🔤 Feature D<br><p>TF-IDF + SVD + Text + Time + Sentiment</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🎯 Stage 1: 高召回<br><p>调整阈值使recall≥98%</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step highlight">🎯 Stage 2: 精准分类<br><p>在不确定样本上训练细化模型</p></div>
+                    <div class="arrow">▼</div>
+                    <div class="pipeline-step" style="border-color:#2ea043;">📈 评估指标<br><p>Precision, Recall, F1, AUC</p></div>
+                </div>
+                <div class="highlight-box">
+                    <h4>🔄 两阶段分类器原理</h4>
+                    <div class="formula">
+Stage 1: 降低阈值 → 捕获尽可能多的正例 (recall ≥ 98%)
+                    </div>
+                    <p>找出高概率区间 [threshold×0.5, threshold×1.5] 的"不确定样本"</p>
+                    <div class="formula" style="margin-top:10px;">
+Stage 2: 在不确定样本上训练新的XGBoost，提高精度
+                    </div>
+                    <p>融合两阶段结果得到最终预测</p>
+                </div>
+                <div class="config-box">
+                    <pre>Stage 1: XGBClassifier(n_estimators=150, max_depth=4)
+       threshold = 自动寻找使recall≥98%的阈值
+       
+Stage 2: XGBClassifier(n_estimators=75, max_depth=3)
+       仅在Stage1不确定样本上训练</pre>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleModel(model) {
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            const target = document.getElementById('model-' + model);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                setTimeout(() => {
+                    const content = document.getElementById('content-' + model);
+                    content.classList.add('expanded');
+                }, 500);
+            }
+        }
+
+        function toggleExpand(model) {
+            const content = document.getElementById('content-' + model);
+            content.classList.toggle('expanded');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('content-A').classList.add('expanded');
+        });
+    </script>
+</body>
+</html>

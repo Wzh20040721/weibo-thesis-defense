@@ -1,0 +1,375 @@
+================================================================================
+缺失论文下载链接列表
+================================================================================
+
+
+1. Social media popularity prediction with multimodal hierarchical fusion model
+   CorpusID: 256813995
+   Score: 0.910
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:256813995
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:256813995?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_256813995.pdf
+
+2. Double-Fine-Tuning Multi-Objective Vision-and-Language Transformer for Social Media Popularity Prediction
+   CorpusID: 264492377
+   Score: 0.899
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:264492377
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:264492377?fields=openAccessPdf
+   保存为: papers_score_0.8-0.9/paper_264492377.pdf
+
+3. Examining visual impact: predicting popularity and assessing social media visual strategies for NGOs
+   CorpusID: 264707304
+   Score: 0.895
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:264707304
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:264707304?fields=openAccessPdf
+   保存为: papers_score_0.8-0.9/paper_264707304.pdf
+
+4. Transformer-based Prediction of Emotional Reactions to Online Social Network Posts
+   CorpusID: 260063129
+   Score: 0.969
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:260063129
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:260063129?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_260063129.pdf
+
+5. CasDacGCN: A Dynamic Attention-Calibrated Graph Convolutional Network for Information Popularity Prediction
+   CorpusID: 282132040
+   Score: 0.889
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:282132040
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:282132040?fields=openAccessPdf
+   保存为: papers_score_0.8-0.9/paper_282132040.pdf
+
+6. Evidential Reasoning Approach for Predicting Popularity of Instagram Posts
+   CorpusID: 274503690
+   Score: 0.888
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:274503690
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:274503690?fields=openAccessPdf
+   保存为: papers_score_0.8-0.9/paper_274503690.pdf
+
+7. Hashtag recommendation for enhancing the popularity of social media posts
+   CorpusID: 255770117
+   Score: 0.687
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:255770117
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:255770117?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_255770117.pdf
+
+8. Gradient Boost Tree Network based on Extensive Feature Analysis for Popularity Prediction of Social Posts
+   CorpusID: 264492230
+   Score: 0.668
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:264492230
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:264492230?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_264492230.pdf
+
+9. Multi-branch LSTM encoded latent features with CNN-LSTM for Youtube popularity prediction
+   CorpusID: 275753954
+   Score: 0.657
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:275753954
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:275753954?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_275753954.pdf
+
+10. Predicting product information diffusion for sustainable quality management in industry 4.0: an improved Bass model approach
+   CorpusID: 280049539
+   Score: 0.649
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:280049539
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:280049539?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_280049539.pdf
+
+11. CST-Net: community-guided structural-temporal convolutional networks for popularity prediction
+   CorpusID: 279710925
+   Score: 0.649
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:279710925
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:279710925?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_279710925.pdf
+
+12. Fusing temporal and structural information via subgraph sampling and multi-head attention for information cascade prediction
+   CorpusID: 276612851
+   Score: 0.649
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:276612851
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:276612851?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_276612851.pdf
+
+13. SMP Challenge: An Overview and Analysis of Social Media Prediction Challenge
+   CorpusID: 264492673
+   Score: 0.648
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:264492673
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:264492673?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_264492673.pdf
+
+14. Predicting popularity trend in social media networks with multi-layer temporal graph neural networks
+   CorpusID: 268920024
+   Score: 0.532
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:268920024
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:268920024?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_268920024.pdf
+
+15. Popularity Prediction of Social Media Post Using Tensor Factorization
+   CorpusID: 252640452
+   Score: 0.528
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:252640452
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:252640452?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_252640452.pdf
+
+16. Real-time Sentiment Analysis on Social Networks using Meta-model and Machine Learning Techniques
+   CorpusID: 265286137
+   Score: 0.526
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:265286137
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:265286137?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_265286137.pdf
+
+17. Co-Evolving Popularity Prediction in Temporal Bipartite Networks: A Heuristics Based Model
+   CorpusID: 257819617
+   Score: 0.520
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:257819617
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:257819617?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_257819617.pdf
+
+18. InÉire: An Interpretable NLP Pipeline Summarizing Inclusive Policy Making Concerning Migrants in Ireland
+   CorpusID: 260728987
+   Score: 0.510
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:260728987
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:260728987?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_260728987.pdf
+
+19. A Hybrid Deep Neural Network for Multimodal Personalized Hashtag Recommendation
+   CorpusID: 250036202
+   Score: 0.488
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:250036202
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:250036202?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_250036202.pdf
+
+20. Feature Construction for Posts and Users Combined with LightGBM for Social Media Popularity Prediction
+   CorpusID: 204836968
+   Score: 0.964
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:204836968
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:204836968?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_204836968.pdf
+
+21. Forecasting the Buzz: Enriching Hashtag Popularity Prediction with LLM Reasoning
+   CorpusID: 281951454
+   Score: 0.959
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:281951454
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:281951454?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_281951454.pdf
+
+22. Comparative analysis on Facebook post interaction using DNN, ELM and LSTM
+   CorpusID: 207944274
+   Score: 0.951
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:207944274
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:207944274?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_207944274.pdf
+
+23. SENTI2POP: Sentiment-Aware Topic Popularity Prediction on Social Media
+   CorpusID: 210992060
+   Score: 0.944
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:210992060
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:210992060?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_210992060.pdf
+
+24. Feedback Matters! Predicting the Appreciation of Online Articles A Data-Driven Approach
+   CorpusID: 52078965
+   Score: 0.938
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:52078965
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:52078965?fields=openAccessPdf
+   保存为: papers_score_0.9+/paper_52078965.pdf
+
+25. Popularity Prediction of Instagram Posts
+   CorpusID: 221910946
+   Score: 0.632
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:221910946
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:221910946?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_221910946.pdf
+
+26. NLPOP: a Dataset for Popularity Prediction of Promoted NLP Research on Twitter
+   CorpusID: 248780198
+   Score: 0.628
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:248780198
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:248780198?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_248780198.pdf
+
+27. Predicting Popularity of Video Streaming Services with Representation Learning: A Survey and a Real-World Case Study
+   CorpusID: 243778958
+   Score: 0.628
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:243778958
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:243778958?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_243778958.pdf
+
+28. Sentiment analysis of twitter audiences: Measuring the positive or negative influence of popular twitterers
+   CorpusID: 27246910
+   Score: 0.625
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:27246910
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:27246910?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_27246910.pdf
+
+29. Social media metrics and sentiment analysis to evaluate the effectiveness of social media posts
+   CorpusID: 53875525
+   Score: 0.621
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:53875525
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:53875525?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_53875525.pdf
+
+30. Aggregating Twitter Text through Generalized Linear Regression Models for Tweet Popularity Prediction and Automatic Topic Classification
+   CorpusID: 244822648
+   Score: 0.618
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:244822648
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:244822648?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_244822648.pdf
+
+31. A Multimodal Approach to Predict Social Media Popularity
+   CorpusID: 49535445
+   Score: 0.617
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:49535445
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:49535445?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_49535445.pdf
+
+32. From Twitter to Aso-Rock: A sentiment analysis framework for understanding Nigeria 2023 presidential election
+   CorpusID: 258666107
+   Score: 0.617
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:258666107
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:258666107?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_258666107.pdf
+
+33. Predicting the Popularity of Reddit Posts with AI
+   CorpusID: 235422421
+   Score: 0.617
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:235422421
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:235422421?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_235422421.pdf
+
+34. Celebrity profiling through linguistic analysis of digital social networks
+   CorpusID: 237333149
+   Score: 0.614
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:237333149
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:237333149?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_237333149.pdf
+
+35. Predicting the Brand Popularity from the Brand Metadata
+   CorpusID: 86534994
+   Score: 0.611
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:86534994
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:86534994?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_86534994.pdf
+
+36. Understanding Multimodal Popularity Prediction of Social Media Videos With Self-Attention
+   CorpusID: 56597896
+   Score: 0.610
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:56597896
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:56597896?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_56597896.pdf
+
+37. User-Aware Folk Popularity Rank: User-Popularity-Based Tag Recommendation That Can Enhance Social Popularity
+   CorpusID: 204800916
+   Score: 0.601
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:204800916
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:204800916?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_204800916.pdf
+
+38. A comprehensive analysis of tweet content and its impact on popularity
+   CorpusID: 34396466
+   Score: 0.591
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:34396466
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:34396466?fields=openAccessPdf
+   保存为: papers_score_0.5-0.8/paper_34396466.pdf
+
+39. Applying explainable artificial intelligence methods to models for diagnosing personal traits and cognitive abilities by social network data
+   CorpusID: 268239059
+   Score: 0.492
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:268239059
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:268239059?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_268239059.pdf
+
+40. Predicting popular messages in Twitter
+   CorpusID: 1024550
+   Score: 0.487
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:1024550
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:1024550?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_1024550.pdf
+
+41. Exploring the Power of Multimodal Features for Predicting the Popularity of Social Media Image in a Tourist Destination
+   CorpusID: 225339000
+   Score: 0.482
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:225339000
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:225339000?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_225339000.pdf
+
+42. Social Media Popularity Prediction: A Multiple Feature Fusion Approach with Deep Neural Networks
+   CorpusID: 204837589
+   Score: 0.481
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:204837589
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:204837589?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_204837589.pdf
+
+43. Social Media Popularity Prediction Based on Multi-Modal Self-Attention Mechanisms
+   CorpusID: 245366373
+   Score: 0.478
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:245366373
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:245366373?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_245366373.pdf
+
+44. Title-and-Tag Contrastive Vision-and-Language Transformer for Social Media Popularity Prediction
+   CorpusID: 252783048
+   Score: 0.475
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:252783048
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:252783048?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_252783048.pdf
+
+45. Harnessing Popularity in Social Media for Extractive Summarization of Online Conversations
+   CorpusID: 53081553
+   Score: 0.470
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:53081553
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:53081553?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_53081553.pdf
+
+46. Text-Guided Image Editing Based on Post Score for Gaining Attention on Social Media
+   CorpusID: 267483015
+   Score: 0.469
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:267483015
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:267483015?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_267483015.pdf
+
+47. Predictive Analysis on Twitter: Techniques and Applications
+   CorpusID: 261494031
+   Score: 0.465
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:261494031
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:261494031?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_261494031.pdf
+
+48. PoPreRo: A New Dataset for Popularity Prediction of Romanian Reddit Posts
+   CorpusID: 271039008
+   Score: 0.407
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:271039008
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:271039008?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_271039008.pdf
+
+49. A Bibliometric Analysis of Text Mining: Exploring the Use of Natural Language Processing in Social Media Research
+   CorpusID: 269057690
+   Score: 0.404
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:269057690
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:269057690?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_269057690.pdf
+
+50. Predicting ratings of social media feeds: combining latent-factors and emotional aspects for improving performance of different classifiers
+   CorpusID: 248709655
+   Score: 0.397
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:248709655
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:248709655?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_248709655.pdf
+
+51. Topic-Based Influence Computation in Social Networks Under Resource Constraints
+   CorpusID: 608426
+   Score: 0.369
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:608426
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:608426?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_608426.pdf
+
+52. Special Issue on Applied Machine Learning
+   CorpusID: 246951171
+   Score: 0.345
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:246951171
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:246951171?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_246951171.pdf
+
+53. Psychologically Motivated Text Mining
+   CorpusID: 17901568
+   Score: 0.324
+   Semantic Scholar: https://www.semanticscholar.org/paper/CorpusID:17901568
+   API: https://api.semanticscholar.org/graph/v1/paper/CorpusID:17901568?fields=openAccessPdf
+   保存为: papers_score_below_0.5/paper_17901568.pdf

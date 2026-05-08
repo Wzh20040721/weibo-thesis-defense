@@ -1,0 +1,267 @@
+[
+  {
+    "corpusId": 256813995,
+    "score": 0.9099245145945464,
+    "title": "Social media popularity prediction with multimodal hierarchical fusion model"
+  },
+  {
+    "corpusId": 264492377,
+    "score": 0.898880036145967,
+    "title": "Double-Fine-Tuning Multi-Objective Vision-and-Language Transformer for Social Media Popularity Prediction"
+  },
+  {
+    "corpusId": 264707304,
+    "score": 0.8947596194235237,
+    "title": "Examining visual impact: predicting popularity and assessing social media visual strategies for NGOs"
+  },
+  {
+    "corpusId": 260063129,
+    "score": 0.9689296852092335,
+    "title": "Transformer-based Prediction of Emotional Reactions to Online Social Network Posts"
+  },
+  {
+    "corpusId": 282132040,
+    "score": 0.8890587791640762,
+    "title": "CasDacGCN: A Dynamic Attention-Calibrated Graph Convolutional Network for Information Popularity Prediction"
+  },
+  {
+    "corpusId": 274503690,
+    "score": 0.8876686510582678,
+    "title": "Evidential Reasoning Approach for Predicting Popularity of Instagram Posts"
+  },
+  {
+    "corpusId": 255770117,
+    "score": 0.6874858991786009,
+    "title": "Hashtag recommendation for enhancing the popularity of social media posts"
+  },
+  {
+    "corpusId": 264492230,
+    "score": 0.6677701776319078,
+    "title": "Gradient Boost Tree Network based on Extensive Feature Analysis for Popularity Prediction of Social Posts"
+  },
+  {
+    "corpusId": 275753954,
+    "score": 0.6572494929053964,
+    "title": "Multi-branch LSTM encoded latent features with CNN-LSTM for Youtube popularity prediction"
+  },
+  {
+    "corpusId": 280049539,
+    "score": 0.6491174185568096,
+    "title": "Predicting product information diffusion for sustainable quality management in industry 4.0: an improved Bass model approach"
+  },
+  {
+    "corpusId": 279710925,
+    "score": 0.648730680906863,
+    "title": "CST-Net: community-guided structural-temporal convolutional networks for popularity prediction"
+  },
+  {
+    "corpusId": 276612851,
+    "score": 0.6486505135568096,
+    "title": "Fusing temporal and structural information via subgraph sampling and multi-head attention for information cascade prediction"
+  },
+  {
+    "corpusId": 264492673,
+    "score": 0.6482455979603889,
+    "title": "SMP Challenge: An Overview and Analysis of Social Media Prediction Challenge"
+  },
+  {
+    "corpusId": 268920024,
+    "score": 0.5321872717712417,
+    "title": "Predicting popularity trend in social media networks with multi-layer temporal graph neural networks"
+  },
+  {
+    "corpusId": 252640452,
+    "score": 0.5283451751209769,
+    "title": "Popularity Prediction of Social Media Post Using Tensor Factorization"
+  },
+  {
+    "corpusId": 265286137,
+    "score": 0.5256352202842158,
+    "title": "Real-time Sentiment Analysis on Social Networks using Meta-model and Machine Learning Techniques"
+  },
+  {
+    "corpusId": 257819617,
+    "score": 0.5202156902842158,
+    "title": "Co-Evolving Popularity Prediction in Temporal Bipartite Networks: A Heuristics Based Model"
+  },
+  {
+    "corpusId": 260728987,
+    "score": 0.509962440308592,
+    "title": "InÉire: An Interpretable NLP Pipeline Summarizing Inclusive Policy Making Concerning Migrants in Ireland"
+  },
+  {
+    "corpusId": 250036202,
+    "score": 0.4876433776905388,
+    "title": "A Hybrid Deep Neural Network for Multimodal Personalized Hashtag Recommendation"
+  },
+  {
+    "corpusId": 204836968,
+    "score": 0.963660626420613,
+    "title": "Feature Construction for Posts and Users Combined with LightGBM for Social Media Popularity Prediction"
+  },
+  {
+    "corpusId": 281951454,
+    "score": 0.958571557835631,
+    "title": "Forecasting the Buzz: Enriching Hashtag Popularity Prediction with LLM Reasoning"
+  },
+  {
+    "corpusId": 207944274,
+    "score": 0.951400467299271,
+    "title": "Comparative analysis on Facebook post interaction using DNN, ELM and LSTM"
+  },
+  {
+    "corpusId": 210992060,
+    "score": 0.944459623519448,
+    "title": "SENTI2POP: Sentiment-Aware Topic Popularity Prediction on Social Media"
+  },
+  {
+    "corpusId": 52078965,
+    "score": 0.9380479391793441,
+    "title": "Feedback Matters! Predicting the Appreciation of Online Articles A Data-Driven Approach"
+  },
+  {
+    "corpusId": 221910946,
+    "score": 0.6324803019042188,
+    "title": "Popularity Prediction of Instagram Posts"
+  },
+  {
+    "corpusId": 248780198,
+    "score": 0.6278434197090949,
+    "title": "NLPOP: a Dataset for Popularity Prediction of Promoted NLP Research on Twitter"
+  },
+  {
+    "corpusId": 243778958,
+    "score": 0.6276554637281399,
+    "title": "Predicting Popularity of Video Streaming Services with Representation Learning: A Survey and a Real-World Case Study"
+  },
+  {
+    "corpusId": 27246910,
+    "score": 0.6249537220588329,
+    "title": "Sentiment analysis of twitter audiences: Measuring the positive or negative influence of popular twitterers"
+  },
+  {
+    "corpusId": 53875525,
+    "score": 0.621355581856508,
+    "title": "Social media metrics and sentiment analysis to evaluate the effectiveness of social media posts"
+  },
+  {
+    "corpusId": 244822648,
+    "score": 0.6180385668909453,
+    "title": "Aggregating Twitter Text through Generalized Linear Regression Models for Tweet Popularity Prediction and Automatic Topic Classification"
+  },
+  {
+    "corpusId": 49535445,
+    "score": 0.6172627594148931,
+    "title": "A Multimodal Approach to Predict Social Media Popularity"
+  },
+  {
+    "corpusId": 258666107,
+    "score": 0.6168724955650882,
+    "title": "From Twitter to Aso-Rock: A sentiment analysis framework for understanding Nigeria 2023 presidential election"
+  },
+  {
+    "corpusId": 235422421,
+    "score": 0.6165251741140709,
+    "title": "Predicting the Popularity of Reddit Posts with AI"
+  },
+  {
+    "corpusId": 237333149,
+    "score": 0.6144370332640708,
+    "title": "Celebrity profiling through linguistic analysis of digital social networks"
+  },
+  {
+    "corpusId": 86534994,
+    "score": 0.6109053973006978,
+    "title": "Predicting the Brand Popularity from the Brand Metadata"
+  },
+  {
+    "corpusId": 56597896,
+    "score": 0.6098507705126756,
+    "title": "Understanding Multimodal Popularity Prediction of Social Media Videos With Self-Attention"
+  },
+  {
+    "corpusId": 204800916,
+    "score": 0.6007130140399543,
+    "title": "User-Aware Folk Popularity Rank: User-Popularity-Based Tag Recommendation That Can Enhance Social Popularity"
+  },
+  {
+    "corpusId": 34396466,
+    "score": 0.5911663189528092,
+    "title": "A comprehensive analysis of tweet content and its impact on popularity"
+  },
+  {
+    "corpusId": 268239059,
+    "score": 0.49238657471798714,
+    "title": "Applying explainable artificial intelligence methods to models for diagnosing personal traits and cognitive abilities by social network data"
+  },
+  {
+    "corpusId": 1024550,
+    "score": 0.48732154463118915,
+    "title": "Predicting popular messages in Twitter"
+  },
+  {
+    "corpusId": 225339000,
+    "score": 0.4816189523285162,
+    "title": "Exploring the Power of Multimodal Features for Predicting the Popularity of Social Media Image in a Tourist Destination"
+  },
+  {
+    "corpusId": 204837589,
+    "score": 0.48118117837747587,
+    "title": "Social Media Popularity Prediction: A Multiple Feature Fusion Approach with Deep Neural Networks"
+  },
+  {
+    "corpusId": 245366373,
+    "score": 0.4784976322531326,
+    "title": "Social Media Popularity Prediction Based on Multi-Modal Self-Attention Mechanisms"
+  },
+  {
+    "corpusId": 252783048,
+    "score": 0.47510477600969114,
+    "title": "Title-and-Tag Contrastive Vision-and-Language Transformer for Social Media Popularity Prediction"
+  },
+  {
+    "corpusId": 53081553,
+    "score": 0.47019940562933454,
+    "title": "Harnessing Popularity in Social Media for Extractive Summarization of Online Conversations"
+  },
+  {
+    "corpusId": 267483015,
+    "score": 0.4689364940313225,
+    "title": "Text-Guided Image Editing Based on Post Score for Gaining Attention on Social Media"
+  },
+  {
+    "corpusId": 261494031,
+    "score": 0.46533514670570375,
+    "title": "Predictive Analysis on Twitter: Techniques and Applications"
+  },
+  {
+    "corpusId": 271039008,
+    "score": 0.40713149704669227,
+    "title": "PoPreRo: A New Dataset for Popularity Prediction of Romanian Reddit Posts"
+  },
+  {
+    "corpusId": 269057690,
+    "score": 0.403678941128626,
+    "title": "A Bibliometric Analysis of Text Mining: Exploring the Use of Natural Language Processing in Social Media Research"
+  },
+  {
+    "corpusId": 248709655,
+    "score": 0.3969183832095903,
+    "title": "Predicting ratings of social media feeds: combining latent-factors and emotional aspects for improving performance of different classifiers"
+  },
+  {
+    "corpusId": 608426,
+    "score": 0.36905075111723495,
+    "title": "Topic-Based Influence Computation in Social Networks Under Resource Constraints"
+  },
+  {
+    "corpusId": 246951171,
+    "score": 0.34464027428558586,
+    "title": "Special Issue on Applied Machine Learning"
+  },
+  {
+    "corpusId": 17901568,
+    "score": 0.3236496416578665,
+    "title": "Psychologically Motivated Text Mining"
+  }
+]

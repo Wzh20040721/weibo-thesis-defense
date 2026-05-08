@@ -1,0 +1,24 @@
+Citation audit
+Source Markdown: D:/LearningResources/毕业论文/final_thesis/毕业论文_final.md
+
+Scanned bibliography files:
+- references/papers/text_content_feature_extraction.bib
+- references/papers/thesis_references.bib
+
+Cited keys (13):
+- bandari2012pulse
+- bao2013popularity
+- blei2003lda
+- chen2016xgboost
+- gao2014effective
+- he2019feature
+- hong2011predicting
+- krstovski2022evons
+- lundberg2017shap
+- stokowiec2017shallow
+- toraman2022social
+- wang2018learning
+- weissburg2022judging
+
+Missing keys (0):
+- (none)

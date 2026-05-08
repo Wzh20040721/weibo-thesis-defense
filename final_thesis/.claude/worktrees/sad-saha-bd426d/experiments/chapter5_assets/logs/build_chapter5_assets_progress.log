@@ -1,0 +1,14 @@
+[2026-04-06 23:31:31] Loading cleaned dataset and rebuilding labels/splits
+[2026-04-06 23:31:37] Dataset rows: total=434988, train=347990, test=86998, label_threshold=0.001011
+[2026-04-06 23:31:37] Building feature packs (A/A+B/D/PACK) for train and test
+[2026-04-06 23:40:53] Training core models required for chapter-5 supplements: C/D/F/G/H
+[2026-04-06 23:50:46] Generating model configuration summary table
+[2026-04-06 23:50:46] Running strict ablation experiments for C and D
+[2026-04-07 00:03:06] Rendering ablation comparison figures
+[2026-04-07 00:03:09] Computing threshold sensitivity (C/D/G/H)
+[2026-04-07 00:03:15] Building local SHAP case table and waterfall figures around model C
+[2026-04-07 00:03:23] Generated SHAP waterfall figure: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\chapter5_assets\figures\chapter5_fig_06_shap_waterfall_case_01.png
+[2026-04-07 00:03:23] Generated SHAP waterfall figure: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\chapter5_assets\figures\chapter5_fig_07_shap_waterfall_case_02.png
+[2026-04-07 00:03:23] Generated SHAP waterfall figure: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\chapter5_assets\figures\chapter5_fig_08_shap_waterfall_case_03.png
+[2026-04-07 00:03:23] Generated SHAP waterfall figure: C:\Users\27159\.codex\worktrees\b79c\workspace\wzh毕业论文\output\chapter5_assets\figures\chapter5_fig_09_shap_waterfall_case_04.png
+[2026-04-07 00:03:23] Summarizing false-positive / false-negative errors

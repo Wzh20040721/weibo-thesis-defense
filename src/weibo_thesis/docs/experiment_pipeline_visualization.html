@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模型实验流程可视化 - Model D 1000</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #e8e8e8;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00d4ff;
+            margin-bottom: 30px;
+            font-size: 2.2em;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        h2 {
+            color: #00d4ff;
+            margin: 25px 0 15px 0;
+            padding-left: 10px;
+            border-left: 4px solid #00d4ff;
+            font-size: 1.5em;
+        }
+
+        h3 {
+            color: #ffd700;
+            margin: 15px 0 10px 0;
+            font-size: 1.2em;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .code-block {
+            background: #0d1117;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 13px;
+            line-height: 1.6;
+            border: 1px solid #30363d;
+        }
+
+        .code-block .keyword {
+            color: #ff7b72;
+        }
+
+        .code-block .string {
+            color: #a5d6ff;
+        }
+
+        .code-block .function {
+            color: #d2a8ff;
+        }
+
+        .code-block .comment {
+            color: #8b949e;
+        }
+
+        .code-block .number {
+            color: #79c0ff;
+        }
+
+        .code-block .class-name {
+            color: #ffa657;
+        }
+
+        .code-block .variable {
+            color: #ffa657;
+        }
+
+        /* Pipeline Flowchart */
+        .pipeline {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .pipeline-step {
+            background: linear-gradient(145deg, #1e3a5f, #0d2137);
+            border: 2px solid #00d4ff;
+            border-radius: 12px;
+            padding: 15px 30px;
+            text-align: center;
+            min-width: 280px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .pipeline-step:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 25px rgba(0, 212, 255, 0.4);
+        }
+
+        .pipeline-step h4 {
+            color: #00d4ff;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .pipeline-step p {
+            color: #b0b0b0;
+            font-size: 0.9em;
+        }
+
+        .pipeline-arrow {
+            font-size: 2em;
+            color: #00d4ff;
+            text-align: center;
+            padding: 5px 0;
+        }
+
+        .pipeline-arrow::before {
+            content: '▼';
+            display: block;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(5px); }
+        }
+
+        /* Feature Cards */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .feature-card {
+            background: linear-gradient(145deg, #1a2744, #0f1a2e);
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: #00d4ff;
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+        }
+
+        .feature-card h4 {
+            color: #00d4ff;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .feature-card .badge {
+            background: #00d4ff;
+            color: #0d1117;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+            font-weight: bold;
+        }
+
+        .feature-card .badge-enabled {
+            background: #2ea043;
+        }
+
+        .feature-card .badge-disabled {
+            background: #f85149;
+        }
+
+        .feature-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .feature-card li {
+            padding: 5px 0;
+            color: #b0b0b0;
+            font-size: 0.9em;
+        }
+
+        .feature-card li::before {
+            content: '✓ ';
+            color: #2ea043;
+        }
+
+        /* Function Cards */
+        .function-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .function-card {
+            background: linear-gradient(145deg, #1a2744, #0f1a2e);
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .function-card h4 {
+            color: #ffd700;
+            margin-bottom: 10px;
+            font-family: 'Consolas', monospace;
+        }
+
+        .function-card .params {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+
+        .function-card .param {
+            display: flex;
+            gap: 10px;
+            padding: 3px 0;
+            font-size: 0.9em;
+        }
+
+        .function-card .param-name {
+            color: #79c0ff;
+            font-family: monospace;
+            min-width: 150px;
+        }
+
+        .function-card .param-type {
+            color: #8b949e;
+        }
+
+        /* Cache Info */
+        .cache-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .cache-card {
+            background: linear-gradient(145deg, #1a2744, #0f1a2e);
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .cache-card h4 {
+            color: #00d4ff;
+            margin-bottom: 15px;
+        }
+
+        .cache-card table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .cache-card th, .cache-card td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .cache-card th {
+            color: #ffd700;
+        }
+
+        /* Usage Example */
+        .usage-step {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            margin: 15px 0;
+        }
+
+        .step-number {
+            background: #00d4ff;
+            color: #0d1117;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        /* Call Flow */
+        .call-flow {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .call-item {
+            background: linear-gradient(145deg, #2d4a2d, #1a2e1a);
+            border: 1px solid #2ea043;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+
+        .call-arrow {
+            color: #2ea043;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+
+        .nav a {
+            color: #00d4ff;
+            text-decoration: none;
+            display: block;
+            padding: 5px 10px;
+            transition: all 0.2s;
+        }
+
+        .nav a:hover {
+            background: rgba(0, 212, 255, 0.2);
+            border-radius: 5px;
+        }
+
+        .config-summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .config-item {
+            background: rgba(0, 212, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .config-item .value {
+            font-size: 1.8em;
+            color: #00d4ff;
+            font-weight: bold;
+        }
+
+        .config-item .label {
+            color: #8b949e;
+            font-size: 0.85em;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔬 模型实验流程可视化</h1>
+        <p style="text-align: center; color: #8b949e; margin-bottom: 30px;">
+            基于 <code style="color: #ffd700;">model_D_1000.yaml</code> 配置的完整实验链路分析
+        </p>
+
+        <!-- Section 1: Pipeline Overview -->
+        <div class="section" id="pipeline">
+            <h2>📊 实验执行流程图</h2>
+            <p style="color: #b0b0b0; margin-bottom: 20px;">
+                下面是模型运行时的完整执行链路，从数据加载到结果保存的每一步：
+            </p>
+
+            <div class="pipeline">
+                <div class="pipeline-step">
+                    <h4>1. 加载配置文件</h4>
+                    <p>ExperimentConfig.from_yaml()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">解析 model_D_1000.yaml</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step">
+                    <h4>2. 加载数据</h4>
+                    <p>load_cleaned_data()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">从 weibo_ai_cleaned.csv 读取</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step">
+                    <h4>3. 构建标签</h4>
+                    <p>build_labels() / construct_labels()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">hot_binary_v1: 上80%分位数标记为1</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step">
+                    <h4>4. 数据划分</h4>
+                    <p>train_test_split()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">80%训练 / 20%测试，分层抽样</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step" style="border-color: #ffd700;">
+                    <h4>5. 特征构建 (核心)</h4>
+                    <p>build_features() → _build_features_for_split()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">5种特征类型并行处理</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step">
+                    <h4>6. 模型训练</h4>
+                    <p>ModelFactory.create() → model.fit()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">XGBoost with early stopping</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step">
+                    <h4>7. 模型评估</h4>
+                    <p>evaluate_binary_classifier()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">AUC, F1, Precision, Recall</p>
+                </div>
+                <div class="pipeline-arrow"></div>
+
+                <div class="pipeline-step">
+                    <h4>8. 结果归档</h4>
+                    <p>ExperimentArchive.finalize()</p>
+                    <p style="font-size: 0.8em; color: #8b949e;">保存metrics、predictions、logs</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2: Feature Building -->
+        <div class="section" id="features">
+            <h2>🧩 特征构建详细流程</h2>
+            <p style="color: #b0b0b0; margin-bottom: 20px;">
+                Feature D = Text Features + Time Features + Sentiment Features + TF-IDF/SVD
+            </p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>📝 Text Features <span class="badge">启用</span></h4>
+                    <p style="color: #8b949e; font-size: 0.9em; margin-bottom: 10px;">
+                        基于文本内容的统计特征
+                    </p>
+                    <ul>
+                        <li>text_length: 文本长度</li>
+                        <li>question_count: 问号数量</li>
+                        <li>exclaim_count: 感叹号数量</li>
+                        <li>sentence_count: 句子数量</li>
+                        <li>punctuation_count: 标点符号数量</li>
+                        <li>mention_count: @提及数量</li>
+                        <li>has_link: 是否包含链接</li>
+                        <li>token_count: 分词后token数量</li>
+                        <li>ai_term_count: AI术语出现次数</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h4>⏰ Time Features <span class="badge">启用</span></h4>
+                    <p style="color: #8b949e; font-size: 0.9em; margin-bottom: 10px;">
+                        基于发布时间的时间特征
+                    </p>
+                    <ul>
+                        <li>dayofweek: 星期几 (0-6)</li>
+                        <li>is_am: 是否上午 (0/1)</li>
+                        <li>is_weekend: 是否周末 (0/1)</li>
+                        <li>is_holiday: 是否节假日 (0/1)</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h4>💗 Sentiment Features <span class="badge">启用</span></h4>
+                    <p style="color: #8b949e; font-size: 0.9em; margin-bottom: 10px;">
+                        情感分析结果特征 (joblib缓存)
+                    </p>
+                    <ul>
+                        <li>sentiment_score: 单条微博情感分数</li>
+                        <li>sentiment_index_daily: 日度情感指数</li>
+                        <li>sentiment_index_monthly_mean: 月度情感指数均值</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h4>📊 TF-IDF + SVD <span class="badge">启用</span></h4>
+                    <p style="color: #8b949e; font-size: 0.9em; margin-bottom: 10px;">
+                        文本向量化和降维
+                    </p>
+                    <ul>
+                        <li>max_features: 1000</li>
+                        <li>ngram_range: (1, 2) unigram+bigram</li>
+                        <li>min_df: 50, max_df: 0.9</li>
+                        <li>sublinear_tf: True</li>
+                        <li>SVD components: 20</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Joblib Cache Implementation -->
+        <div class="section" id="cache">
+            <h2>💾 Joblib 缓存实现详解</h2>
+
+            <h3>情感分数缓存 (sentiment_features.py)</h3>
+
+            <div class="code-block">
+<span class="comment"># ============================================================</span>
+<span class="comment"># 情感分数缓存的核心实现 (sentiment_features.py 第54-102行)</span>
+<span class="comment"># ============================================================</span>
+
+<span class="keyword">def</span> <span class="function">_build_sentiment_by_mid</span>(<span class="variable">self</span>) <span class="keyword">-></span> <span class="class-name">dict</span>[<span class="class-name">int</span>, <span class="class-name">float</span>]:
+    <span class="comment"># 步骤1: 检查内存缓存</span>
+    <span class="keyword">if</span> self._sentiment_by_mid <span class="keyword">is not None</span>:
+        <span class="keyword">return</span> self._sentiment_by_mid
+
+    <span class="comment"># 步骤2: 检查磁盘缓存</span>
+    cache_path = <span class="keyword">None</span>
+    <span class="keyword">if</span> self.cache_root:
+        cache_path = self.cache_root / <span class="string">"sentiment_by_mid.joblib"</span>
+        <span class="keyword">if</span> cache_path.exists():
+            <span class="keyword">try</span>:
+                cached = joblib.<span class="function">load</span>(cache_path)
+                self._sentiment_by_mid = {<span class="class-name">int</span>(k): <span class="class-name">float</span>(v) <span class="keyword">for</span> k, v <span class="keyword">in</span> cached.items()}
+                <span class="keyword">return</span> self._sentiment_by_mid
+            <span class="keyword">except</span> <span class="class-name">Exception</span>:
+                <span class="keyword">pass</span>
+
+    <span class="comment"># 步骤3: 从Excel文件构建映射</span>
+    sentiment_dir = self.sentiment_dir / <span class="string">"中文微博情感分析结果（非日度）"</span>
+    mapping: <span class="class-name">dict</span>[<span class="class-name">int</span>, <span class="class-name">float</span>] = {}
+    <span class="keyword">for</span> path <span class="keyword">in</span> sorted(sentiment_dir.glob(<span class="string">"*.xlsx"</span>)):
+        df = pd.<span class="function">read_excel</span>(path, engine=<span class="string">"openpyxl"</span>)
+        <span class="keyword">if</span> <span class="string">"mid"</span> <span class="keyword">in</span> df.columns <span class="keyword">and</span> <span class="string">"情感分数"</span> <span class="keyword">in</span> df.columns:
+            mapping[<span class="class-name">int</span>(mid_val)] = <span class="class-name">float</span>(score_val)
+
+    <span class="comment"># 步骤4: 保存到磁盘缓存</span>
+    <span class="keyword">if</span> cache_path:
+        joblib.<span class="function">dump</span>(mapping, cache_path)
+
+    self._sentiment_by_mid = mapping
+    <span class="keyword">return</span> mapping
+</div>
+
+            <h3>TF-IDF 缓存 (tfidf_features.py)</h3>
+
+            <div class="code-block">
+<span class="comment"># ============================================================</span>
+<span class="comment"># TF-IDF 缓存结构 (tfidf_features.py 第125-238行)</span>
+<span class="comment"># ============================================================</span>
+
+<span class="class-name">TfidfCache</span> 类管理以下文件结构:
+<span class="string">experiments/cache/tfidf_default/</span>
+├── <span class="string">metadata.json</span>          <span class="comment"># 缓存元数据(参数、版本)</span>
+├── <span class="string">vectorizer.joblib</span>       <span class="comment"># TfidfVectorizer对象</span>
+├── <span class="string">svd.joblib</span>              <span class="comment"># TruncatedSVD模型对象</span>
+└── <span class="string">feature_names.json</span>      <span class="comment"># 特征名称列表</span>
+
+<span class="comment"># 加载缓存的核心代码</span>
+vectorizer = joblib.<span class="function">load</span>(<span class="string">"vectorizer.joblib"</span>)
+svd = joblib.<span class="function">load</span>(<span class="string">"svd.joblib"</span>)
+names = json.<span class="function">loads</span>(<span class="string">"feature_names.json"</span>.read_text())
+</div>
+
+            <h3>如何加载和使用缓存的情感数据</h3>
+
+            <div class="cache-info">
+                <div class="cache-card">
+                    <h4>方法1: 直接使用 joblib.load()</h4>
+                    <div class="code-block">
+<span class="keyword">import</span> joblib
+
+<span class="comment"># 加载情感分数缓存</span>
+cache_path = <span class="string">"cache/sentiment_by_mid.joblib"</span>
+sentiment_map = joblib.<span class="function">load</span>(cache_path)
+
+<span class="comment"># 使用示例</span>
+mid = <span class="number">123456789</span>
+score = sentiment_map.get(mid, <span class="number">0.0</span>)  <span class="comment"># 获取情感分数</span>
+
+<span class="comment"># 查看缓存内容</span>
+<span class="function">print</span>(<span class="string">f"缓存大小: {len(sentiment_map)}"</span>)
+<span class="function">print</span>(<span class="string">f"示例: {list(sentiment_map.items())[:5]}"</span>)
+</div>
+                </div>
+
+                <div class="cache-card">
+                    <h4>方法2: 通过 SentimentFeatureGroup</h4>
+                    <div class="code-block">
+<span class="keyword">from</span> pathlib <span class="keyword">import</span> Path
+<span class="keyword">from</span> weibo_thesis.features.sentiment_features <span class="keyword">import</span> <span class="class-name">SentimentFeatureGroup</span>
+
+<span class="comment"># 创建特征组(带缓存路径)</span>
+group = <span class="class-name">SentimentFeatureGroup</span>(
+    cache_root=Path(<span class="string">"experiments/cache"</span>)
+)
+
+<span class="comment"># 获取情感分数映射(自动使用缓存)</span>
+mid_map = group._build_sentiment_by_mid()
+
+<span class="comment"># 应用于DataFrame</span>
+result = group.build(df, fit=<span class="keyword">False</span>)
+</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: Function Call Chain -->
+        <div class="section" id="functions">
+            <h2>🔗 关键函数调用链</h2>
+
+            <h3>入口函数调用链</h3>
+            <div class="call-flow">
+                <div class="call-item">run_experiment(config)</div>
+                <div class="call-arrow">→</div>
+                <div class="call-item">ExperimentRunner(config)</div>
+                <div class="call-arrow">→</div>
+                <div class="call-item">runner.run()</div>
+            </div>
+
+            <h3>特征构建调用链</h3>
+            <div class="call-flow">
+                <div class="call-item">runner.build_features()</div>
+                <div class="call-arrow">→</div>
+                <div class="call-item">_build_features_for_split(df, fit=True)</div>
+                <div class="call-arrow">→</div>
+                <div class="call-item">build_tfidf_features(df, fit=True)</div>
+            </div>
+
+            <h3>关键函数列表</h3>
+            <div class="function-list">
+                <div class="function-card">
+                    <h4>run_experiment() [runner.py:451]</h4>
+                    <div class="params">
+                        <div class="param">
+                            <span class="param-name">config</span>
+                            <span class="param-type">ExperimentConfig | str | Path</span>
+                        </div>
+                    </div>
+                    <p style="color: #8b949e; font-size: 0.9em;">
+                        便捷函数，创建ExperimentRunner并执行完整流程
+                    </p>
+                </div>
+
+                <div class="function-card">
+                    <h4>build_tfidf_features() [tfidf_features.py:461]</h4>
+                    <div class="params">
+                        <div class="param">
+                            <span class="param-name">df</span>
+                            <span class="param-type">pd.DataFrame</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">max_features</span>
+                            <span class="param-type">int = 1000</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">ngram_range</span>
+                            <span class="param-type">tuple = (1, 2)</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">use_svd</span>
+                            <span class="param-type">bool = True</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">cache_dir</span>
+                            <span class="param-type">Path | None</span>
+                        </div>
+                    </div>
+                    <p style="color: #8b949e; font-size: 0.9em;">
+                        构建TF-IDF特征，支持SVD降维和缓存
+                    </p>
+                </div>
+
+                <div class="function-card">
+                    <h4>build_sentiment_features() [sentiment_features.py:207]</h4>
+                    <div class="params">
+                        <div class="param">
+                            <span class="param-name">df</span>
+                            <span class="param-type">pd.DataFrame</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">enabled_features</span>
+                            <span class="param-type">dict | None</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">cache_root</span>
+                            <span class="param-type">Path | None</span>
+                        </div>
+                    </div>
+                    <p style="color: #8b949e; font-size: 0.9em;">
+                        构建情感特征，从Excel文件读取情感分数
+                    </p>
+                </div>
+
+                <div class="function-card">
+                    <h4>TfidfCache.load() [tfidf_features.py:162]</h4>
+                    <div class="params">
+                        <div class="param">
+                            <span class="param-name">cache_key</span>
+                            <span class="param-type">str</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">metadata</span>
+                            <span class="param-type">dict</span>
+                        </div>
+                    </div>
+                    <p style="color: #8b949e; font-size: 0.9em;">
+                        加载缓存，返回(vectorizer, svd, feature_names)或None
+                    </p>
+                </div>
+
+                <div class="function-card">
+                    <h4>TfidfCache.save() [tfidf_features.py:200]</h4>
+                    <div class="params">
+                        <div class="param">
+                            <span class="param-name">cache_key</span>
+                            <span class="param-type">str</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">vectorizer</span>
+                            <span class="param-type">TfidfVectorizer</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">svd</span>
+                            <span class="param-type">TruncatedSVD | None</span>
+                        </div>
+                        <div class="param">
+                            <span class="param-name">feature_names</span>
+                            <span class="param-type">list[str]</span>
+                        </div>
+                    </div>
+                    <p style="color: #8b949e; font-size: 0.9em;">
+                        保存TF-IDF向量器和SVD模型到joblib文件
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5: Configuration Analysis -->
+        <div class="section" id="config">
+            <h2>⚙️ model_D_1000.yaml 配置分析</h2>
+
+            <div class="config-summary">
+                <div class="config-item">
+                    <div class="value">D</div>
+                    <div class="label">特征集 (A+B+Sentiment+SVD)</div>
+                </div>
+                <div class="config-item">
+                    <div class="value">1000</div>
+                    <div class="label">max_features</div>
+                </div>
+                <div class="config-item">
+                    <div class="value">20</div>
+                    <div class="label">SVD components</div>
+                </div>
+                <div class="config-item">
+                    <div class="value">250</div>
+                    <div class="label">n_estimators</div>
+                </div>
+                <div class="config-item">
+                    <div class="value">4</div>
+                    <div class="label">max_depth</div>
+                </div>
+                <div class="config-item">
+                    <div class="value">0.06</div>
+                    <div class="label">learning_rate</div>
+                </div>
+            </div>
+
+            <h3>完整配置结构</h3>
+            <div class="code-block">
+<span class="comment"># model_D_1000.yaml - 完整配置</span>
+
+<span class="comment"># ============ 实验元数据 ============</span>
+experiment_name: <span class="string">"model_D_1000"</span>
+experiment_version: <span class="string">"v1"</span>
+description: <span class="string">"XGBoost + Feature D (A+B + sentiment + SVD + time interactions)"</span>
+
+<span class="comment"># ============ 标签配置 ============</span>
+labeling:
+  method: <span class="string">"hot_binary_v1"</span>
+  selection_quantile: <span class="number">0.8</span>      <span class="comment"># 取前80%用于校准</span>
+  label_quantile: <span class="number">0.8</span>          <span class="comment"># 前80%标记为1(爆款)</span>
+
+<span class="comment"># ============ 特征配置 ============</span>
+features:
+  <span class="comment"># TF-IDF特征</span>
+  tfidf:
+    enabled: <span class="keyword">true</span>
+    max_features: <span class="number">1000</span>
+    min_df: <span class="number">50</span>
+    max_df: <span class="number">0.9</span>
+    ngram_range: [<span class="number">1</span>, <span class="number">2</span>]          <span class="comment"># unigram + bigram</span>
+    sublinear_tf: <span class="keyword">true</span>
+    use_svd: <span class="keyword">true</span>
+    svd_components: <span class="number">20</span>
+
+  <span class="comment"># 文本特征 (A集)</span>
+  text_features:
+    enabled: <span class="keyword">true</span>
+    features:
+      text_length: <span class="keyword">true</span>
+      question_count: <span class="keyword">true</span>
+      exclaim_count: <span class="keyword">true</span>
+      sentence_count: <span class="keyword">true</span>
+      avg_sentence_length: <span class="keyword">true</span>
+      punctuation_count: <span class="keyword">true</span>
+      punctuation_density: <span class="keyword">true</span>
+      has_link: <span class="keyword">true</span>
+      mention_count: <span class="keyword">true</span>
+      topic_count: <span class="keyword">true</span>
+      digit_count: <span class="keyword">true</span>
+      token_count: <span class="keyword">true</span>
+      type_token_ratio: <span class="keyword">true</span>
+      ai_term_count: <span class="keyword">true</span>
+      positive_hint_count: <span class="keyword">true</span>
+      negative_hint_count: <span class="keyword">true</span>
+
+  <span class="comment"># 时间特征 (B集)</span>
+  time_features:
+    enabled: <span class="keyword">true</span>
+    features:
+      dayofweek: <span class="keyword">true</span>
+      is_am: <span class="keyword">true</span>
+      is_weekend: <span class="keyword">true</span>
+      is_holiday: <span class="keyword">true</span>
+
+  <span class="comment"># 统计特征 (已禁用)</span>
+  stat_features:
+    enabled: <span class="keyword">false</span>
+
+  <span class="comment"># 情感特征 (D集核心)</span>
+  sentiment_features:
+    enabled: <span class="keyword">true</span>
+    features:
+      sentiment_score: <span class="keyword">true</span>
+      sentiment_index_daily: <span class="keyword">true</span>
+      sentiment_index_monthly_mean: <span class="keyword">true</span>
+
+<span class="comment"># ============ 数据划分 ============</span>
+data_split:
+  test_size: <span class="number">0.2</span>
+  random_state: <span class="number">42</span>
+  stratify: <span class="keyword">true</span>
+
+<span class="comment"># ============ 模型配置 ============</span>
+model:
+  model_id: <span class="string">"D"</span>
+  name: <span class="string">"xgboost"</span>
+  task_type: <span class="string">"binary"</span>
+  feature_set: <span class="string">"D"</span>
+  n_estimators: <span class="number">250</span>
+  max_depth: <span class="number">4</span>
+  learning_rate: <span class="number">0.06</span>
+  subsample: <span class="number">0.9</span>
+  colsample_bytree: <span class="number">0.9</span>
+  early_stopping_rounds: <span class="number">35</span>
+</div>
+        </div>
+
+        <!-- Section 6: Usage Example -->
+        <div class="section" id="usage">
+            <h2>🚀 使用示例</h2>
+
+            <h3>运行模型D实验</h3>
+            <div class="code-block">
+<span class="comment"># 命令行运行</span>
+python run_experiment.py configs/experiments/model_D_1000.yaml
+
+<span class="comment"># 或使用预设</span>
+python run_experiment.py --preset model_D_1000
+
+<span class="comment"># 查看所有预设</span>
+python run_experiment.py --list-presets
+</div>
+
+            <h3>Python代码中运行</h3>
+            <div class="code-block">
+<span class="keyword">from</span> pathlib <span class="keyword">import</span> Path
+<span class="keyword">from</span> weibo_thesis.experiment <span class="keyword">import</span> run_experiment
+
+<span class="comment"># 方法1: 使用配置文件</span>
+result = run_experiment(
+    Path(<span class="string">"configs/experiments/model_D_1000.yaml"</span>)
+)
+
+<span class="comment"># 方法2: 直接传入配置对象</span>
+<span class="keyword">from</span> weibo_thesis.config.loader <span class="keyword">import</span> <span class="class-name">ExperimentConfig</span>
+config = <span class="class-name">ExperimentConfig</span>.from_yaml(<span class="string">"model_D_1000.yaml"</span>)
+result = run_experiment(config)
+
+<span class="comment"># 查看结果</span>
+<span class="function">print</span>(<span class="string">f"AUC: {result.metrics['test_auc']:.4f}"</span>)
+<span class="function">print</span>(<span class="string">f"F1: {result.metrics['test_f1']:.4f}"</span>)
+<span class="function">print</span>(<span class="string">f"结果保存至: {result.archive_path}"</span>)
+</div>
+
+            <h3>提取测试数据集</h3>
+            <div class="code-block">
+<span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">from</span> pathlib <span class="keyword">import</span> Path
+
+<span class="comment"># 1. 加载主数据</span>
+main_df = pd.<span class="function">read_csv</span>(
+    <span class="string">"data/cleaned/weibo_ai_cleaned.csv"</span>
+)
+
+<span class="comment"># 2. 加载情感数据获取有效mid集合</span>
+sentiment_dir = Path(<span class="string">"data/cleaned/sentiment/中文微博情感分析结果（非日度）"</span>)
+sentiment_dfs = []
+<span class="keyword">for</span> f <span class="keyword">in</span> sentiment_dir.glob(<span class="string">"*.xlsx"</span>):
+    df = pd.<span class="function">read_excel</span>(f)
+    sentiment_dfs.append(df[[<span class="string">"mid"</span>, <span class="string">"情感分数"</span>]])
+sentiment_mids = <span class="function">set</span>(pd.<span class="function">concat</span>(sentiment_dfs)[<span class="string">"mid"</span>].unique())
+
+<span class="comment"># 3. 筛选并抽取100条</span>
+matched_df = main_df[main_df[<span class="string">"mid"</span>].isin(sentiment_mids)]
+test_df = matched_df.<span class="function">sample</span>(n=<span class="number">100</span>, random_state=<span class="number">42</span>)
+
+<span class="comment"># 4. 保存测试数据</span>
+test_df.<span class="function">to_csv</span>(
+    <span class="string">"data/cleaned/test_100_samples.csv"</span>,
+    index=<span class="keyword">False</span>
+)
+</div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="nav">
+            <a href="#pipeline">📊 执行流程</a>
+            <a href="#features">🧩 特征构建</a>
+            <a href="#cache">💾 缓存实现</a>
+            <a href="#functions">🔗 函数调用</a>
+            <a href="#config">⚙️ 配置分析</a>
+            <a href="#usage">🚀 使用示例</a>
+        </div>
+    </div>
+</body>
+</html>

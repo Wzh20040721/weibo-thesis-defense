@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="960" viewBox="0 0 1880 960" role="img">
+  <title>A-F 模型递进实验流程图</title>
+  <desc>以同一训练/测试划分和统一指标比较特征组与方法的递进贡献</desc>
+  
+  <defs>
+    <pattern id="paper-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e8e1d7" opacity="0.38"/>
+      <circle cx="16" cy="12" r="0.8" fill="#e8e1d7" opacity="0.22"/>
+      <circle cx="10" cy="22" r="0.9" fill="#e8e1d7" opacity="0.18"/>
+    </pattern>
+    <marker id="arrow-sky" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#2f7cf6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-mint" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#24b36b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#d79210" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-ink" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2 2 L10 6 L2 10" fill="none" stroke="#2d2926" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    :root { --ink:#2d2926; --muted:#746a61; --paper:#fcfbf7; --sky:#dcebff; --mint:#dff7e8; --sand:#fff0cf; --amber:#ffe8b5; --graphite:#eae6e1; --coral:#ffe0d7; }
+    .bg { fill: var(--paper); }
+    .title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 34px; font-weight: 700; fill: var(--ink); }
+    .subtitle { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 17px; fill: var(--muted); font-weight: 600; }
+    .label { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 20px; font-weight: 700; fill: var(--ink); }
+    .caption { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 13px; font-weight: 600; fill: var(--muted); }
+    .small { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 14px; fill: var(--muted); font-weight: 600; }
+    .group-title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 18px; fill: #7a6f66; font-weight: 700; }
+    .node-main { stroke: var(--ink); stroke-width: 3; rx: 18; ry: 18; }
+    .node-echo { stroke: var(--ink); stroke-width: 1.5; fill: none; opacity: .45; rx: 18; ry: 18; transform: translate(3px, -3px); }
+    .sky { fill: var(--sky); } .mint { fill: var(--mint); } .sand { fill: var(--sand); } .amber { fill: var(--amber); } .graphite { fill: var(--graphite); } .coral { fill: var(--coral); }
+    .group { fill: none; stroke: #ded4c8; stroke-width: 2; stroke-dasharray: 10 12; rx: 22; ry: 22; }
+    .flow { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 12 10; animation: dash 2.2s linear infinite; }
+    .sky-flow { stroke: #2f7cf6; marker-end: url(#arrow-sky); } .mint-flow { stroke: #24b36b; marker-end: url(#arrow-mint); } .amber-flow { stroke: #d79210; marker-end: url(#arrow-amber); } .ink-flow { stroke: #2d2926; marker-end: url(#arrow-ink); }
+    .static { fill: none; stroke: #7a6f66; stroke-width: 2.5; stroke-dasharray: 7 8; marker-end: url(#arrow-ink); }
+    @keyframes dash { to { stroke-dashoffset: -44; } }
+  </style>
+
+  <rect width="1880" height="960" class="bg"/>
+  <rect width="1880" height="960" fill="url(#paper-dots)" opacity=".75"/>
+  <text x="70" y="80" class="title">A-F 模型递进实验流程图</text>
+  <text x="70" y="112" class="subtitle">以同一训练/测试划分和统一指标比较特征组与方法的递进贡献</text>
+  
+    <g>
+      <rect x="70" y="245" width="240" height="96" class="node-echo"/>
+      <rect x="70" y="245" width="240" height="96" class="node-main sky"/>
+      <text x="190" y="281" text-anchor="middle" class="label">模型 A</text>
+      <text x="190" y="318" text-anchor="middle" class="caption">TF-IDF + Time</text>
+<text x="190" y="336" text-anchor="middle" class="caption">Logistic Regression</text>
+    </g>
+    
+    <g>
+      <rect x="350" y="245" width="240" height="96" class="node-echo"/>
+      <rect x="350" y="245" width="240" height="96" class="node-main sky"/>
+      <text x="470" y="281" text-anchor="middle" class="label">模型 B</text>
+      <text x="470" y="318" text-anchor="middle" class="caption">A + LDA-Topic</text>
+<text x="470" y="336" text-anchor="middle" class="caption">XGBoost</text>
+    </g>
+    
+    <g>
+      <rect x="630" y="245" width="240" height="96" class="node-echo"/>
+      <rect x="630" y="245" width="240" height="96" class="node-main mint"/>
+      <text x="750" y="281" text-anchor="middle" class="label">模型 C</text>
+      <text x="750" y="318" text-anchor="middle" class="caption">B + Stat</text>
+<text x="750" y="336" text-anchor="middle" class="caption">XGBoost；主解释模型</text>
+    </g>
+    
+    <g>
+      <rect x="910" y="245" width="240" height="96" class="node-echo"/>
+      <rect x="910" y="245" width="240" height="96" class="node-main mint"/>
+      <text x="1030" y="281" text-anchor="middle" class="label">模型 D</text>
+      <text x="1030" y="318" text-anchor="middle" class="caption">C + Sentiment</text>
+<text x="1030" y="336" text-anchor="middle" class="caption">XGBoost</text>
+    </g>
+    
+    <g>
+      <rect x="1190" y="245" width="300" height="96" class="node-echo"/>
+      <rect x="1190" y="245" width="300" height="96" class="node-main amber"/>
+      <text x="1340" y="281" text-anchor="middle" class="label">模型 E</text>
+      <text x="1340" y="318" text-anchor="middle" class="caption">C + Hard Negative Mining</text>
+<text x="1340" y="336" text-anchor="middle" class="caption">XGBoost</text>
+    </g>
+    
+    <g>
+      <rect x="1510" y="245" width="300" height="96" class="node-echo"/>
+      <rect x="1510" y="245" width="300" height="96" class="node-main sand"/>
+      <text x="1660" y="281" text-anchor="middle" class="label">模型 F</text>
+      <text x="1660" y="318" text-anchor="middle" class="caption">C + Two-Stage XGBoost</text>
+<text x="1660" y="336" text-anchor="middle" class="caption">F1≈0.764</text>
+    </g>
+    <path d="M310,290 L350,290" class="flow sky-flow"/><path d="M590,290 L630,290" class="flow sky-flow"/><path d="M870,290 L910,290" class="flow mint-flow"/><path d="M1150,290 L1190,290" class="flow amber-flow"/><path d="M1490,290 L1510,290" class="flow amber-flow"/>
+    <g>
+      <rect x="390" y="555" width="360" height="88" class="node-echo"/>
+      <rect x="390" y="555" width="360" height="88" class="node-main graphite"/>
+      <text x="570" y="587" text-anchor="middle" class="label">统一训练/测试划分</text>
+      <text x="570" y="624" text-anchor="middle" class="caption">test_size=0.2；random_state=42；stratify=true</text>
+    </g>
+    
+    <g>
+      <rect x="910" y="555" width="440" height="92" class="node-echo"/>
+      <rect x="910" y="555" width="440" height="92" class="node-main sky"/>
+      <text x="1130" y="589" text-anchor="middle" class="label">统一评价指标</text>
+      <text x="1130" y="626" text-anchor="middle" class="caption">Precision / Recall / F1 / ROC-AUC / PR-AUC / Top5% / Top10%</text>
+    </g>
+    
+    <g>
+      <rect x="960" y="765" width="340" height="78" rx="39" ry="39" class="node-echo"/>
+      <rect x="960" y="765" width="340" height="78" rx="39" ry="39" class="node-main mint"/>
+      <text x="1130" y="792" text-anchor="middle" class="label">输出结论</text>
+      <text x="1130" y="829" text-anchor="middle" class="caption">A-F 性能对比与递进贡献判断</text>
+    </g>
+    <path d="M185,335 C185,470 900,500 990,555" class="flow sky-flow"/><path d="M745,335 C745,455 990,470 1030,555" class="flow mint-flow"/><path d="M1660,335 C1660,505 1360,535 1350,585" class="flow amber-flow"/><path d="M750,599 L910,599" class="flow ink-flow"/><path d="M1130,647 L1130,765" class="flow mint-flow"/>
+</svg>

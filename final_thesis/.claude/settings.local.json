@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -f \"/d/LearningResources/毕业论文/.git/index.lock\")",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}

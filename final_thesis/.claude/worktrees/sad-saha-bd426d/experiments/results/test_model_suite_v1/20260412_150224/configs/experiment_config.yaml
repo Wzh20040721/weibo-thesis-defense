@@ -1,0 +1,74 @@
+data_split:
+  random_state: 42
+  stratify: true
+  test_size: 0.2
+data_version: weibo_ai_cleaned
+description: Test run of model suite
+experiment_name: test_model_suite
+experiment_version: v1
+features:
+  build_sets:
+  - A
+  - AB
+  - D
+  sentiment_features:
+    enabled: true
+    features: {}
+  stat_features:
+    enabled: true
+    features: {}
+  text_features:
+    enabled: true
+    features: {}
+  tfidf:
+    cache_suffix: ''
+    enabled: true
+    max_df: 0.9
+    max_features: 1000
+    min_df: 50
+    ngram_range:
+    - 1
+    - 2
+    sublinear_tf: true
+    svd_components: 20
+    use_svd: true
+  time_features:
+    enabled: true
+    features: {}
+labeling:
+  label_quantile: 0.8
+  method: hot_binary_v1
+  selection_quantile: 0.8
+model:
+  base_models: null
+  catboost_depth: 6
+  catboost_iterations: 300
+  catboost_learning_rate: 0.05
+  class_weight: balanced
+  colsample_bytree: 0.9
+  early_stopping_rounds: 25
+  feature_set: A
+  gamma: 0.0
+  hard_negative_threshold: 0.6
+  hard_negative_weight: 1.8
+  learning_rate: 0.06
+  max_delta_step: 0
+  max_depth: 4
+  max_iter: 1000
+  min_child_weight: 1
+  model_id: null
+  n_estimators: 300
+  name: xgboost
+  prediction_threshold: 0.5
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  scale_pos_weight: null
+  solver: liblinear
+  subsample: 0.9
+  target_recall: 0.98
+  task_type: binary
+output_dir: experiments/results
+save_model: true
+save_plots: true
+save_predictions: true
+use_feature_cache: true

@@ -1,0 +1,264 @@
+{
+  "width": 1800,
+  "height": 1350,
+  "title": "样本筛选与关注度标签构建流程图",
+  "subtitle": "标签由评论数、点赞数、转发数的熵权综合热度得分生成",
+  "direction": "lr",
+  "layoutModel": "swimlanes",
+  "groups": [
+    {
+      "id": "sample",
+      "title": "样本筛选",
+      "x": 70,
+      "y": 170,
+      "w": 620,
+      "h": 780,
+      "align": "column"
+    },
+    {
+      "id": "labeling",
+      "title": "标签生成",
+      "x": 880,
+      "y": 170,
+      "w": 760,
+      "h": 780,
+      "align": "column"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "raw",
+      "label": "原始 AI 话题微博数据",
+      "x": 240,
+      "y": 250,
+      "w": 260,
+      "h": 76,
+      "group": "sample",
+      "role": "entry",
+      "tone": "sky"
+    },
+    {
+      "id": "clean",
+      "label": "数据清洗",
+      "x": 240,
+      "y": 370,
+      "w": 260,
+      "h": 76,
+      "group": "sample",
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "fields",
+      "label": "保留关键字段",
+      "caption": "正文、时间、互动、认证、发帖数",
+      "x": 240,
+      "y": 500,
+      "w": 300,
+      "h": 90,
+      "group": "sample",
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "active",
+      "label": "用户发帖数 > 50",
+      "x": 240,
+      "y": 640,
+      "w": 280,
+      "h": 78,
+      "group": "sample",
+      "role": "decision",
+      "tone": "amber",
+      "shape": "diamond"
+    },
+    {
+      "id": "verified",
+      "label": "黄 V 个人认证筛选",
+      "x": 240,
+      "y": 780,
+      "w": 300,
+      "h": 80,
+      "group": "sample",
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "sample_out",
+      "label": "最终分析样本",
+      "caption": "19640 条帖子；183 个用户；2013-2025",
+      "x": 650,
+      "y": 850,
+      "w": 330,
+      "h": 90,
+      "role": "support",
+      "tone": "graphite"
+    },
+    {
+      "id": "metrics",
+      "label": "三类互动指标",
+      "caption": "评论数 / 点赞数 / 转发数",
+      "x": 1040,
+      "y": 270,
+      "w": 320,
+      "h": 88,
+      "group": "labeling",
+      "role": "data",
+      "tone": "sky"
+    },
+    {
+      "id": "normalize",
+      "label": "归一化或标准化处理",
+      "x": 1040,
+      "y": 420,
+      "w": 320,
+      "h": 76,
+      "group": "labeling",
+      "role": "core",
+      "tone": "sky"
+    },
+    {
+      "id": "entropy",
+      "label": "熵权法计算权重",
+      "x": 1040,
+      "y": 560,
+      "w": 320,
+      "h": 76,
+      "group": "labeling",
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "score",
+      "label": "熵权综合热度得分",
+      "x": 1040,
+      "y": 700,
+      "w": 320,
+      "h": 78,
+      "group": "labeling",
+      "role": "core",
+      "tone": "mint"
+    },
+    {
+      "id": "threshold",
+      "label": "是否位于前 50%",
+      "caption": "中位数阈值",
+      "x": 1040,
+      "y": 805,
+      "w": 280,
+      "h": 90,
+      "group": "labeling",
+      "role": "decision",
+      "tone": "amber",
+      "shape": "diamond"
+    },
+    {
+      "id": "low",
+      "label": "低关注标签",
+      "x": 900,
+      "y": 1010,
+      "w": 230,
+      "h": 74,
+      "role": "exit",
+      "tone": "graphite",
+      "shape": "pill"
+    },
+    {
+      "id": "high",
+      "label": "高关注标签",
+      "x": 1240,
+      "y": 1010,
+      "w": 230,
+      "h": 74,
+      "role": "exit",
+      "tone": "sand",
+      "shape": "pill"
+    }
+  ],
+  "edges": [
+    {
+      "from": "raw",
+      "to": "clean",
+      "label": "清洗字段",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "clean",
+      "to": "fields",
+      "label": "整理数据",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "fields",
+      "to": "active",
+      "label": "筛除低活跃用户",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "active",
+      "to": "verified",
+      "label": "满足条件",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "verified",
+      "to": "sample_out",
+      "label": "形成样本",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "sample_out",
+      "to": "metrics",
+      "label": "提取互动指标",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "metrics",
+      "to": "normalize",
+      "label": "统一量纲",
+      "kind": "primary",
+      "tone": "sky"
+    },
+    {
+      "from": "normalize",
+      "to": "entropy",
+      "label": "计算信息权重",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "entropy",
+      "to": "score",
+      "label": "合成为热度得分",
+      "kind": "primary",
+      "tone": "mint"
+    },
+    {
+      "from": "score",
+      "to": "threshold",
+      "label": "按阈值划分",
+      "kind": "primary",
+      "tone": "amber"
+    },
+    {
+      "from": "threshold",
+      "to": "low",
+      "label": "否",
+      "kind": "secondary",
+      "tone": "graphite"
+    },
+    {
+      "from": "threshold",
+      "to": "high",
+      "label": "是",
+      "kind": "primary",
+      "tone": "sand"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+# Model B: XGBoost + Feature A (TF-IDF + base meta features)
+# =================================================================
+# Description: XGBoost baseline with TF-IDF and basic time features
+
+experiment_name: "model_B"
+experiment_version: "v1"
+description: "XGBoost + Feature A (TF-IDF + base meta features)"
+
+# Label configuration
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.8
+  label_quantile: 0.8
+
+# Feature configuration - Feature A = TF-IDF + base meta
+features:
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: false
+
+  text_features:
+    enabled: false
+
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: false
+
+  stat_features:
+    enabled: false
+
+  sentiment_features:
+    enabled: false
+
+# Data split
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+# Model: XGBoost (smaller n_estimators for baseline)
+model:
+  model_id: "B"
+  name: "xgboost"
+  task_type: "binary"
+  feature_set: "A"
+  n_estimators: 40
+  max_depth: 4
+  learning_rate: 0.1
+  subsample: 0.9
+  colsample_bytree: 0.9
+  scale_pos_weight: null  # Auto-compute
+  early_stopping_rounds: 25
+
+# Output
+output_dir: "experiments/results"
+save_predictions: true
+save_model: false
+save_plots: true

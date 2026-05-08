@@ -1,0 +1,70 @@
+# Model A: Logistic Regression + Feature A (TF-IDF + base meta features)
+# ======================================================================
+# Description: Baseline logistic regression with TF-IDF and basic time features
+
+experiment_name: "model_A"
+experiment_version: "1000"
+description: "Logistic Regression + Feature A (TF-IDF_1000 + base meta features)"
+
+
+
+# Label configuration (same as original)
+labeling:
+  method: "hot_binary_v1"
+  selection_quantile: 0.8
+  label_quantile: 0.8
+
+# Feature configuration - Feature A = TF-IDF + base meta
+features:
+  # TF-IDF is the main text feature
+  tfidf:
+    enabled: true
+    max_features: 1000
+    min_df: 50
+    max_df: 0.9
+    ngram_range: [1, 2]
+    sublinear_tf: true
+    use_svd: false
+
+  # Base meta features only (no extra text features for Feature A)
+  text_features:
+    enabled: false
+
+  # Base time features
+  time_features:
+    enabled: true
+    features:
+      dayofweek: true
+      is_am: true
+      is_weekend: true
+      is_holiday: false
+
+  # No stat features
+  stat_features:
+    enabled: false
+
+  # No sentiment
+  sentiment_features:
+    enabled: false
+
+# Data split
+data_split:
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+
+# Model: Logistic Regression
+model:
+  model_id: "A"
+  name: "logistic_regression"
+  task_type: "binary"
+  feature_set: "A"  # TF-IDF + base time features
+  max_iter: 1000
+  solver: "liblinear"
+  class_weight: "balanced"
+
+# Output
+output_dir: "experiments/results"
+save_predictions: true
+save_model: true
+save_plots: true

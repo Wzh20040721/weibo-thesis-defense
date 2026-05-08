@@ -1,0 +1,22 @@
+# Data files
+data/raw/
+data/clean/
+data/cleaned/
+experiments/results/
+experiments/chapter5_assets/cache/
+experiments/chapter5_assets/figures/
+experiments/chapter5_assets/tables/
+experiments/chapter5_assets/logs/
+experiments/chapter5_assets/*.xlsx
+__pycache__/
+*.pyc
+.venv/
+front/node_modules/
+.idea/
+.env
+catboost_info/
+*.joblib
+*.png
+*.csv
+*.xlsx
+data/

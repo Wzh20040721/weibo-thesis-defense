@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="759.06pt" height="427.104pt" viewBox="0 0 759.06 427.104" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-04-29T16:08:04.005542</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 427.104 
+L 759.06 427.104 
+L 759.06 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.8181 225.349632 
+L 200.9979 225.349632 
+Q 212.2974 225.349632 212.2974 219.029472 
+L 212.2974 165.940128 
+Q 212.2974 159.619968 200.9979 159.619968 
+L 45.8181 159.619968 
+Q 34.5186 159.619968 34.5186 165.940128 
+L 34.5186 219.029472 
+Q 34.5186 225.349632 45.8181 225.349632 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #cfe2f3; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 45.8181 313.831872 
+L 200.9979 313.831872 
+Q 212.2974 313.831872 212.2974 307.511712 
+L 212.2974 271.276128 
+Q 212.2974 264.955968 200.9979 264.955968 
+L 45.8181 264.955968 
+Q 34.5186 264.955968 34.5186 271.276128 
+L 34.5186 307.511712 
+Q 34.5186 313.831872 45.8181 313.831872 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #f5f7fa; stroke: #7f8c8d; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 301.9401 141.080832 
+L 464.6529 141.080832 
+Q 475.9524 141.080832 475.9524 134.760672 
+L 475.9524 81.671328 
+Q 475.9524 75.351168 464.6529 75.351168 
+L 301.9401 75.351168 
+Q 290.6406 75.351168 290.6406 81.671328 
+L 290.6406 134.760672 
+Q 290.6406 141.080832 301.9401 141.080832 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #eaf6ef; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 301.9401 246.416832 
+L 464.6529 246.416832 
+Q 475.9524 246.416832 475.9524 240.096672 
+L 475.9524 187.007328 
+Q 475.9524 180.687168 464.6529 180.687168 
+L 301.9401 180.687168 
+Q 290.6406 180.687168 290.6406 187.007328 
+L 290.6406 240.096672 
+Q 290.6406 246.416832 301.9401 246.416832 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #eaf3fb; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 301.9401 351.752832 
+L 464.6529 351.752832 
+Q 475.9524 351.752832 475.9524 345.432672 
+L 475.9524 292.343328 
+Q 475.9524 286.023168 464.6529 286.023168 
+L 301.9401 286.023168 
+Q 290.6406 286.023168 290.6406 292.343328 
+L 290.6406 345.432672 
+Q 290.6406 351.752832 301.9401 351.752832 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #fff3df; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 535.4631 141.080832 
+L 675.5769 141.080832 
+Q 686.8764 141.080832 686.8764 134.760672 
+L 686.8764 98.525088 
+Q 686.8764 92.204928 675.5769 92.204928 
+L 535.4631 92.204928 
+Q 524.1636 92.204928 524.1636 98.525088 
+L 524.1636 134.760672 
+Q 524.1636 141.080832 535.4631 141.080832 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #eaf6ef; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 535.4631 246.416832 
+L 675.5769 246.416832 
+Q 686.8764 246.416832 686.8764 240.096672 
+L 686.8764 203.861088 
+Q 686.8764 197.540928 675.5769 197.540928 
+L 535.4631 197.540928 
+Q 524.1636 197.540928 524.1636 203.861088 
+L 524.1636 240.096672 
+Q 524.1636 246.416832 535.4631 246.416832 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #eaf3fb; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 535.4631 351.752832 
+L 675.5769 351.752832 
+Q 686.8764 351.752832 686.8764 345.432672 
+L 686.8764 309.197088 
+Q 686.8764 302.876928 675.5769 302.876928 
+L 535.4631 302.876928 
+Q 524.1636 302.876928 524.1636 309.197088 
+L 524.1636 345.432672 
+Q 524.1636 351.752832 535.4631 351.752832 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #fff3df; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 542.9961 414.954432 
+L 720.7749 414.954432 
+Q 732.0744 414.954432 732.0744 408.634272 
+L 732.0744 376.612128 
+Q 732.0744 370.291968 720.7749 370.291968 
+L 542.9961 370.291968 
+Q 531.6966 370.291968 531.6966 376.612128 
+L 531.6966 408.634272 
+Q 531.6966 414.954432 542.9961 414.954432 
+z
+" clip-path="url(#p31ce16b74d)" style="fill: #cfe2f3; stroke: #1f4e79; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 710.982 327.31488 
+L 710.982 162.99072 
+" clip-path="url(#p31ce16b74d)" style="fill: none; stroke: #1f4e79; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(78.552531 176.521519)">主解释模型：模型 C</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(76.52675 188.999644)">XGBoost，B + Stat</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(75.928313 201.477769)">TF-IDF / LDA / Stat</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(107.129094 213.955894)">/ Time</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(76.728859 286.055561)">对比预测模型：模型 F</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(78.521242 297.909779)">Two-Stage XGBoost</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(350.499219 93.529781)">SHAP 全局解释</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(344.529281 105.009656)">计算全局 SHAP 值</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(345.126563 116.489531)">→ 识别重要特征组</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(340.526563 127.969406)">→ 解释总体影响方向</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 209.490391 190.114205 
+Q 256.209082 155.437913 292.982714 112.537542 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 288.448819 114.446415 
+L 292.982714 112.537542 
+L 291.789475 117.309982 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(355.6965 198.865781)">局部样本解释</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(355.6965 210.345656)">选择典型样本</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(337.846344 221.825531)">→ TP / TN / FP / FN</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(340.526563 233.305406)">→ 单条微博判别逻辑</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 210.245017 192.942253 
+Q 252.630451 198.039327 291.32013 211.649584 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 287.899523 208.114128 
+L 291.32013 211.649584 
+L 286.439401 212.264796 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(351.0965 298.461844)">特征组消融分析</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(351.0965 309.941719)">移除单一特征组</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(358.926563 321.421594)">→ 重新评估</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(330.822 332.901469)">→ 比较 F1 / ROC-AUC /</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(365.0115 344.381344)">PR-AUC</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 208.957557 195.443541 
+Q 258.675546 250.53254 293.920473 313.923277 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 293.70514 309.008642 
+L 293.920473 313.923277 
+L 289.859566 311.146762 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(581.77 101.477763)">重要特征组</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(574.470586 113.331982)">TF-IDF / LDA-</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(593.625703 125.1862)">Topic</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(567.429453 137.040419)">结构化文本 / 时间</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(577.02 212.740872)">典型样本类型</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(572.27 224.595091)">高关注正确识别</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(570.240859 236.44931)">低关注误判/漏判</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(572.27 312.149763)">特征组边际贡献</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(573.090859 324.003982)">TF-IDF / LDA /</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(596.78 335.8582)">Stat</text>
+    <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(566.307266 347.712419)">Time / Sentiment</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 473.843307 109.037652 
+Q 500.058069 114.536175 524.631497 119.690429 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 520.776825 116.634042 
+L 524.631497 119.690429 
+L 519.873584 120.940334 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 473.843307 214.373652 
+Q 500.058069 219.872175 524.631497 225.026429 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 520.776825 221.970042 
+L 524.631497 225.026429 
+L 519.873584 226.276334 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 473.843307 319.709652 
+Q 500.058069 325.208175 524.631497 330.362429 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 520.776825 327.306042 
+L 524.631497 330.362429 
+L 519.873584 331.612334 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(580.7355 389.382005)">形成高关注预测机制解释</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; fill: #1a1a1a" transform="translate(543.5355 400.986661)">主题语义、文本结构、发布时间与情绪因素</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 683.029347 119.995064 
+Q 695.916332 139.817311 707.889218 158.233526 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 707.335408 153.34545 
+L 707.889218 158.233526 
+L 703.64647 155.743729 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 684.848228 221.97888 
+Q 695.91648 221.97888 705.307681 221.97888 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 700.907681 219.77888 
+L 705.307681 221.97888 
+L 700.907681 224.17888 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 684.848228 327.31488 
+Q 695.91648 327.31488 705.307681 327.31488 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 700.907681 325.11488 
+L 705.307681 327.31488 
+L 700.907681 329.51488 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 708.645962 330.561391 
+Q 691.666396 353.688503 670.299834 370.217743 
+" style="fill: none; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 675.126151 369.265555 
+L 670.299834 370.217743 
+L 672.433874 365.785377 
+z
+" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'Microsoft YaHei', 'SimHei', 'SimSun', sans-serif; text-anchor: middle; fill: #17365d" x="379.53" y="32.56689" transform="rotate(-0 379.53 32.56689)">模型解释与消融分析框架图</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p31ce16b74d">
+   <rect x="2.88" y="2.88" width="753.3" height="421.344"/>
+  </clipPath>
+ </defs>
+</svg>

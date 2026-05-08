@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="svg-flow-diagram" name="论文总技术路线图">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2384" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="论文总技术路线图" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=26;fontColor=#2D2926;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="54" width="2240" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="基于文本内容特征的微博高关注帖子预测研究" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#7A6F66;" vertex="1" parent="1">
+          <mxGeometry x="72" y="92" width="2240" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="group-main_flow" value="主流程" style="swimlane;html=0;rounded=1;arcSize=12;horizontal=0;startSize=34;swimlaneFillColor=none;fillColor=none;strokeColor=#E8E1D7;fontColor=#7A6F66;fontSize=13;fontStyle=1;dashed=1;dashPattern=10 12;container=1;collapsible=0;recursiveResize=0;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="325.57" y="173" width="2034" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="node-raw" value="原始微博数据&#10;AI 话题相关帖子" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="group-main_flow">
+          <mxGeometry x="42" y="62" width="265" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-screen" value="样本筛选&#10;发帖数 &gt; 50；黄 V 个人认证" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="group-main_flow">
+          <mxGeometry x="379" y="62" width="265" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-label" value="关注度标签构建&#10;评论 / 点赞 / 转发 → 熵权热度" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="group-main_flow">
+          <mxGeometry x="716" y="62" width="265" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-feature" value="文本内容特征工程&#10;TF-IDF / LDA / STAT / TIME / SENTIMENT" style="whiteSpace=wrap;html=0;fillColor=#DCEBFF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="group-main_flow">
+          <mxGeometry x="1053" y="62" width="265" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-model" value="A-F 递进模型实验&#10;LOGISTIC REGRESSION、XGBOOST 与 TWO-STAGE" style="whiteSpace=wrap;html=0;fillColor=#FFE8B5;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="group-main_flow">
+          <mxGeometry x="1390" y="62" width="265" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-explain" value="模型解释与消融&#10;SHAP、局部样本、特征组消融" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="group-main_flow">
+          <mxGeometry x="1727" y="62" width="265" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node-conclusion" value="研究结论&#10;总结高关注预测机制" style="whiteSpace=wrap;html=0;fillColor=#FFF0CF;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="1488.75" y="650" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="node-sample_note" value="最终样本&#10;19640 条黄 V 微博帖子；183 个用户；2013-2025" style="whiteSpace=wrap;html=0;fillColor=#EAE6E1;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="253.67" y="560.97" width="310" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="node-hot_note" value="二分类标签&#10;高关注 / 低关注；样本比例约 50%" style="whiteSpace=wrap;html=0;fillColor=#DFF7E8;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="631.67" y="617.7" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="node-feat_note" value="五类特征组&#10;词项、主题、结构、时间、情绪" style="whiteSpace=wrap;html=0;fillColor=#EAE6E1;strokeColor=#2D2926;strokeWidth=2;fontSize=16;fontColor=#2D2926;align=center;verticalAlign=middle;rounded=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="846.29" y="553.5" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-0" value="筛选 AI 话题" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-raw" target="node-screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="保留有效样本" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-screen" target="node-label">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="生成监督标签" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-label" target="node-feature">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="构建模型输入矩阵" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-feature" target="node-model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="评估并解释" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#D79210;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-model" target="node-explain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="归纳机制" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=3;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-explain" target="node-conclusion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="形成样本集" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2D2926;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-screen" target="node-sample_note">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="按前 50% 划分" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#24B36B;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-label" target="node-hot_note">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="并行提取" style="curved=1;rounded=1;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#2F7CF6;strokeWidth=2;dashed=1;dashPattern=8 8;endArrow=blockThin;endFill=0;labelBackgroundColor=#FCFBF7;fontSize=12;fontColor=#2D2926;" edge="1" parent="1" source="node-feature" target="node-feat_note">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

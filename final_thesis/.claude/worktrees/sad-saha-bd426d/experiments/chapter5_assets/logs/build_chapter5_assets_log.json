@@ -1,0 +1,38 @@
+{
+  "runtime_seconds": 1911.871,
+  "input": {
+    "cleaned_csv": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\数据\\清洗后数据\\weibo_ai_cleaned.csv",
+    "rows_total": 434988,
+    "rows_train": 347990,
+    "rows_test": 86998,
+    "label_threshold": 0.0010113233656645734,
+    "entropy_weights": {
+      "comment_num": 0.33023674404628584,
+      "star_num": 0.29554791151084775,
+      "retweet_num": 0.3742153444428664
+    }
+  },
+  "outputs": {
+    "tables": {
+      "chapter5_01_model_config_summary": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\tables\\chapter5_01_model_config_summary.csv",
+      "chapter5_02_ablation_metrics": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\tables\\chapter5_02_ablation_metrics.csv",
+      "chapter5_03_ablation_delta_summary": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\tables\\chapter5_03_ablation_delta_summary.csv",
+      "chapter5_04_local_shap_case_examples": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\tables\\chapter5_04_local_shap_case_examples.csv",
+      "chapter5_05_top_errors_summary": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\tables\\chapter5_05_top_errors_summary.csv",
+      "chapter5_06_threshold_sensitivity": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\tables\\chapter5_06_threshold_sensitivity.csv"
+    },
+    "figures": {
+      "chapter5_fig_01_ablation_f1": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_01_ablation_f1.png",
+      "chapter5_fig_02_ablation_roc_auc": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_02_ablation_roc_auc.png",
+      "chapter5_fig_03_ablation_pr_auc": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_03_ablation_pr_auc.png",
+      "chapter5_fig_04_threshold_sensitivity_model_c": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_04_threshold_sensitivity_model_c.png",
+      "chapter5_fig_05_threshold_sensitivity_model_d": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_05_threshold_sensitivity_model_d.png",
+      "chapter5_fig_06_shap_waterfall_case_01": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_06_shap_waterfall_case_01.png",
+      "chapter5_fig_07_shap_waterfall_case_02": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_07_shap_waterfall_case_02.png",
+      "chapter5_fig_08_shap_waterfall_case_03": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_08_shap_waterfall_case_03.png",
+      "chapter5_fig_09_shap_waterfall_case_04": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\figures\\chapter5_fig_09_shap_waterfall_case_04.png"
+    },
+    "workbook": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\chapter5_tables.xlsx",
+    "summary_md": "C:\\Users\\27159\\.codex\\worktrees\\b79c\\workspace\\wzh毕业论文\\output\\chapter5_assets\\chapter5_assets_summary.md"
+  }
+}

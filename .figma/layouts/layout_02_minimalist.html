@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>布局预览 2 - 极简主义</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #ffffff; min-height: 100vh; }
+
+        /* Sidebar */
+        .sidebar {
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 72px;
+            background: #000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 24px 0;
+            z-index: 100;
+        }
+        .sidebar-logo {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            margin-bottom: 48px;
+        }
+        .sidebar-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+        .sidebar-item {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            color: #666;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 20px;
+        }
+        .sidebar-item:hover { background: #f5f5f5; color: #000; }
+        .sidebar-item.active { background: #000; color: white; }
+
+        /* Main */
+        .main {
+            margin-left: 72px;
+            padding: 48px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 48px;
+        }
+        .header-title { font-size: 28px; font-weight: 700; color: #000; }
+        .header-actions { display: flex; gap: 12px; }
+
+        /* Stats */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+        .stat {
+            padding: 24px;
+            border: 1px solid #e5e5e5;
+            border-radius: 16px;
+        }
+        .stat-value { font-size: 36px; font-weight: 700; color: #000; margin-bottom: 4px; }
+        .stat-label { font-size: 14px; color: #888; }
+
+        /* Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .card {
+            padding: 24px;
+            border: 1px solid #e5e5e5;
+            border-radius: 16px;
+        }
+        .card-header { margin-bottom: 20px; }
+        .card-title { font-size: 16px; font-weight: 600; color: #000; }
+
+        /* List */
+        .list-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .list-item:last-child { border-bottom: none; }
+        .item-name { font-weight: 600; color: #000; }
+        .item-desc { font-size: 13px; color: #888; }
+
+        /* Buttons */
+        .btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid #e5e5e5;
+            background: white;
+            transition: all 0.2s;
+        }
+        .btn:hover { background: #f5f5f5; }
+        .btn-dark { background: #000; color: white; border: none; }
+        .btn-dark:hover { background: #333; }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-logo"></div>
+        <nav class="sidebar-nav">
+            <div class="sidebar-item active">📊</div>
+            <div class="sidebar-item">⚙️</div>
+            <div class="sidebar-item">▶️</div>
+            <div class="sidebar-item">📈</div>
+            <div class="sidebar-item">💾</div>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <header class="header">
+            <h1 class="header-title">仪表盘</h1>
+            <div class="header-actions">
+                <button class="btn">刷新</button>
+                <button class="btn btn-dark">新建配置</button>
+            </div>
+        </header>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-value">12</div>
+                <div class="stat-label">可用配置</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">2</div>
+                <div class="stat-label">运行中任务</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">48</div>
+                <div class="stat-label">历史实验</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">156MB</div>
+                <div class="stat-label">缓存占用</div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">可用配置</div>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div class="item-name">binary_hot_v1</div>
+                        <div class="item-desc">二分类热点内容识别</div>
+                    </div>
+                    <button class="btn" style="padding: 6px 12px;">启动</button>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div class="item-name">multi_class_v2</div>
+                        <div class="item-desc">多分类内容分类</div>
+                    </div>
+                    <button class="btn" style="padding: 6px 12px;">启动</button>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div class="item-name">regression_popularity</div>
+                        <div class="item-desc">热度回归预测</div>
+                    </div>
+                    <button class="btn" style="padding: 6px 12px;">启动</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">运行中的任务</div>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div class="item-name">binary_hot_v1</div>
+                        <div class="item-desc">特征构建中...</div>
+                    </div>
+                    <div style="width: 80px; height: 4px; background: #e5e5e5; border-radius: 2px;">
+                        <div style="width: 60%; height: 100%; background: #10b981; border-radius: 2px;"></div>
+                    </div>
+                </div>
+                <div style="padding: 40px 0; text-align: center; color: #ccc;">
+                    <div style="font-size: 32px; margin-bottom: 8px;">◯</div>
+                    <div style="font-size: 14px; color: #888;">暂无其他运行中的任务</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">快捷操作</div>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+                    <div style="padding: 20px; background: #f5f5f5; border-radius: 12px; text-align: center; cursor: pointer;">
+                        <div style="font-size: 24px; margin-bottom: 8px;">⚙️</div>
+                        <div style="font-size: 13px; font-weight: 600;">新建配置</div>
+                    </div>
+                    <div style="padding: 20px; background: #f5f5f5; border-radius: 12px; text-align: center; cursor: pointer;">
+                        <div style="font-size: 24px; margin-bottom: 8px;">▶️</div>
+                        <div style="font-size: 13px; font-weight: 600;">启动实验</div>
+                    </div>
+                    <div style="padding: 20px; background: #f5f5f5; border-radius: 12px; text-align: center; cursor: pointer;">
+                        <div style="font-size: 24px; margin-bottom: 8px;">📊</div>
+                        <div style="font-size: 13px; font-weight: 600;">查看结果</div>
+                    </div>
+                    <div style="padding: 20px; background: #f5f5f5; border-radius: 12px; text-align: center; cursor: pointer;">
+                        <div style="font-size: 24px; margin-bottom: 8px;">💾</div>
+                        <div style="font-size: 13px; font-weight: 600;">管理缓存</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
